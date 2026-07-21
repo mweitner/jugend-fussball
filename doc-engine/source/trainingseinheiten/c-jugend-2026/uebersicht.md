@@ -18,6 +18,9 @@ Zusatzmaterial fuer den Theorieblock:
 [BOS Quiz Spielerblatt (Druck)](./bos-quiz-grundlagen-u14-u15/bos-quiz-grundlagen-u14-u15-spielerblatt.md)
 [BOS Quiz (Trainerblatt)](./bos-quiz-grundlagen-u14-u15/bos-quiz-grundlagen-u14-u15.md)
 [BOS Quiz Loesungsblatt](./bos-quiz-grundlagen-u14-u15/bos-quiz-grundlagen-u14-u15-loesungen.md)
+[BOS Angriffsspiel Quiz Spielerblatt (PDF)](../../_static/downloads/trainingseinheiten/c-jugend-2026/bos-angriffsspiel-grundlagen-quiz-u14-u15-spielerblatt.pdf)
+[BOS Angriffsspiel Quiz (Trainerblatt)](./bos-angriffsspiel-grundlagen-quiz-u14-u15/bos-angriffsspiel-grundlagen-quiz-u14-u15.md)
+Die Loesung zum BOS Angriffsspiel Quiz wird erst nach der Quizaufloesung veroeffentlicht.
 
 ## Schnellnavigation
 

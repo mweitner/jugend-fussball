@@ -76,8 +76,8 @@ Aufbauvorschlag:
   - Kommando "ballnah" = auf der Ballseite fortsetzen
   - Kommando "ballfern" = Seite verlagern
 - Kurzkommandos: "Kopf hoch", "scannen", "1. Kontakt", "naechste Option".
-- Cue Vororientierung: vor dem Ball-Empfang einmal ueber die Schulter schauen
-  und Mitspieler/Raum erfassen.
+- Coachinghinweis Vororientierung: vor dem Ball-Empfang einmal ueber die
+  Schulter schauen und Mitspieler/Raum erfassen.
 
 ### 2. Splitphase 1 (18:15-18:35 | 20 Minuten)
 
