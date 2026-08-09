@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <defs>
+    <!-- Hatching pattern: diagonal engineering lines -->
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#3a3a3a" stroke-width="1.2"/>
+    </pattern>
+    <!-- Clip to badge shape -->
+    <clipPath id="badge-clip">
+      <rect x="2" y="2" width="196" height="76" rx="6" ry="6"/>
+    </clipPath>
+  </defs>
+
+  <!-- Badge background: dark steel -->
+  <rect x="2" y="2" width="196" height="76" rx="6" ry="6" fill="#1c1c1c"/>
+
+  <!-- Top-left engineering hatch accent strip -->
+  <rect x="2" y="2" width="30" height="76" rx="0" ry="0" fill="url(#hatch)" clip-path="url(#badge-clip)" opacity="0.6"/>
+
+  <!-- Right hatch accent strip -->
+  <rect x="168" y="2" width="30" height="76" rx="0" ry="0" fill="url(#hatch)" clip-path="url(#badge-clip)" opacity="0.6"/>
+
+  <!-- Center highlight band -->
+  <rect x="32" y="2" width="136" height="76" fill="#222222"/>
+
+  <!-- Outer border: machined edge look -->
+  <rect x="2" y="2" width="196" height="76" rx="6" ry="6"
+        fill="none" stroke="#e8a000" stroke-width="2.5"/>
+
+  <!-- Inner thin border -->
+  <rect x="6" y="6" width="188" height="68" rx="4" ry="4"
+        fill="none" stroke="#5a5a5a" stroke-width="0.8"/>
+
+  <!-- Monogram MW: bold technical font -->
+  <text
+    x="100" y="56"
+    font-family="'TeX Gyre Heros', 'Arial', 'Liberation Sans', sans-serif"
+    font-size="48"
+    font-weight="700"
+    letter-spacing="4"
+    text-anchor="middle"
+    fill="#e8a000">MW</text>
+
+  <!-- Thin baseline rule -->
+  <line x1="36" y1="64" x2="164" y2="64" stroke="#e8a000" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Subtitle: COACHING -->
+  <text
+    x="100" y="75"
+    font-family="'TeX Gyre Heros', 'Arial', 'Liberation Sans', sans-serif"
+    font-size="8"
+    font-weight="400"
+    letter-spacing="3.5"
+    text-anchor="middle"
+    fill="#999999">COACHING</text>
+</svg>

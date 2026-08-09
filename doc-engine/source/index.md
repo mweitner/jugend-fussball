@@ -1,20 +1,19 @@
 # Jugendfussball
 
-Willkommen zur Dokumentation fuer den Jugendfussball.
+Diese Dokumentation begleitet unsere Arbeit als Jugendtrainer.
 
-Diese Seite ist der zentrale Ort fuer den Austausch von Trainingskonzepten,
-Trainingseinheiten und organisatorischen Unterlagen. Der aktuelle Schwerpunkt liegt
-in der D-Jugend, waehrend parallel die Planung fuer die C-Jugend vorbereitet wird.
+Sie sammelt Trainingskonzepte, Trainingseinheiten und organisatorische Unterlagen
+fuer eine systematische, zielgerichtete Trainingsarbeit nach DFB/WFV-Richtlinien.
 
-Ziel ist eine systematische, zielgerichtete und regelmaessige Trainingsarbeit nach
-DFB/WFV-Richtlinien.
+## Organisatorisches
 
-Diese Dokumentation ist als persoenliche Coaching-Dokumentation aufgebaut, steht
-inhaltlich aber im Kontext der Jugendabteilung des TSV Erbach.
-Offizielle Informationen zum Jugendfussball beim TSV Erbach:
-<https://www.fussball-erbach.de/junioren>
+- [Dokumentation](./organisatorisches/dokumentation)
+- [Teamorganisation](./organisatorisches/teamorganisation.md)
+- [Standort und Spielfelder](./organisatorisches/standorte-und-spielfelder.md)
+- [Spielfeldmarkierung](./organisatorisches/spielfeldmarkierung/index.md)
 
 ```{toctree}
+:hidden:
 :maxdepth: 2
 :caption: Organisatorisches
 
@@ -24,14 +23,29 @@ Standort und Spielfelder <./organisatorisches/standorte-und-spielfelder.md>
 Spielfeldmarkierung <./organisatorisches/spielfeldmarkierung/index.md>
 ```
 
+## Umfeld
+
+- [Familie / Eltern / Kinder](./umfeld/freunde-familie-eltern-kinder.md)
+
 ```{toctree}
+:hidden:
 :maxdepth: 2
 :caption: Umfeld
 
 Familie / Eltern / Kinder <./umfeld/freunde-familie-eltern-kinder.md>
 ```
 
+## Training
+
+- [Kleinfeld Formationen](./trainingseinheiten/spielformationen-kleinfeld.md)
+- [Leitfaden und Vorlage](./trainingseinheiten/leitfaden-und-vorlage)
+- [Aufbau-Template](./trainingseinheiten/aufbau-template)
+- [Einheiten fuer Eltern erklaert](./trainingseinheiten/fuer-eltern)
+- [Planung](./trainingseinheiten/trainingsplanung.md)
+- [Einheiten](./trainingseinheiten/uebersicht.md)
+
 ```{toctree}
+:hidden:
 :maxdepth: 2
 :caption: Training
 
@@ -43,7 +57,14 @@ Planung <./trainingseinheiten/trainingsplanung.md>
 Einheiten <./trainingseinheiten/uebersicht.md>
 ```
 
+## Spielbetrieb
+
+- [C-Jugend 2026/27](./spielbetrieb/spielbetrieb.md)
+- [D-Jugend 2025/26](./spielbetrieb/2025-2026-archive-d-jugend/d-jugend.md)
+- [C-Jugend 2025/26](./spielbetrieb/2025-2026-archive-c-jugend/c-jugend.md)
+
 ```{toctree}
+:hidden:
 :maxdepth: 2
 :caption: Spielbetrieb
 
@@ -52,7 +73,14 @@ D-Jugend 2025/26 <./spielbetrieb/2025-2026-archive-d-jugend/d-jugend.md>
 C-Jugend 2025/26 <./spielbetrieb/2025-2026-archive-c-jugend/c-jugend.md>
 ```
 
+## DFB / WFV
+
+- [WFV](./dfb-wfv/wfv)
+- [DFB](./dfb-wfv/dfb)
+- [Schulung / Weiterbildung](./dfb-wfv/basis-coach-schulung.md)
+
 ```{toctree}
+:hidden:
 :maxdepth: 2
 :caption: DFB / WFV
 

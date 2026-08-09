@@ -15,6 +15,17 @@ Hier stehen die wichtigsten Seiten fuer die laufende Saison auf einen Blick.
 - [Spiele Hallenrunde 2026/27](./2026-2027-c-jugend-hallenrunde/spiele-hallenrunde.md)
 - [Freundschaftsspiele](./2026-freundschafts-spiele/uebersicht.md)
 
+```{toctree}
+:hidden:
+:maxdepth: 2
+
+C-Jugend Meisterschaft 2026/27 <./2026-2027-c-jugend-meisterschaft/uebersicht.md>
+WFV-Spielplanung C-Jugend 2026/27 <./wfv/wfv.md>
+Spieltage Hinrunde 2026/27 <./2026-2027-c-jugend-meisterschaft/spiele-hinrunde.md>
+Spiele Hallenrunde 2026/27 <./2026-2027-c-jugend-hallenrunde/spiele-hallenrunde.md>
+Freundschaftsspiele <./2026-freundschafts-spiele/uebersicht.md>
+```
+
 ### Saisonblick 2026/27
 
 Diese Tabelle fasst die drei Hauptphasen der Saison kompakt zusammen.
