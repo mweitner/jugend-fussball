@@ -20,7 +20,6 @@ Offizielle Informationen zum Jugendfussball beim TSV Erbach:
 
 Dokumentation <./organisatorisches/dokumentation>
 Teamorganisation <./organisatorisches/teamorganisation.md>
-Spielbetrieb C-Jugend <./spielbetrieb/spielbetrieb.md>
 Standort und Spielfelder <./organisatorisches/standorte-und-spielfelder.md>
 Spielfeldmarkierung <./organisatorisches/spielfeldmarkierung/index.md>
 ```
@@ -42,6 +41,15 @@ Aufbau-Template <./trainingseinheiten/aufbau-template>
 Einheiten fuer Eltern erklaert <./trainingseinheiten/fuer-eltern>
 Planung <./trainingseinheiten/trainingsplanung.md>
 Einheiten <./trainingseinheiten/uebersicht.md>
+```
+
+```{toctree}
+:maxdepth: 2
+:caption: Spielbetrieb
+
+C-Jugend 2026/27 <./spielbetrieb/spielbetrieb.md>
+D-Jugend 2025/26 <./spielbetrieb/2025-2026-archive-d-jugend/d-jugend.md>
+C-Jugend 2025/26 <./spielbetrieb/2025-2026-archive-c-jugend/c-jugend.md>
 ```
 
 ```{toctree}
