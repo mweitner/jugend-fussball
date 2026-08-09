@@ -29,6 +29,7 @@ Die Loesung zum BOS Angriffsspiel Quiz wird erst nach der Quizaufloesung veroeff
 :caption: Juli / August 2026
 
 sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel
+sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel-protokoll
 sportplatz-21.07.2026-bos-angriffsspiel-einfuehrung
 sportplatz-16.07.2026-bos-ballgewinnspiel-vertiefung
 sportplatz-16.07.2026-bos-ballgewinnspiel-vertiefung-protokoll
@@ -46,7 +47,7 @@ sportplatz-07.07.2026-standards-einwurf-freistoesse
 
 | Datum | Schwerpunkt | Status | Standort | Sichtbares Lernziel | Details |
 | --- | --- | --- | --- | --- | --- |
-| 06.08.2026 | BOS - Ballgewinn und Angriffsspiel im Wechsel | Vorbereitet | TSV-FLUTLICHTPLATZ | Den Wechsel zwischen Ballgewinnspiel und Angriffsspiel als Mannschaft erkennen und sauber ausfuehren | [Einheit](./sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel.md) |
+| 06.08.2026 | BOS - Ballgewinn und Angriffsspiel im Wechsel | Durchgefuehrt | TSV-FLUTLICHTPLATZ | Den Wechsel zwischen Ballgewinnspiel und Angriffsspiel als Mannschaft erkennen und sauber ausfuehren | [Einheit](./sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel.md) \| [Protokoll](./sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel-protokoll.md) |
 
 ### Juli 2026
 

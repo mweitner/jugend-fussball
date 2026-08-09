@@ -233,3 +233,6 @@ Reflexionsfragen an die Kinder:
 - "Direkt wenn offen!"
 - "Ballseite zu? Verlagern!"
 - "Erst ordnen, dann beschleunigen!"
+
+Siehe Trainingsprotokoll:
+[sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel-protokoll.md](sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel-protokoll.md)
