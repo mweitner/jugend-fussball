@@ -123,5 +123,7 @@ werden hier aber als stattgefundene Termine fuer die grobe Planung mitgefuehrt.
 
 ## Freundschaftsspiele
 
+- Meisterschaft: [C-Jugend Meisterschaft 2026/27](./c-jugend-meisterschaft-26-2027/uebersicht.md)
+- Spieltage Hinrunde: [Spieltage Hinrunde 2026/27](./c-jugend-meisterschaft-26-2027/spiele-hinrunde.md)
 - Landing Page: [Freundschaftsspiele Uebersicht](./freundschafts-spiele/uebersicht.md)
 - Aktuelles Spiel: [TSV Soeflingen C2 - TSV Erbach (18.07.2026)](./freundschafts-spiele/tsv-soeflingen-c2-18.06.2026.md)
