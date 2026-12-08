@@ -10,6 +10,7 @@ fuer eine systematische, zielgerichtete Trainingsarbeit nach DFB/WFV-Richtlinien
 - [Dokumentation](./organisatorisches/dokumentation)
 - [Teamorganisation](./organisatorisches/teamorganisation.md)
 - [Standort und Spielfelder](./organisatorisches/standorte-und-spielfelder.md)
+- [Urheberrecht und Quellen](./organisatorisches/urheberrecht-und-quellen.md)
 - [Spielfeldmarkierung](./organisatorisches/spielfeldmarkierung/index.md)
 
 ```{toctree}
@@ -20,6 +21,7 @@ fuer eine systematische, zielgerichtete Trainingsarbeit nach DFB/WFV-Richtlinien
 Dokumentation <./organisatorisches/dokumentation>
 Teamorganisation <./organisatorisches/teamorganisation.md>
 Standort und Spielfelder <./organisatorisches/standorte-und-spielfelder.md>
+Urheberrecht und Quellen <./organisatorisches/urheberrecht-und-quellen.md>
 Spielfeldmarkierung <./organisatorisches/spielfeldmarkierung/index.md>
 ```
 

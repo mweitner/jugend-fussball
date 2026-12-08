@@ -85,6 +85,7 @@ Uebersicht der aktiven TSV-Erbach-Standorte:
 | TSV-SPORTHEIM | Sportplatz TSV Erbach am Sportheim | aktiv | Kleinfeldaufbau, D-Jugend Training |
 | TSV-FLUTLICHT | Sportplatz TSV Erbach Flutlichtplatz | aktiv | Abendtraining, dunkle Jahreszeit |
 | TSV-STADION | Sportplatz TSV Erbach Stadion | aktiv | C-Jugend Training/Spiele, Grossfeld |
+| Sporthalle-Erbach | Sporthalle Erbach, Donaustetter Str. 13/15, 89155 Erbach | aktiv | Hallentraining C-Jugend; gemeinsam genutzt von Stadt Erbach, Vereinen und Schule |
 
 Hinweis: Ehemalige SG-Standorte werden nicht mehr als aktive Planungsstandorte
 gefuehrt.

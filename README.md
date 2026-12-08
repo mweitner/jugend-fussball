@@ -116,3 +116,17 @@ die kein Python installiert haben oder unterschiedliche Betriebssysteme nutzen.
 
 Dieses Repo wird persoenlich gepflegt. Inhalte mit Bezug zum TSV Erbach dienen als
 Training- und Austauschkontext fuer die D- und C-Jugend.
+
+## ⚖️ Urheberrecht und externe Quellen
+
+Da dieses Repository und die daraus erzeugte Doku oeffentlich sind, werden nur eigene
+Texte, eigene Aufbereitungen und eigene Darstellungen veroeffentlicht.
+
+Bei externen Plattformen (z. B. ADVANCE.FOOTBALL) gilt:
+
+- Inhalte nur als Quellenhinweis oder Ideenimpuls verwenden
+- keine 1:1 Uebernahme externer Texte
+- keine Screenshots, Grafiken, Videos oder PDF-Inhalte ohne ausdrueckliche Freigabe
+
+Details und Standard-Hinweisbaustein:
+`doc-engine/source/organisatorisches/urheberrecht-und-quellen.md`
