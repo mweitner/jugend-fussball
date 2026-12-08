@@ -32,8 +32,10 @@ Die Loesung zum BOS Angriffsspiel Quiz wird erst nach der Quizaufloesung veroeff
 
 ```{toctree}
 :maxdepth: 1
-:caption: Juli / August 2026
+:caption: Dezember / August / Juli 2026
 
+hallentraining/hallentraining-08.12.2026
+hallentraining/hallentraining-01.12.2026-protokoll
 sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel
 sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel-protokoll
 sportplatz-21.07.2026-bos-angriffsspiel-einfuehrung
@@ -48,6 +50,13 @@ sportplatz-07.07.2026-standards-einwurf-freistoesse
 ```
 
 ## Uebersicht fuer Trainer und Eltern
+
+### Dezember 2026
+
+| Datum | Schwerpunkt | Status | Standort | Sichtbares Lernziel | Details |
+| --- | --- | --- | --- | --- | --- |
+| 08.12.2026 | 1 gegen 1, Hallenhandball, grosses Hallenspiel | Vorbereitet | Sporthalle-Erbach | Schnelle Entscheidungen, sichere Ablage/Passaktionen und Umschalten | [Einheit](./hallentraining/hallentraining-08.12.2026.md) |
+| 01.12.2026 | 1 gegen 1, Hallenhandball, grosses Hallenspiel | Durchgefuehrt | Sporthalle-Erbach | Kleine Gruppen, viel Spielzeit, sichere Hallenhandlung | [Protokoll](./hallentraining/hallentraining-01.12.2026-protokoll.md) |
 
 ### August 2026
 
@@ -64,13 +73,6 @@ sportplatz-07.07.2026-standards-einwurf-freistoesse
 | 14.07.2026 | Ballorientierte Spielphilosophie (BOS) - Ballgewinnspiel | Durchgefuehrt | TSV-SPORTHEIM (Sportheimplatz, Kleinfeld mit 2 Innenfeldern) | Ballgewinn als gemeinsame Reaktion lesen, kompakt verschieben und nach Ballgewinn sofort weiter spielen | [Einheit](./sportplatz-14.07.2026-bos-ballgewinnspiel.md) \| [Protokoll](./sportplatz-14.07.2026-bos-ballgewinnspiel-protokoll.md) |
 | 09.07.2026 | Flugballe, Spielverlagerung, Tiefe im Spiel | Durchgefuehrt | TSV-SPORTHEIM (langes Kleinfeld, 3 Zonen) | Mit Spielverlagerung Tiefe finden und ueber lange Baelle Abschlussaktionen ausloesen | [Einheit](./sportplatz-09.07.2026-flugbaelle-spielverlagerung-tiefe.md) |
 | 07.07.2026 | Standards, Einwurf, Freistoesse | Durchgefuehrt | TSV-SPORTHEIM (2 Kleinfelder) | Standards strukturiert ausfuehren und im Spiel unter Druck wiederholen | [Einheit](./sportplatz-07.07.2026-standards-einwurf-freistoesse.md) \| [Protokoll](./sportplatz-07.07.2026-standards-einwurf-freistoesse-protokoll.md) |
-
-### Dezember 2026
-
-| Datum | Schwerpunkt | Status | Standort | Sichtbares Lernziel | Details |
-| --- | --- | --- | --- | --- | --- |
-| 08.12.2026 | 1 gegen 1, Hallenhandball, grosses Hallenspiel | Vorbereitet | Sporthalle-Erbach | Schnelle Entscheidungen, sichere Ablage/Passaktionen und Umschalten | [Einheit](./hallentraining/hallentraining-08.12.2026.md) |
-| 01.12.2026 | 1 gegen 1, Hallenhandball, grosses Hallenspiel | Durchgefuehrt | Sporthalle-Erbach | Kleine Gruppen, viel Spielzeit, sichere Hallenhandlung | [Protokoll](./hallentraining/hallentraining-01.12.2026-protokoll.md) |
 
 Die Statuswerte in der Uebersicht sind:
 

@@ -73,15 +73,8 @@ Durchführungsbestimmungen. Konkret betrifft dies:
 
 ## Referenzen
 
-### Lokale Dokumente
-
-- **Durchführungsbestimmungen Jugendfußball 2025/2026**
-  Verbindliche Regelungen für Spielbetrieb, Spielerpasswesen, Schiedsrichter, Strafen etc.
-  📄 {download}`DB Jugendfußball 2025/26 <25-09-18-DB_Jugendfussball_2025-26-final.pdf>`
-
-- **Spielfeldübersicht Jugendfußball 2025/2026**
-  Übersicht aller Spielfeldmaße: Kleinspielfeld, Kompaktspielfeld, Norweger-Modell, Normalspielfeld
-  📄 {download}`Spielfelder Jugendfußball 2025/26 <Spielfelder-Jugendfussball-2025_26-1.pdf>`
+Aus urheberrechtlichen Gründen werden in der öffentlichen Doku keine lokalen
+Verbands-PDFs gehostet. Es werden nur offizielle Quellen verlinkt.
 
 ### Web-Referenzen
 

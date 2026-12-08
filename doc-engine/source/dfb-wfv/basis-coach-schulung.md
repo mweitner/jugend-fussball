@@ -26,13 +26,15 @@ Der Lehrgang läuft im „blended-learning"-Format ab mit:
 Die erfolgreiche Teilnahme setzt die vollständige Erfüllung aller Online-Aufgaben und
 die Anwesenheit in den Präsenzterminen voraus.
 
-## Protokoll - Michael Weitner
+## Öffentliche Dokumentation
 
-Hier dokumentiere ich die DFB Basis Coach Durchfuehrung.
+Detailunterlagen aus Lehrgang, Schulung und interner Durchführung wurden aus
+Datenschutz- und Urheberrechtsgründen in den privaten Bereich verschoben.
 
-```{toctree}
-:maxdepth: 1
+In der öffentlichen Doku bleiben:
 
-dfb-basis-coach-2026/dfb-basis-coach-2026.md
-theorieschulungen/11-11-schulung/ergfolgreich-ueber-aussen-angreifen.md
-```
+- die inhaltlichen Leitgedanken,
+- eigene, selbst erstellte Trainingsinhalte,
+- und offizielle Quellenlinks.
+
+Weitere Regeln: [Urheberrecht und Quellen](../organisatorisches/urheberrecht-und-quellen.md)

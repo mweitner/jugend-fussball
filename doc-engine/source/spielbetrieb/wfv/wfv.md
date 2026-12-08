@@ -66,19 +66,25 @@ sichergestellt sein. Dazu gehören insbesondere:
 
 ## Dokumente
 
-Hier sind die aktuell genutzten Unterlagen aus der Jugendleitung verlinkt.
+Hier sind die aktuell genutzten Unterlagen aus der Jugendleitung beschrieben.
+Aus Datenschutz- und Urheberrechtsgründen werden interne Vereinsdokumente in
+dieser öffentlichen Doku nicht direkt verlinkt.
 
 ### RTK
 
-- [RTK Komplett Bezirk Donau-Iller Jugend 2026-27](../../organisatorisches/jugendleitung/planung-c-jugend-2026/RTK%20Komplett%20Bezirk%20Donau-Iller%20Jugend%202026-27.pdf)
+- Intern im Verein: RTK-Unterlagen der Jugendleitung (nicht öffentlich verlinkt).
+- Öffentliche Referenz: <https://www.wuerttfv.de/>
 
 ### Staffeleinteilung
 
-- [C-Junioren Staffeleinteilung Mannschaften 2026-2027 Herbst](../../organisatorisches/jugendleitung/planung-c-jugend-2026/C-Junioren%20Staffeleinteilung%20Mannschaften_2026-2027%20Herbst.pdf)
+- Intern im Verein: Staffeleinteilung der Jugendleitung (nicht öffentlich verlinkt).
+- Öffentliche Referenz: <https://www.wuerttfv.de/spielbetrieb/junioren/>
 
 ### Spielerpass Online
 
-- [Spielerpass Online - Auszug Staffeltag Junioren vom 28.07.2026](../../organisatorisches/jugendleitung/planung-c-jugend-2026/Spielerpass%20Online%20-%20Auszug%20Staffeltag%20Junioren%20vom%2028.07.2026.pdf)
+- Spielerpass-Unterlagen und Auszüge werden intern über die Jugendleitung
+  verwaltet und nicht öffentlich bereitgestellt.
+- Öffentliche Referenz (Login): <https://www.dfbnet.org>
 
 ## Bezug zur Saisonplanung
 

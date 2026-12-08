@@ -11,12 +11,20 @@ leitende Referenz für Spielfreude, Intensität und Wiederholungen in Spielforme
 
 ## Schaubild
 
-![DFB-Schwerpunktdarstellung zur Trainingsphilosophie Deutschland](./dfb-trainingsphilosopie.jpg)
+In der öffentlichen Dokumentation wird hier bewusst **kein Original-Schaubild**
+des DFB eingebunden.
+
+Stattdessen gilt:
+
+- Offizielle Inhalte nur über die Originalquelle aufrufen.
+- Für öffentliche Trainingsunterlagen nur eigene, selbst erstellte Grafiken nutzen.
+- Keine Übernahme externer Verbandsgrafiken ohne ausdrückliche Freigabe.
 
 > **⚠️ Urheberrechtshinweis:** Inhalte und Grafiken des DFB sowie des WFV (z.B. diese
-> Trainingsphilosophie-Darstellung) sind urheberrechtlich geschützt. Diese Dokumentation
-> befindet sich in **privater, nicht-kommerzieller Nutzung** im Rahmen der ehrenamtlichen
-> Trainertätigkeit beim TSV Erbach. Eine Weiterverwendung oder Veröffentlichung bedarf der
-> ausdrücklichen Genehmigung des jeweiligen Rechteinhabers.
+> Trainingsphilosophie-Darstellung) sind urheberrechtlich geschützt. Für diese
+> öffentliche Dokumentation werden daher nur eigene Darstellungen und offizielle
+> Quellenlinks verwendet.
 >
 > Quellen: [DFB Impressum](https://www.dfb.de/en/imprint) · [WFV Impressum](https://www.wuerttfv.de/impressum/)
+
+Weitere Regeln: [Urheberrecht und Quellen](../organisatorisches/urheberrecht-und-quellen.md)

@@ -33,11 +33,23 @@ Grafiken) urheberrechtlich geschützt. Für dieses öffentliche Repo bedeutet da
 - Keine Portal-Screenshots oder Portal-Grafiken einbinden.
 - Portalinhalte nur intern/privat nutzen, nicht öffentlich weitergeben.
 
+## Speziell für DFB/WFV und Schulungsunterlagen
+
+- DFB/WFV-Dokumente, Lehrgangsunterlagen und Verbandsgrafiken nicht als Datei im
+ öffentlichen Repo hosten, sofern keine ausdrückliche Freigabe zur
+ Weiterveröffentlichung vorliegt.
+- Stattdessen auf offizielle Originalquellen verlinken (DFB/WFV-Webseiten).
+- Eigene Zusammenfassungen und eigene Grafiken sind im öffentlichen Repo erlaubt.
+- Unterlagen mit möglichem Personenbezug (z. B. Einwilligungen,
+ Spielerpass-Auszüge, Teilnehmerunterlagen) nur vereinsintern bzw. privat halten.
+
 ## Trennung: privat vs. öffentlich
 
 - Privat abgelegte Unterlagen (z. B. in privaten Repos oder lokal) bleiben privat.
 - Im öffentlichen Repo nur die davon abgeleiteten, selbst erstellten Inhalte pflegen.
 - Öffentliche Dokumente dürfen nicht auf nicht zugängliche private Pfade verweisen.
+- Für interne Arbeitsmaterialien vorzugsweise das private Buch-Repo nutzen:
+ `jugend-fussball-coaching-skript`.
 
 ## Standard-Hinweisbaustein für Trainingseinheiten
 

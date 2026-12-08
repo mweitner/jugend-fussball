@@ -128,7 +128,9 @@ Vielen Dank an Jochen als Hauptorganisator fuer den D-Jugend-Abschluss in Immens
 
 ## 4. Training
 
-![DFB Trainingsphilosophie als Konzeptbild](../../dfb-wfv/dfb-trainingsphilosopie.jpg)
+Hinweis: In der oeffentlichen Doku wird kein Originalbild der
+Trainingsphilosophie eingebunden. Offizielle Quelle:
+<https://www.dfb.de/mehr-fussball/dfb-akademie/trainingsphilosophie-deutschland>
 
 *Konzeptbezug:*
 *[DFB Trainingsphilosophie Deutschland]

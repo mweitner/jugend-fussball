@@ -10,8 +10,8 @@ einer Flanke ein Tor zu machen.
 
 > **Videoaufzeichnung:** Diese Einheit wird mit der VEO-Vereinskamera aufgezeichnet
 > (DFB Basis-Coach Online Phase II+III – Aufgabe: Video im Heimatverein).
-> Einverständniserklärung der Erziehungsberechtigten:
-> [Einverständniserklärung Bild-/Video-/Tonaufnahmen (2013/14)](../../dfb-wfv/dfb-basis-coach-2026/03-online-phase-ii-iii/Online%20Phase%20II+III%20-%204.%20Video%20im%20Heimatverein/einverstaendniss-erkl.-bild-video-tonaufnahmen-2013-14er-02.06.2026.pdf)
+> Einverständniserklärungen der Erziehungsberechtigten werden vereinsintern
+> dokumentiert und sind nicht öffentlich verlinkt.
 
 Grundlage ist die wfv-Schulung „Erfolgreich über außen angreifen und Tore vorbereiten"
 (Bezirk Donau-Iller, Oktober/November 2025).
@@ -24,8 +24,8 @@ Kernprinzip der Schulung (**Wenn-Dann-Regel**):
 Die Einheit folgt dem S-Ü-S-Rhythmus (Spielform – Übungsform – Spielform) nach
 DFB-Ausbildungsphilosophie.
 
-Schulungsunterlagen:
-[Erfolgreich über außen angreifen](../../dfb-wfv/theorieschulungen/11-11-schulung/ergfolgreich-ueber-aussen-angreifen.md)
+Schulungsunterlagen aus dem Lehrgang werden vereinsintern dokumentiert.
+Öffentliche Referenz: <https://www.wuerttfv.de/>
 
 ## Plan
 
