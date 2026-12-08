@@ -18,11 +18,11 @@ und als 1-4-4-2-Grundordnung.
 
 Breite und Tiefe
 
-![BOS Spielfeld Breite und Tiefe](../../../_static/trainingseinheiten/c-jugend-2026/bos/bos-spielfeld-breite-tiefe.png)
+![BOS Spielfeld Breite und Tiefe](../../../_static/trainingseinheiten/c-jugend-2026-2027/bos/bos-spielfeld-breite-tiefe.png)
 
 Positionen im 1-4-4-2
 
-![BOS Spielfeld Positionsbezeichnungen](../../../_static/trainingseinheiten/c-jugend-2026/bos/bos-spielfeld-positionsbezeichnungen.png)
+![BOS Spielfeld Positionsbezeichnungen](../../../_static/trainingseinheiten/c-jugend-2026-2027/bos/bos-spielfeld-positionsbezeichnungen.png)
 
 ## 1-4-4-2 im BOS
 

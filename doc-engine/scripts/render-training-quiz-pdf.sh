@@ -7,7 +7,7 @@ set -euo pipefail
 #   ./doc-engine/scripts/render-training-quiz-pdf.sh <input.md> [output.pdf]
 #
 # If no output path is given, the PDF is written to the standard download
-# location under source/_static/downloads/trainingseinheiten/c-jugend-2026/.
+# location under source/_static/downloads/trainingseinheiten/c-jugend-2026-2027/.
 
 usage() {
   echo "Usage: $0 <input.md> [output.pdf]"
@@ -37,7 +37,7 @@ if ! command -v xelatex >/dev/null 2>&1; then
 fi
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-DEFAULT_DOWNLOAD_DIR="$REPO_ROOT/source/_static/downloads/trainingseinheiten/c-jugend-2026"
+DEFAULT_DOWNLOAD_DIR="$REPO_ROOT/source/_static/downloads/trainingseinheiten/c-jugend-2026-2027"
 
 if [[ -z "$OUTPUT_PDF" ]]; then
   BASE_NAME="$(basename "$INPUT_MD" .md)"
