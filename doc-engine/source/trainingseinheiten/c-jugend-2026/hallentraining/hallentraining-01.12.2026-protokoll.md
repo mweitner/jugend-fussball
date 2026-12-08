@@ -1,4 +1,4 @@
-# Hallentraining 01.12.2026 - Durchgefuehrt
+# Trainingsprotokoll: Di 01.12.2026 - Hallentraining
 
 ## Rahmen
 

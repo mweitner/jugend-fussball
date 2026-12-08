@@ -1,4 +1,4 @@
-# Trainingsplan: Di 08.12.2026 - C-Jugend - Hallentraining (20:00-21:00)
+# Trainingsplan: Di 08.12.2026 - C-Jugend - Thema: Hallentraining (20:00-21:00)
 
 ## Eltern-Kurzblick
 

@@ -2,7 +2,7 @@
 orphan: true
 ---
 
-# Protokoll: Spielerbesprechung & Quizaufloesung – Do 16.07.2026
+# Trainingsprotokoll: Do 16.07.2026 - Spielerbesprechung und Quizaufloesung
 
 **Kontext:** Aufloesung BOS-Quiz Grundlagen (ausgeteilt Di 14.07.2026)
 **Ort:** Vor den Umkleiden / Sportheim (je nach Wetter)

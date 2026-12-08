@@ -55,7 +55,7 @@ sportplatz-07.07.2026-standards-einwurf-freistoesse
 
 | Datum | Schwerpunkt | Status | Standort | Sichtbares Lernziel | Details |
 | --- | --- | --- | --- | --- | --- |
-| 08.12.2026 | 1 gegen 1, Hallenhandball, grosses Hallenspiel | Vorbereitet | Sporthalle-Erbach | Schnelle Entscheidungen, sichere Ablage/Passaktionen und Umschalten | [Einheit](./hallentraining/hallentraining-08.12.2026.md) |
+| 08.12.2026 | Vororientierung, 1 gegen 1, Umschalten, 5 gegen 5 | Durchgefuehrt | Sporthalle-Erbach | Ballan- und mitnahme unter Druck, mutige 1-gegen-1-Entscheidungen und schnelles Umschalten | [Einheit](./hallentraining/hallentraining-08.12.2026.md) |
 | 01.12.2026 | 1 gegen 1, Hallenhandball, grosses Hallenspiel | Durchgefuehrt | Sporthalle-Erbach | Kleine Gruppen, viel Spielzeit, sichere Hallenhandlung | [Protokoll](./hallentraining/hallentraining-01.12.2026-protokoll.md) |
 
 ### August 2026
