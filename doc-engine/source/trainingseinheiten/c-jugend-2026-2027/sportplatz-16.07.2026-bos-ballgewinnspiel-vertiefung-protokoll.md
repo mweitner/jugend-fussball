@@ -7,7 +7,7 @@ orphan: true
 **Trainingsplan:**
 [sportplatz-16.07.2026-bos-ballgewinnspiel-vertiefung.md](sportplatz-16.07.2026-bos-ballgewinnspiel-vertiefung.md)
 **Kontext:** Zweite BOS-Einheit in Folge, Vertiefung Ballgewinnspiel inkl. Pressing-Zonen
-**Trainer:** Michael, Daniel
+**Trainer:** Michäl, Daniel
 
 ---
 
@@ -15,97 +15,97 @@ orphan: true
 
 - Thema: **Ballgewinnspiel und Pressing-Zone** - wo auf dem Feld gewinnen wir
   gemeinsam den Ball?
-- 16 Kinder waren dabei - ein grosses Team, das gut mitgemacht hat.
-- Das Feld war schnell aufgebaut, Training startete puenktlich um 18:00 Uhr.
+- 16 Kinder waren dabei - ein großes Team, das gut mitgemacht hat.
+- Das Feld war schnell aufgebaut, Training startete pünktlich um 18:00 Uhr.
 - Ballgewinnspiel mit Handrollen und Dribbling lief in beiden Spielformen gut
-  und hat den Kindern sichtlich Spass gemacht.
-- Wichtige neue Regel eingefuehrt: Wer kein Trinken dabei hat, kann im Sommer
-  kuenftig nicht mittrainieren.
-- Nach dem Training gab es die Spielerbesprechung mit Quizaufloesung und
+  und hat den Kindern sichtlich Spaß gemacht.
+- Wichtige neue Regel eingeführt: Wer kein Trinken dabei hat, kann im Sommer
+  künftig nicht mittrainieren.
+- Nach dem Training gab es die Spielerbesprechung mit Quizauflösung und
   Preisvergabe.
 
-Weiterfuehrende Links:
+Weiterführende Links:
 
 - Einheit im Detail: [Trainingsplan 16.07.2026](./sportplatz-16.07.2026-bos-ballgewinnspiel-vertiefung.md)
-- C-Jugend Uebersicht: [Uebersicht C-Jugend 2026](./uebersicht.md)
+- C-Jugend Übersicht: [Übersicht C-Jugend 2026](./uebersicht.md)
 
 ---
 
 ## Rahmenbedingungen & Feldaufbau
 
-- **Ort:** TSV-Flutlichtplatz (eine Haelfte, geteilt mit D-Jugend)
-- **Start:** Puenktlich 18:00 Uhr
-- **Aufbau:** Gleicher Aufbau wie Di 14.07. - Aussenfeld mit 2 Innenfeldern
+- **Ort:** TSV-Flutlichtplatz (eine Hälfte, geteilt mit D-Jugend)
+- **Start:** Pünktlich 18:00 Uhr
+- **Aufbau:** Gleicher Aufbau wie Di 14.07. - Außenfeld mit 2 Innenfeldern
   (je 20 m x 20 m) + 2 Jugend-Tore; war schnell aufgebaut
 - **Teilnehmer:** 16 Kinder
 - **Gruppenaufteilung:** 4 Gruppen mit farbigen Leibchen, Einteilung per
-  Durchzaehlen (bewaehrte Methode)
+  Durchzählen (bewährte Methode)
 
 ---
 
 ## Trainingsablauf & Beobachtungen
 
-### Begruessung & Einfuehrung Pressing-Zone (ca. 10 Minuten)
+### Begrüssung & Einführung Pressing-Zone (ca. 10 Minuten)
 
-- Einteilung in 4 Gruppen mit 4 farbigen Leibchen per Durchzaehlen (1-2-3-4) -
+- Einteilung in 4 Gruppen mit 4 farbigen Leibchen per Durchzählen (1-2-3-4) -
   hat schnell und reibungslos funktioniert.
-- Da viele Kinder (auch neue) dabei waren, laenger als geplant (5 min):
-  BOS-Grundidee kurz wiederholt und der heutige Schwerpunkt eingefuehrt.
+- Da viele Kinder (auch neue) dabei waren, länger als geplant (5 min):
+  BOS-Grundidee kurz wiederholt und der heutige Schwerpunkt eingeführt.
 - **Schwerpunkt Pressing-Zone** vorgestellt und mit den Kindern erarbeitet:
-  - **Hinteres Drittel (Tornaehe):** Pressing moeglich, aber kompakt bleiben -
-    Risiko: langer Ball ueberspielt die ganze Mannschaft.
+  - **Hinteres Drittel (Tornähe):** Pressing möglich, aber kompakt bleiben -
+    Risiko: langer Ball überspielt die ganze Mannschaft.
   - **Mittleres Drittel (Mitte):** Pressing mit Absicherung.
-  - **Letztes Drittel (Gegnerische Haelfte):** Hoeheres Risiko, aber Ballgewinn
+  - **Letztes Drittel (Gegnerische Hälfte):** Höheres Risiko, aber Ballgewinn
     direkt vor dem gegnerischen Tor.
 
-### Aufwaermen: Grundordnung & Verschieben mit Zweikampfsimulation (ca. 10 Minuten)
+### Aufwärmen: Grundordnung & Verschieben mit Zweikampfsimulation (ca. 10 Minuten)
 
 - Alle Kinder stellen sich auf die 11 Positionen der Grundordnung 1-4-4-2
   (Mehrfachbesetzung erlaubt).
-- Kommando-Aufwaermen mit Ball in der Hand (Trainer):
-  - Hoehenstaffelung: ganz hinten, hinten, mitte, vorne
+- Kommando-Aufwärmen mit Ball in der Hand (Trainer):
+  - Höhenstaffelung: ganz hinten, hinten, mitte, vorne
   - Breitenstaffelung: links, zentral, rechts
   - Einzelposition: Links-zentral-Hinten (LzH)
   - Bewegungsformen je nach Position: Hampelmann (TS), Hocksprung (Reihe 1),
     Knieheben (Reihe 2)
-- **Erweiterung gegenueber Di:** Daniel wurde auf der ballfernen Seite
+- **Erweiterung gegenüber Di:** Daniel wurde auf der ballfernen Seite
   positioniert, um Ballferne zu simulieren:
-  - Alle schieben zur ballnahen Seite (Michael).
+  - Alle schieben zur ballnahen Seite (Michäl).
   - Langer Ball zu Daniel -> alle schieben auf Daniels Seite.
   - Direkter Bezug zum Heutigen Schwerpunkt: Wo pressen wir? Im hinteren
-    Drittel in Tornaehe - kompakt, ohne Risiko des langen Balls.
+    Drittel in Tornähe - kompakt, ohne Risiko des langen Balls.
 - Lief gut durch, Kinder haben das Verschieben sauber umgesetzt.
 
 ### SF1: Ballgewinnspiel mit Handrollen im Innenfeld (ca. 15-20 Minuten)
 
 - Jeweils 2 Gruppen gleichzeitig: 4 gegen 4 im Innenfeld 20 m x 20 m.
 - Regeln: Ball mit der Hand rollen, 5 Roller zum Mitspieler = 1 Punkt.
-- Hat gut funktioniert und den Kindern sichtlich Spass gemacht.
+- Hat gut funktioniert und den Kindern sichtlich Spaß gemacht.
 - Danach Trinkpause.
 
-### Einfuehrung Trink-Regel
+### Einführung Trink-Regel
 
 - Zum wiederholten Mal waren mehrere Kinder ohne Trinken dabei.
 - Neue Regel klar kommuniziert: **Wer im Sommer kein Trinken dabei hat, kann
   in Zukunft nicht mittrainieren.** Gesundheit und Sicherheit haben Vorrang.
 
-### UF1/SF2: Ballgewinnspiel mit Dribbling ueber Aussenlinie (ca. 20 Minuten)
+### UF1/SF2: Ballgewinnspiel mit Dribbling über Außenlinie (ca. 20 Minuten)
 
-- 4 gegen 4, Ziel: kontrolliert ueber die Aussenlinie ins naechste Feld dribbeln
+- 4 gegen 4, Ziel: kontrolliert über die Außenlinie ins nächste Feld dribbeln
   = 1 Tor.
 - **Progression:**
   1. Ohne Abseits - Pressing schwieriger, vergleichbar mit Pressing im letzten
      Drittel wo der Gegner mit langem Ball hinter die Linie spielen kann.
-  2. Mit Abseitsregel - als BOS-Hilfsmittel fuer das Ballgewinnspiel.
-- Dribbling-Uebung lief gut; Coaching mit simultan/stop/zeitlupe hat die
-  BOS-Aspekte nochmals naeher gebracht.
-- Direkter Bezug zum Testspiel am Samstag (TSV Soeflingen): Ballgewinnspiel als
+  2. Mit Abseitsregel - als BOS-Hilfsmittel für das Ballgewinnspiel.
+- Dribbling-Übung lief gut; Coaching mit simultan/stop/zeitlupe hat die
+  BOS-Aspekte nochmals näher gebracht.
+- Direkter Bezug zum Testspiel am Samstag (TSV Söflingen): Ballgewinnspiel als
   Haupt-Coaching-Punkt vorbereitet.
 
 ### Abbau Innenfelder (ca. 19:00 Uhr)
 
 - Alle Kinder helfen gemeinsam beim Abbau der Innenfelder.
-- Uebergang ins Abschlussspiel.
+- Übergang ins Abschlussspiel.
 
 ### Abschlussspiel (ca. 19:00-19:30 | 30 Minuten)
 
@@ -114,7 +114,7 @@ Weiterfuehrende Links:
 - **Beobachtung:** BOS-Ballgewinnspiel hat im 8-gegen-8 noch nicht gut
   funktioniert:
   - Teilweise wilde Balljagd statt koordiniertem Verschieben.
-  - Vorderste Reihen haben z. T. im letzten Drittel gepresst, waehrend
+  - Vorderste Reihen haben z. T. im letzten Drittel gepresst, während
     Mitspieler noch im ersten Drittel standen - keine gemeinsame Kompaktheit.
   - Eindruck: BOS im Team braucht noch deutlich mehr Trainingszeit und
     Wiederholung bis es wirklich sitzt.
@@ -124,33 +124,33 @@ Weiterfuehrende Links:
 
 - Kurze gemeinsame Reflexion: Wie lief das Ballgewinnspiel im Abschlussspiel?
 - Kinder haben selbst erkannt, dass es noch nicht rund war.
-- Uebergang zur Spielerbesprechung.
+- Übergang zur Spielerbesprechung.
 
-### Spielerbesprechung: Quizaufloesung & Preisvergabe (19:30-20:00)
+### Spielerbesprechung: Quizauflösung & Preisvergabe (19:30-20:00)
 
-- Quizaufloesung: 3-4 ausgewaehlte Fragen gemeinsam besprochen.
+- Quizauflösung: 3-4 ausgewählte Fragen gemeinsam besprochen.
 - Bonuspunkt-Gewinner bekannt gegeben.
 - Quiz-Gewinnerpreise vergeben.
 - Kurze Taktik-Besprechung: Was haben wir in den letzten 2 BOS-Einheiten gelernt?
-- Ausblick naechste Woche: BOS und Angriffsspiel.
+- Ausblick nächste Woche: BOS und Angriffsspiel.
 
-Offiziell veroeffentlichter Loesungsschluessel und Bewertungslogik:
+Offiziell veröffentlichter Lösungsschlüssel und Bewertungslogik:
 
-- [spielerbesprechung-16.07.2026-quizaufloesung-protokoll.md](./spielerbesprechung-16.07.2026-quizaufloesung-protokoll.md)
-- [bos-quiz-grundlagen-u14-u15-loesungen.md](./bos-quiz-grundlagen-u14-u15/bos-quiz-grundlagen-u14-u15-loesungen.md)
+- [spielerbesprechung-16.07.2026-quizauflösung-protokoll.md](./spielerbesprechung-16.07.2026-quizaufloesung-protokoll.md)
+- [bos-quiz-grundlagen-u14-u15-lösungen.md](./bos-quiz-grundlagen-u14-u15/bos-quiz-grundlagen-u14-u15-loesungen.md)
 
 ---
 
 ## Was lief gut?
 
-- Puenktlicher Start um 18:00 Uhr trotz 16 Kindern.
+- Pünktlicher Start um 18:00 Uhr trotz 16 Kindern.
 - Schneller Feldaufbau (gleicher Aufbau wie Di).
-- Gruppenaufteilung per Durchzaehlen hat schnell und reibungslos funktioniert.
-- Erweiterung des Aufwaermens mit Daniel als Zweikampf-Simulation war ein
-  sinnvoller Mehrwert gegenueber Di.
-- Pressing-Zonen wurden mit den Kindern gut erarbeitet und sind verstaendlich
+- Gruppenaufteilung per Durchzählen hat schnell und reibungslos funktioniert.
+- Erweiterung des Aufwärmens mit Daniel als Zweikampf-Simulation war ein
+  sinnvoller Mehrwert gegenüber Di.
+- Pressing-Zonen wurden mit den Kindern gut erarbeitet und sind verständlich
   angekommen.
-- SF1 (Handrollen) und SF2/UF1 (Dribbling) haben den Kindern Spass gemacht und
+- SF1 (Handrollen) und SF2/UF1 (Dribbling) haben den Kindern Spaß gemacht und
   das Ballgewinnspiel greifbar gemacht.
 - Abseitsregel als Hilfsmittel nochmals verankert.
 - Trink-Regel klar und direkt kommuniziert.
@@ -160,7 +160,7 @@ Offiziell veroeffentlichter Loesungsschluessel und Bewertungslogik:
 
 ## Was lief weniger gut / Verbesserungspotenzial?
 
-- Begruessung laenger als 5 Minuten (unvermeidbar bei 16 Kindern inkl. neuer
+- Begrüssung länger als 5 Minuten (unvermeidbar bei 16 Kindern inkl. neuer
   Kinder und inhaltlichem Einstieg Pressing-Zone).
 - BOS im Abschlussspiel (8 gegen 8) funktioniert noch nicht - wilde Balljagd
   statt koordiniertes Pressing; Reihen auseinandergefallen.
@@ -170,20 +170,20 @@ Offiziell veroeffentlichter Loesungsschluessel und Bewertungslogik:
 
 ## Coaching-Beobachtungen
 
-- Das BOS-Ballgewinnspiel ist in Uebungsformen (SF1, SF2/UF1) gut erlernbar und
-  macht den Kindern Spass.
+- Das BOS-Ballgewinnspiel ist in Übungsformen (SF1, SF2/UF1) gut erlernbar und
+  macht den Kindern Spaß.
 - Im freien 8-gegen-8-Spiel fehlt noch die automatisierte gemeinsame Reaktion -
   das braucht deutlich mehr Wiederholungen und Trainingszeit.
 - Simultan/Stop/Zeitlupe-Methode hat weiterhin gute Wirkung.
-- Vorderste Reihen neigen dazu, weit vorne zu pressen ohne Rueckendeckung -
-  zentrales Coaching-Thema fuer die naechsten Einheiten.
+- Vorderste Reihen neigen dazu, weit vorne zu pressen ohne Rückendeckung -
+  zentrales Coaching-Thema für die nächsten Einheiten.
 
 ---
 
 ## Ausblick
 
-- **Samstag, 19.07.2026:** Testspiel gegen TSV Soeflingen - Haupt-Coaching-Punkt:
+- **Samstag, 19.07.2026:** Testspiel gegen TSV Söflingen - Haupt-Coaching-Punkt:
   Ballgewinnspiel, Pressing-Zone gemeinsam kommunizieren.
-- **Naechste Woche:** Zwei Einheiten mit Schwerpunkt BOS und Angriffsspiel.
+- **Nächste Woche:** Zwei Einheiten mit Schwerpunkt BOS und Angriffsspiel.
 - BOS-Kommandos (simultan, stop, zeitlupe, Reihen, Breite) weiter festigen.
 - Kompaktheit nach Ballgewinn als wiederkehrendes Thema einplanen.

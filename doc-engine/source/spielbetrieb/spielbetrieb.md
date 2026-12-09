@@ -7,7 +7,7 @@ Die aktuellsten Inhalte stehen jeweils oben.
 
 ### Direktstart
 
-Hier stehen die wichtigsten Seiten fuer die laufende Saison auf einen Blick.
+Hier stehen die wichtigsten Seiten für die laufende Saison auf einen Blick.
 
 - [C-Jugend Meisterschaft 2026/27](./2026-2027-c-jugend-meisterschaft/uebersicht.md)
 - [WFV-Spielplanung C-Jugend 2026/27](./wfv/wfv.md)
@@ -32,24 +32,24 @@ Diese Tabelle fasst die drei Hauptphasen der Saison kompakt zusammen.
 
 | Bereich | Zeitraum | Hinweis |
 | --- | --- | --- |
-| Vorrunde | Sep. bis Nov. 2026 | Meisterschaft draussen, 11 gegen 11 |
+| Vorrunde | Sep. bis Nov. 2026 | Meisterschaft draußen, 11 gegen 11 |
 | Hallenrunde | Nov. 2026 bis Feb. 2027 | Hallenwettbewerbe und Turniere |
-| Rueckrunde | Mrz. bis Jun. 2027 | Feldspielbetrieb im Fruehjahr |
+| Rückrunde | Mrz. bis Jun. 2027 | Feldspielbetrieb im Frühjahr |
 
 ## Historisch: D-Jugend 2025/26
 
-Die folgenden Inhalte sind vor allem fuer den historischen Hintergrund und die
-fruehere Planung gedacht. Sie sind nicht der Hauptzugang fuer die aktuelle
+Die folgenden Inhalte sind vor allem für den historischen Hintergrund und die
+frühere Planung gedacht. Sie sind nicht der Hauptzugang für die aktuelle
 C-Jugend-Saison.
 
 - [Archiv D-Jugend 2025/26](./2025-2026-archive-d-jugend/d-jugend.md)
-- Erfahrungswerte und Prognose als Planungsinput fuer die C-Jugend
-- Historische Spielbetrieb-Notizen und alte Turnierplaene
+- Erfahrungswerte und Prognose als Planungsinput für die C-Jugend
+- Historische Spielbetrieb-Notizen und alte Turnierpläne
 
 ## Pflege
 
 Dieser Abschnitt beschreibt die Grundlage und die laufende Aktualisierung.
 
-- Grundlage dieser Uebersicht ist der wfv-Rahmenterminkalender Junioren 2026/27.
-- Sobald Staffeleinteilung, Spielplaene und Hallenausschreibungen final vorliegen,
+- Grundlage dieser Übersicht ist der wfv-Rahmenterminkalender Junioren 2026/27.
+- Sobald Staffeleinteilung, Spielpläne und Hallenausschreibungen final vorliegen,
   werden die aktuellen Seiten aktualisiert.

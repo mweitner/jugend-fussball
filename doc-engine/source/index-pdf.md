@@ -3,7 +3,7 @@
 Diese Dokumentation begleitet unsere Arbeit als Jugendtrainer.
 
 Sie deckt Trainingskonzepte, Spielbetrieb und organisatorische Unterlagen
-fuer eine systematische Trainingsarbeit nach DFB/WFV-Richtlinien ab.
+für eine systematische Trainingsarbeit nach DFB/WFV-Richtlinien ab.
 
 ```{toctree}
 :hidden:

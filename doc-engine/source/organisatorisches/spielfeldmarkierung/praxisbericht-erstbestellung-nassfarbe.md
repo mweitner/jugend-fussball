@@ -1,18 +1,18 @@
 # Praxisbericht Erstbestellung Nassmarkierungsfarbe (SPORT-LINES)
 
-Diese Seite dokumentiert den ersten vollstaendigen Bestell- und Vorbereitungslauf fuer
+Diese Seite dokumentiert den ersten vollständigen Bestell- und Vorbereitungslauf für
 Nassmarkierungsfarbe in der Spielfeldmarkierung der Jugendabteilung.
 
-Ziel der Dokumentation ist eine nachvollziehbare Referenz fuer kuenftige Bestellungen:
+Ziel der Dokumentation ist eine nachvollziehbare Referenz für künftige Bestellungen:
 
 - gleiche Reihenfolge der Arbeitsschritte,
 - klare Bestandsangaben,
-- und saubere Uebergabe fuer Lieferung und Wartung.
+- und saubere Übergabe für Lieferung und Wartung.
 
-## 1. Ausgangslage und Ausloeser
+## 1. Ausgangslage und Auslöser
 
-Die Nachbestellung wurde bei Erreichen der 60-Liter-Marke ausgeloest. Die Bestellung
-wurde erstmalig selbststaendig bei SPORT-LINES durchgefuehrt.
+Die Nachbestellung wurde bei Erreichen der 60-Liter-Marke ausgelöst. Die Bestellung
+wurde erstmalig selbstständig bei SPORT-LINES durchgeführt.
 
 Wichtige Ausgangsdaten:
 
@@ -22,28 +22,28 @@ Wichtige Ausgangsdaten:
 
 ## 2. Schritt 1: Fass in 20-Liter-Leerkanister entleert
 
-Das Farbenfass wurde in leere 20-Liter-Kanister umgefuellt. Dabei wurden in Summe drei
-Kanister gefuellt, also nahezu exakt die erwarteten 60 Liter.
+Das Farbenfass wurde in leere 20-Liter-Kanister umgefüllt. Dabei wurden in Summe drei
+Kanister gefüllt, also nahezu exakt die erwarteten 60 Liter.
 
 ```{image} ./images/lager/04-garage-links-hinten-farb-ersatzkanister-20l.jpeg
 :alt: Drei Ersatzkanister
 :width: 50%
 ```
 
-## 3. Schritt 2: Verfuegbaren Restbestand abgesichert
+## 3. Schritt 2: Verfügbaren Restbestand abgesichert
 
-Zusaetzlich befindet sich am Streuwagen noch ein halbvoller Kanister. Zusammen mit den
-abgefuellten Kanistern ergibt sich ein verfuegbarer Restbestand von ca. 70 Litern.
+Zusätzlich befindet sich am Streuwagen noch ein halbvoller Kanister. Zusammen mit den
+abgefüllten Kanistern ergibt sich ein verfügbarer Restbestand von ca. 70 Litern.
 
 ```{image} ./images/streuwagen/01-streuwagen-bei-farb-fass-lagerort.jpeg
 :alt: Streuwagen am Lagerort
 :width: 50%
 ```
 
-## 4. Schritt 3: Fass gemaess Hersteller-Vorgabe gereinigt
+## 4. Schritt 3: Fass gemäß Hersteller-Vorgabe gereinigt
 
-Das Fass wurde im Aussenbereich mit Wasserschlauch gruendlich ausgespuelt. Diese
-Reinigung entspricht der Vorgabe von SPORT-LINES vor der Neubefuellung.
+Das Fass wurde im Außenbereich mit Wasserschlauch gründlich ausgespült. Diese
+Reinigung entspricht der Vorgabe von SPORT-LINES vor der Neubefüllung.
 
 ```{image} ./images/farbfass/farbfass-reinigung-1-n.jpeg
 :alt: Farbfass Reinigung 1
@@ -66,17 +66,17 @@ Der Standort links hinten in der kleinen Garage wurde besenrein vorbereitet:
 
 - Spinnweben entfernt
 - Boden gekehrt
-- Abstellflaeche freigeraeumt
+- Abstellfläche freigeräumt
 
 ```{image} ./images/lager/01-garage-links-hinten-standort-farbfass.jpeg
 :alt: Standort in Garage
 :width: 50%
 ```
 
-## 6. Schritt 5: Endaufbau und Rueckstellung
+## 6. Schritt 5: Endaufbau und Rückstellung
 
 Nach Reinigung und Standortvorbereitung wurde das Fass wieder an den vorgesehenen Platz
-zurueckgestellt. Die drei Ersatzkanister mit den ca. 60 Litern wurden daneben gelagert.
+zurückgestellt. Die drei Ersatzkanister mit den ca. 60 Litern wurden daneben gelagert.
 
 ```{image} ./images/lager/03-garage-links-hinten-farbfass.jpeg
 :alt: Farbfass am Lagerort
@@ -90,18 +90,18 @@ zurueckgestellt. Die drei Ersatzkanister mit den ca. 60 Litern wurden daneben ge
 
 ## 7. Aktueller Status (Stand Erstbestellung)
 
-- Bestellung bei SPORT-LINES wurde ausgeloest
-- Vorbereitung fuer Lieferung wurde vollstaendig durchgefuehrt
-- Aktueller verfuegbarer Bestand: ca. 70 Liter
-- Naechster Trigger: SMS-Ankuendigung ca. 2 Tage vor Anlieferung
-- Liefertag: zusaetzlicher telefonischer Kontakt durch den Fahrer
+- Bestellung bei SPORT-LINES wurde ausgelöst
+- Vorbereitung für Lieferung wurde vollständig durchgeführt
+- Aktueller verfügbarer Bestand: ca. 70 Liter
+- Nächster Trigger: SMS-Ankündigung ca. 2 Tage vor Anlieferung
+- Liefertag: zusätzlicher telefonischer Kontakt durch den Fahrer
 
-## 8. Dokumentationsziel fuer den naechsten Schritt
+## 8. Dokumentationsziel für den nächsten Schritt
 
 Nach der Anlieferung werden folgende Punkte in der Bestellhistorie und im
 Lieferkommunikationsprotokoll nachgetragen:
 
 - Lieferdatum und Uhrzeit
-- tatsaechlich gelieferte Menge
+- tatsächlich gelieferte Menge
 - Ergebnis der Gratis-Wartung am Streuwagen
-- Rueckmeldung von Herrn Starck (Beratung, ggf. Neuanschaffung)
+- Rückmeldung von Herrn Starck (Beratung, ggf. Neuanschaffung)

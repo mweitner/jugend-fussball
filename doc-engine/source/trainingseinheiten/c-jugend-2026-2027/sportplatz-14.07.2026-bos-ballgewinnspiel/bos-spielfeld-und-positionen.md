@@ -5,7 +5,7 @@ orphan: true
 # BOS Spielfeld und Positionen
 
 Diese Seite zeigt die Ortssprache der Ballorientierten Spielphilosophie (BOS)
-auf dem Feld: von ganz hinten bis vorne, von links ueber zentral nach rechts
+auf dem Feld: von ganz hinten bis vorne, von links über zentral nach rechts
 und als 1-4-4-2-Grundordnung.
 
 ## Die Grundlogik
@@ -51,5 +51,5 @@ Vom eigenen Tor aus gelesen:
 
 ## Merksatz
 
-Positionen im BOS beschreiben primaer den Ort auf dem Feld. Die Rolle im Spiel
+Positionen im BOS beschreiben primär den Ort auf dem Feld. Die Rolle im Spiel
 ergibt sich aus der Situation, nicht nur aus der Bezeichnung.

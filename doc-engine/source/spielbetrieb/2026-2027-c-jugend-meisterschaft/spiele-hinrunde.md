@@ -6,15 +6,15 @@ orphan: true
 
 ## Kurzfassung Staffeltag
 
-Mareike war beim Staffeltag und hat fuer uns drei wichtige Punkte mitgebracht:
+Mareike war beim Staffeltag und hat für uns drei wichtige Punkte mitgebracht:
 
-## Offizielle Quelle fuer Abgleich
+## Offizielle Quelle für Abgleich
 
-Masterquelle fuer Spielbetrieb, Ansetzungen und Detaildaten ist **DFBnet**,
-sobald die Daten freigegeben sind und das Trainerteam den Zugang ueber die
+Masterquelle für Spielbetrieb, Ansetzungen und Detaildaten ist **DFBnet**,
+sobald die Daten freigegeben sind und das Trainerteam den Zugang über die
 Jugendleitung erhalten hat.
 
-**fussball.de** nutzen wir zusaetzlich als oeffentliche Sicht- und
+**fussball.de** nutzen wir zusätzlich als öffentliche Sicht- und
 Plausibilitaetsquelle.
 
 - Portal: [fussball.de](https://www.fussball.de/homepage#!/)
@@ -25,33 +25,33 @@ Plausibilitaetsquelle.
 
 Praktischer Abgleich vor Spond-Freigabe:
 
-1. DFBnet-Daten pruefen und uebernehmen (Master)
+1. DFBnet-Daten prüfen und übernehmen (Master)
 2. Wettbewerb und Mannschaft filtern (C-Junioren 2026/27)
-3. Spielnummer, Anstosszeit und Platzbezeichnung pruefen
-4. Heim/Auswaerts, Gegner und Spielort final uebernehmen
+3. Spielnummer, Anstosszeit und Platzbezeichnung prüfen
+4. Heim/Auswärts, Gegner und Spielort final übernehmen
 5. Fussball.de nur als Gegencheck verwenden
 
 Heimspiel-Orga TSV Erbach:
 
 - Spielort bleibt TSV Stadion.
 - Treffpunkt vor Heimspielen ist am Vereinsheim bei den Umkleidekabinen.
-- Nach dem Umziehen gemeinsamer Weg ins Stadion ueber das Tor am Sued-Osten.
+- Nach dem Umziehen gemeinsamer Weg ins Stadion über das Tor am Süd-Osten.
 
 ### 1. Spielerpass Online
 
-- Fuer jeden Spieler muss vor Spielbeginn ein vollstaendiger Spielerpass Online mit
+- Für jeden Spieler muss vor Spielbeginn ein vollständiger Spielerpass Online mit
   gespeichertem Lichtbild im DFBnet einsehbar sein.
-- Die Frist fuer ein Lichtbild betraegt laut Unterlage 10 Tage.
+- Die Frist für ein Lichtbild beträgt laut Unterlage 10 Tage.
 - Ein altes oder fehlendes Bild ist problematisch, auch bei Freundschaftsspielen.
-- Das Lichtbild soll zeitgemaess sein, also nicht aelter als 3 bis maximal 5 Jahre.
-- Auch ein als frei markierter Spieler ohne vollstaendigen Spielerpass ist nicht
+- Das Lichtbild soll zeitgemäß sein, also nicht älter als 3 bis maximal 5 Jahre.
+- Auch ein als frei markierter Spieler ohne vollständigen Spielerpass ist nicht
   spielberechtigt.
 
 ### 2. Rahmenterminkalender 2026/2027
 
 - Start der Hinrunde ist im September 2026.
-- Fuer die C-Junioren-Qualistaffeln sind die Spieltage im Herbst eingeplant.
-- Pokaltermine liegen zusaetzlich unter der Woche.
+- Für die C-Junioren-Qualistaffeln sind die Spieltage im Herbst eingeplant.
+- Pokaltermine liegen zusätzlich unter der Woche.
 - Die Hallenrunde der C-Junioren startet laut RTK Ende November 2026.
 
 ### 3. Unsere Staffeleinteilung
@@ -68,7 +68,7 @@ Gegner in der Staffel:
 3. TSV Erbach
 4. SGM SV Eggingen I
 5. SGM SC Lehr II / Ulmer Norden Jungingen KR
-6. TSG Soeflingen II
+6. TSG Söflingen II
 7. ESC Ulm
 8. VfB Schwarz-Rot Ulm I
 9. VfL Ulm/Neu-Ulm I Kunstrasen
@@ -77,13 +77,13 @@ Gegner in der Staffel:
 
 - Die unten stehenden Paarungen sind als **Arbeitsstand** angelegt.
 - Grundlage sind Staffeleinteilung, Rahmenterminkalender und ein Standard-
-  Bergerplan fuer eine 9er-Staffel.
-- Fuer die Spond-Voranlage nutzen wir als Planungsannahme zunaechst
+  Bergerplan für eine 9er-Staffel.
+- Für die Spond-Voranlage nutzen wir als Planungsannahme zunächst
   **Samstag, 15:30 Uhr Anstoss**.
 - Diese Anstossannahme passt zur bestehenden C-Jugend-Planung im TSV Stadion
   (Samstag, Nachmittag, z. B. 15:30 Uhr).
-- Anstosszeiten, Spielnummern, Spielorte und die endgueltige Heim-/Auswaerts-
-  Reihenfolge muessen nach Veroeffentlichung im DFBnet noch abgeglichen werden.
+- Anstosszeiten, Spielnummern, Spielorte und die endgültige Heim-/Auswärts-
+  Reihenfolge müssen nach Veröffentlichung im DFBnet noch abgeglichen werden.
 - Bei 9 Teams hat jede Mannschaft in der Hinrunde voraussichtlich **8 Spiele und
   1 spielfreien Spieltag**.
 - Empfehlung Spieltagsorganisation: **60 Minuten vor Anstoss am Spielort**
@@ -91,15 +91,15 @@ Gegner in der Staffel:
 - Spond-Standard in diesem Dokument:
   - Treffen am Spielort: 14:30 Uhr
   - Spielbeginn: 15:30 Uhr
-  - Finki-Zeit bei Auswaertsspielen = Fahrzeit + ca. 5 Minuten Puffer
-- Absage-Regel fuer das Trainerteam:
-  - Am Vorabend bis spaetestens 21:00 Uhr (bei Samstagsspielen also Freitag,
+  - Finki-Zeit bei Auswärtsspielen = Fahrzeit + ca. 5 Minuten Puffer
+- Absage-Regel für das Trainerteam:
+  - Am Vorabend bis spätestens 21:00 Uhr (bei Samstagsspielen also Freitag,
     21:00 Uhr) sollten mindestens 13 Zusagen aus dem Spielerkader in Spond
-    vorliegen. Eventuelle Abweichungen koennen vom Trainerteam telefonisch
-    abgeklaert werden.
-  - Am Samstag bis Spielbeginn muessen mindestens 13 Kinder auf dem Sportplatz
+    vorliegen. Eventülle Abweichungen können vom Trainerteam telefonisch
+    abgeklärt werden.
+  - Am Samstag bis Spielbeginn müssen mindestens 13 Kinder auf dem Sportplatz
     anwesend sein.
-  - Wenn gegen diese Regel verstossen wird, behaelt sich das Trainerteam vor,
+  - Wenn gegen diese Regel verstossen wird, behält sich das Trainerteam vor,
     das Spiel abzusagen.
 
 ## Spiel 1
@@ -109,7 +109,7 @@ Gegner in der Staffel:
 - Geplantes Datum: Sa., 19.09.2026
 - Paarung Arbeitsstand: TSV Erbach - VfB Schwarz-Rot Ulm I
 - Modus: Heimspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 1
 
@@ -129,27 +129,27 @@ Spielort:
 
 Treffpunkt:
 
-- Treffen am Spielort (TSV Stadion, Tor am Sued-Osten): 14:30
+- Treffen am Spielort (TSV Stadion, Tor am Süd-Osten): 14:30
 - Umkleiden am Vereinsheim (Donauwinkel 4), danach gemeinsam ins Stadion
 
 Anfahrt:
 
-- Google Maps: [TSV Erbach Vereinsheim / Geschaeftsstelle][maps-erbach]
+- Google Maps: [TSV Erbach Vereinsheim / Geschäftsstelle][maps-erbach]
 
 ## Spiel 2
 
 - Wettbewerb: C Qual.-Staffel 4
 - Geplanter Spieltag: 2
 - Geplantes Datum: Sa., 26.09.2026
-- Paarung Arbeitsstand: TSV Erbach - TSG Soeflingen II
+- Paarung Arbeitsstand: TSV Erbach - TSG Söflingen II
 - Modus: Heimspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 2
 
 Spieldaten:
 
-- Begegnung TSV Erbach - TSG Soeflingen II
+- Begegnung TSV Erbach - TSG Söflingen II
 - Spieldatum Sa., 26.09.2026
 - Anstoss: 15:30 (Planungsannahme bis DFBnet)
 - Spielende: 16:45 (inkl. Halbzeit)
@@ -163,12 +163,12 @@ Spielort:
 
 Treffpunkt:
 
-- Treffen am Spielort (TSV Stadion, Tor am Sued-Osten): 14:30
+- Treffen am Spielort (TSV Stadion, Tor am Süd-Osten): 14:30
 - Umkleiden am Vereinsheim (Donauwinkel 4), danach gemeinsam ins Stadion
 
 Anfahrt:
 
-- Google Maps: [TSV Erbach Vereinsheim / Geschaeftsstelle][maps-erbach]
+- Google Maps: [TSV Erbach Vereinsheim / Geschäftsstelle][maps-erbach]
 
 ## Spiel 3
 
@@ -177,7 +177,7 @@ Anfahrt:
 - Geplantes Datum: Sa., 03.10.2026
 - Paarung Arbeitsstand: TSV Erbach - SGM SV Eggingen I
 - Modus: Heimspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 3
 
@@ -197,12 +197,12 @@ Spielort:
 
 Treffpunkt:
 
-- Treffen am Spielort (TSV Stadion, Tor am Sued-Osten): 14:30
+- Treffen am Spielort (TSV Stadion, Tor am Süd-Osten): 14:30
 - Umkleiden am Vereinsheim (Donauwinkel 4), danach gemeinsam ins Stadion
 
 Anfahrt:
 
-- Google Maps: [TSV Erbach Vereinsheim / Geschaeftsstelle][maps-erbach]
+- Google Maps: [TSV Erbach Vereinsheim / Geschäftsstelle][maps-erbach]
 
 ## Spiel 4
 
@@ -210,8 +210,8 @@ Anfahrt:
 - Geplanter Spieltag: 4
 - Geplantes Datum: Sa., 10.10.2026
 - Paarung Arbeitsstand: TSV Blaustein II - TSV Erbach
-- Modus: Auswaertsspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Modus: Auswärtsspiel
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 4
 
@@ -247,8 +247,8 @@ Anfahrt:
 - Geplanter Spieltag: 5
 - Geplantes Datum: Sa., 17.10.2026
 - Paarung Arbeitsstand: VfL Ulm/Neu-Ulm I Kunstrasen - TSV Erbach
-- Modus: Auswaertsspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Modus: Auswärtsspiel
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 5
 
@@ -261,10 +261,10 @@ Spieldaten:
 - Spieldauer: 70 Min
 
 Spielort:
-  VfL Ulm/Neu-Ulm Vereinsgelaende
+  VfL Ulm/Neu-Ulm Vereinsgelände
   Georg-Elser-Weg 1 + 2
   89075 Ulm
-  Kunstrasen / Sportgelaende
+  Kunstrasen / Sportgelände
 
 Treffpunkt:
 
@@ -284,8 +284,8 @@ Anfahrt:
 - Geplanter Spieltag: 6
 - Geplantes Datum: Sa., 24.10.2026
 - Paarung Arbeitsstand: ESC Ulm - TSV Erbach
-- Modus: Auswaertsspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Modus: Auswärtsspiel
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 6
 
@@ -321,8 +321,8 @@ Anfahrt:
 - Geplanter Spieltag: 7
 - Geplantes Datum: Sa., 07.11.2026
 - Paarung Arbeitsstand: SGM SC Lehr II / Ulmer Norden Jungingen KR - TSV Erbach
-- Modus: Auswaertsspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Modus: Auswärtsspiel
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 7
 
@@ -358,8 +358,8 @@ Anfahrt:
 - Geplanter Spieltag: 8
 - Geplantes Datum: Sa., 14.11.2026
 - Paarung Arbeitsstand: SGM FV Asch-Sonderbuch - TSV Erbach
-- Modus: Auswaertsspiel
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Modus: Auswärtsspiel
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 8
 
@@ -387,7 +387,7 @@ Anfahrt:
 - Treffpunkt Google Maps: [Finki][maps-finki]
 - Route-Link von Finki zum Spielort: <https://maps.app.goo.gl/kYFSwR1j5tDGbGWR9>
 - Fahrzeit (ca.): 23 min
-- Google Maps: [Wolfgang-Mann-Sportgelaende][maps-asch]
+- Google Maps: [Wolfgang-Mann-Sportgelände][maps-asch]
 
 ## Spiel 9
 
@@ -395,11 +395,11 @@ Anfahrt:
 - Geplanter Spieltag: 9
 - Geplantes Datum: Sa., 21.11.2026
 - Arbeitsstand: spielfrei
-- Status: vorlaeufig, mit DFBnet abgleichen
+- Status: vorläufig, mit DFBnet abgleichen
 
 ### Spond Spiel 9
 
-Kein Spond-Spieltag noetig, falls der spielfreie Spieltag durch DFBnet bestaetigt
+Kein Spond-Spieltag nötig, falls der spielfreie Spieltag durch DFBnet bestätigt
 wird.
 
 [maps-erbach]: https://maps.app.goo.gl/JbaJqZjbk9h3a6Td6
@@ -410,10 +410,10 @@ wird.
 [maps-jungingen]: https://www.google.com/maps/search/?api=1&query=Lindenweg+30,+89081+Ulm-Jungingen
 [maps-asch]: https://www.google.com/maps/search/?api=1&query=Am+Pfarrgarten,+89143+Blaubeuren-Asch
 
-## Offene Punkte fuer den DFBnet-Abgleich
+## Offene Punkte für den DFBnet-Abgleich
 
 - Offizielle Spielnummern eintragen
-- Exakte Anstosszeiten ergaenzen
-- Endgueltige Spielorte und Platzoberflaechen nachziehen
-- Heim-/Auswaerts-Reihenfolge pruefen
-- 31.10.2026 als moegliches Ausweich- oder Ferienfenster im Blick behalten
+- Exakte Anstosszeiten ergänzen
+- Endgültige Spielorte und Platzoberflächen nachziehen
+- Heim-/Auswärts-Reihenfolge prüfen
+- 31.10.2026 als mögliches Ausweich- oder Ferienfenster im Blick behalten

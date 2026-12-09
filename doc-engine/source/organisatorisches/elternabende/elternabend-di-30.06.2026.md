@@ -2,7 +2,7 @@
 
 **Termin:** Dienstag, 30.06.2026 | 19:30 – 21:00 Uhr
 
-Diese Seite dient als strukturierter Leitfaden fuer den Elternabend zur Saison 2026/27.
+Diese Seite dient als strukturierter Leitfaden für den Elternabend zur Saison 2026/27.
 
 Sprech- und Ablaufnotizen sind ausgelagert:
 [Elternabend-Notizen](./elternabend-di-30.06.2026-notizen.md)
@@ -31,26 +31,26 @@ Sprech- und Ablaufnotizen sind ausgelagert:
 ![Sprung von der D-Jugend ins Grossfeld](./c-jugend-planung-sprung-auf-grossfeld-11-11.jpg)
 
 - Wechsel von Kleinfeld/Kompaktfeld auf Grossfeld
-- Hoehere spielerische und organisatorische Anforderungen
+- Höhere spielerische und organisatorische Anforderungen
 - Ziel: sportlich und organisatorisch stabil in die neue Saison starten
 
-### Rueckblick: D-Jugend Saison 2025/26
+### Rückblick: D-Jugend Saison 2025/26
 
 - **Saisonstart mit zwei Mannschaften (D1 und D2):** Vorbereitung war gut,
-  der Saisonverlauf war fuer beide Teams sehr unterschiedlich
-- **D1:** Dank starkem 2013er Jahrgang gut aufgestellt; Siege moeglich und
-  wichtig fuer die Motivation
-- **D2:** Grosse Herausforderungen durch fehlende Spieler und schlechten
+  der Saisonverlauf war für beide Teams sehr unterschiedlich
+- **D1:** Dank starkem 2013er Jahrgang gut aufgestellt; Siege möglich und
+  wichtig für die Motivation
+- **D2:** Große Herausforderungen durch fehlende Spieler und schlechten
   Trainingsbesuch
-  - Heimspiel gegen Soeflingen: mit einem Spieler weniger angetreten,
-    nach Verletzung waehrend des Spiels sogar zwei Spieler weniger
+  - Heimspiel gegen Söflingen: mit einem Spieler weniger angetreten,
+    nach Verletzung während des Spiels sogar zwei Spieler weniger
   - Fast zweistellige Niederlage – frustrierte Kinder auf allen Seiten
-- **Lehre fuer die C-Jugend:** Verbindlichkeit bei Spielterminen ist
-  unverzichtbar fuer Spielbetrieb, Teamgeist und Entwicklung aller Kinder
+- **Lehre für die C-Jugend:** Verbindlichkeit bei Spielterminen ist
+  unverzichtbar für Spielbetrieb, Teamgeist und Entwicklung aller Kinder
 
 ### Abschluss: D-Jugend Saison 2025/26 - Immenstaad am Bodensee
 
-Vielen Dank an Jochen als Hauptorganisator fuer den D-Jugend-Abschluss in Immenstaad.
+Vielen Dank an Jochen als Hauptorganisator für den D-Jugend-Abschluss in Immenstaad.
 
 ```{image} ./d-jugend-abschluss-immenstaad-turnier.jpeg
 :alt: D-Jugend Abschluss Immenstaad Turnier
@@ -67,18 +67,18 @@ Vielen Dank an Jochen als Hauptorganisator fuer den D-Jugend-Abschluss in Immens
 
 - Team:
   - Jochen (15 Jahre Jugendtrainer-Erfahrung): allgemeines Fussballtraining,
-   Torwart-Experte, zustaendig fuer Torwarttraining
+   Torwart-Experte, zuständig für Torwarttraining
   - Daniel (5 Jahre Erfahrung): Fussballtraining und Taktik
-  - Michael (3 Jahre Erfahrung): Fussballtraining
+  - Michäl (3 Jahre Erfahrung): Fussballtraining
   - Josi: Athletic Coach (Athletik, Koordination, Belastungssteuerung)
-- Spielorganisation wird im Trainerteam nach Bedarf und Verfuegbarkeit aufgeteilt
-- Erreichbarkeit und Kommunikation ueber Telefon, WhatsApp, und Spond
+- Spielorganisation wird im Trainerteam nach Bedarf und Verfügbarkeit aufgeteilt
+- Erreichbarkeit und Kommunikation über Telefon, WhatsApp, und Spond
 - Zusammenarbeit zwischen Trainern und Eltern mit festen Ansprechpartnern
 
-### Was ihr von uns Trainern erwarten koennt
+### Was ihr von uns Trainern erwarten könnt
 
 - **Strukturiertes Training:** Jede Einheit ist vorbereitet mit klarem Schwerpunkt
-  auf Spielverstaendnis, Technik und Athletik
+  auf Spielverständnis, Technik und Athletik
 - **Entwicklungsorientierung:** Jedes Kind hat Chancen auf Einsatzzeit und Fortschritt
   – Leistung entscheidet, nicht Herkunft oder Status
 - **Faire Kommunikation:** Wir sprechen Probleme direkt an; bei Fragen oder Anliegen
@@ -94,31 +94,31 @@ Vielen Dank an Jochen als Hauptorganisator fuer den D-Jugend-Abschluss in Immens
 
 ![TSV Erbach Mannschaft nach Turniersieg](./erbach-turniersieg-d-jugend-2013.jpeg)
 
-- Fuer die Saison 2026/27 werden zwei gleichwertige Wege offen geprueft
+- Für die Saison 2026/27 werden zwei gleichwertige Wege offen geprüft
 - Beide Optionen haben klare Chancen und organisatorische Voraussetzungen
 
-### Option 1: Eigenstaendige TSV Erbach Mannschaft
+### Option 1: Eigenständige TSV Erbach Mannschaft
 
 - 11er Mannschaft unter TSV Erbach mit Training und Heimspielen in Erbach
 - Geplanter Kader: **17 Kinder**
   - **16 Kinder (Jahrgang 2013):** Hauptjahrgang der C-Jugend
-  - **1 Kind (Jahrgang 2012):** Uebergangsjahrgang
-- Staerken: klare Vereinsidentitaet, kurze Wege, hohe individuelle Spielanteile
-- Voraussetzung: sehr hohe Verbindlichkeit bei Zu- und Absagen fuer einen stabilen Spielbetrieb
+  - **1 Kind (Jahrgang 2012):** Übergangsjahrgang
+- Stärken: klare Vereinsidentität, kurze Wege, hohe individuelle Spielanteile
+- Voraussetzung: sehr hohe Verbindlichkeit bei Zu- und Absagen für einen stabilen Spielbetrieb
 
 ### Option 2: Spielgemeinschaft mit SV Ringingen
 
-- Bildung einer Spielgemeinschaft fuer die C-Jugend Saison 2026/27
-- Groesserer und in der Breite leistungsfaehigerer Kader
-- Staerken: mehr personelle Reserven und mehr Flexibilitaet bei Ausfaellen
+- Bildung einer Spielgemeinschaft für die C-Jugend Saison 2026/27
+- Größerer und in der Breite leistungsfähigerer Kader
+- Stärken: mehr personelle Reserven und mehr Flexibilität bei Ausfällen
 - Voraussetzung: abgestimmte Organisation zwischen beiden Vereinen (Training, Spieltage, Kommunikation)
 
 ### Gemeinsames Ziel
 
 - Gemeinsames Ziel beider Optionen ist eine stabile 11er Mannschaft
 - Trainings- und Spielort ist das TSV Erbach Stadion
-- Die Entscheidung wird im Sinne der bestmoeglichen Entwicklung und Spielpraxis aller Kinder getroffen
-- Transparente Kommunikation zu Ablauf, Zeitplan und naechsten Schritten erfolgt ueber Spond und Elternabende
+- Die Entscheidung wird im Sinne der bestmöglichen Entwicklung und Spielpraxis aller Kinder getroffen
+- Transparente Kommunikation zu Ablauf, Zeitplan und nächsten Schritten erfolgt über Spond und Elternabende
 
 ![TSV Erbach C-Jugend Mannschaftsfoto](./erbach-turniersieg-d-jugend-2013-alle.jpeg)
 
@@ -128,7 +128,7 @@ Vielen Dank an Jochen als Hauptorganisator fuer den D-Jugend-Abschluss in Immens
 
 ## 4. Training
 
-Hinweis: In der oeffentlichen Doku wird kein Originalbild der
+Hinweis: In der öffentlichen Doku wird kein Originalbild der
 Trainingsphilosophie eingebunden. Offizielle Quelle:
 <https://www.dfb.de/mehr-fussball/dfb-akademie/trainingsphilosophie-deutschland>
 
@@ -138,8 +138,8 @@ Trainingsphilosophie eingebunden. Offizielle Quelle:
 
 ### Trainingskonzept
 
-- Schrittweiser Uebergang von 9-gegen-9 (D-Jugend, normales D-Jugend-Feld) auf 11-gegen-11
-- Schwerpunkt auf Spielverstaendnis, Positionierung und Umschalten
+- Schrittweiser Übergang von 9-gegen-9 (D-Jugend, normales D-Jugend-Feld) auf 11-gegen-11
+- Schwerpunkt auf Spielverständnis, Positionierung und Umschalten
 - Altersgerechte Belastungssteuerung und Wiederholungsprinzipien
 - DFB Basis-Coach Leitidee: Wahrnehmung -> Verstehen -> Entscheiden -> Handeln
   als Kernprozess jeder Spielsituation
@@ -151,7 +151,7 @@ Trainingsphilosophie eingebunden. Offizielle Quelle:
 - Trainingsbeginn Anfang September 2026.
 - Erste Einheiten: Dienstag, 15.09.2026 und Donnerstag, 17.09.2026.
 - Trainings- und Spielort: TSV Stadion Erbach.
-- Aenderungen werden fruehzeitig ueber Spond kommuniziert.
+- Änderungen werden frühzeitig über Spond kommuniziert.
 
 ```{raw} latex
 \newpage
@@ -162,27 +162,27 @@ Trainingsphilosophie eingebunden. Offizielle Quelle:
 ### Kompakte Monatsansicht Sep 2026 bis Jul 2027
 
 - **Sep 2026:** Trainingsstart, Pokal Runde 1, Ligastart.
-  Orga: Verfuegbarkeit in Spond frueh und verbindlich melden.
+  Orga: Verfügbarkeit in Spond früh und verbindlich melden.
 - **Okt 2026:** Ligabetrieb stabilisieren, Pokal Runde 2 (bei Qualifikation).
-  Orga: Fahrdienste fuer Auswaertsspiele frueh planen.
+  Orga: Fahrdienste für Auswärtsspiele früh planen.
 - **Nov 2026:** Pokal Runde 3 (bei Qualifikation), letzter Spieltag vor Winterpause.
   Orga: Hallenphase und Winterorganisation abstimmen.
 - **Dez 2026:** Hallentraining und erste Hallenturniere/Einladungen.
   Orga: Hallenfahrten und Helferplanung vorbereiten.
 - **Jan 2027:** Hallen-Hauptmonat mit Sparkassen JuniorCup/Bezirk und TSV-Turnier.
   Orga: Heimturnier mit Aufbau, Bewirtung und Abbau absichern.
-- **Feb 2027:** Hallenphase abschliessen, ggf. Testspiele.
-  Orga: Rueckrunden-Verfuegbarkeit abstimmen.
-- **Mrz 2027:** Rueckrundenstart Liga, Pokal Viertelfinale (bei Qualifikation).
+- **Feb 2027:** Hallenphase abschließen, ggf. Testspiele.
+  Orga: Rückrunden-Verfügbarkeit abstimmen.
+- **Mrz 2027:** Rückrundenstart Liga, Pokal Viertelfinale (bei Qualifikation).
   Orga: Spieltagslogistik auf Feldbetrieb umstellen.
 - **Apr 2027:** Ligaspiele und Pokal Halbfinale (bei Qualifikation).
-  Orga: Kontinuitaet bei Fahrdiensten und Zusagen halten.
+  Orga: Kontinuität bei Fahrdiensten und Zusagen halten.
 - **Mai 2027:** Endspurt Liga und Pokalfinale (bei Qualifikation).
-  Orga: Helfer fuer Heimspiele und Abschlussevents planen.
+  Orga: Helfer für Heimspiele und Abschlussevents planen.
 - **Jun 2027:** letzter Spieltag und gemeinsamer Saisonabschluss.
   Orga: Saisonfazit und offene Aufgaben abstimmen.
-- **Jul 2027:** Zeltlager/Sommerturnier und Uebergang in neue Saison.
-  Orga: Abschlussorganisation und fruehe Sommerabstimmungen.
+- **Jul 2027:** Zeltlager/Sommerturnier und Übergang in neue Saison.
+  Orga: Abschlussorganisation und frühe Sommerabstimmungen.
 
 **Details zum Nachlesen:**
 [Spielbetrieb C-Jugend 2026/27](../../spielbetrieb/spielbetrieb.md)
@@ -197,53 +197,53 @@ Hinweis: Pokaltermine sind ab Runde 2 nur bei sportlicher Qualifikation relevant
 
 ### Spielpraxis
 
-- Spielpraxis ist neben dem Training **das Wichtigste** fuer die Entwicklung
-- Jede gespielte Minute bringt Fortschritt – fuer Technik, Taktik und Selbstvertrauen
-- **Bitte im September und Oktober jeden Spieltermin terminlich moeglich machen** und
+- Spielpraxis ist neben dem Training **das Wichtigste** für die Entwicklung
+- Jede gespielte Minute bringt Fortschritt – für Technik, Taktik und Selbstvertraün
+- **Bitte im September und Oktober jeden Spieltermin terminlich möglich machen** und
   den Kindern die Chance auf Spielpraxis geben
-- Die Einstufung in der Qualifikationsstaffel (QS) hat Konsequenzen fuer den weiteren
+- Die Einstufung in der Qualifikationsstaffel (QS) hat Konsequenzen für den weiteren
   Saisonverlauf:
   - **1. Platz** der QS: Berechtigung zur **Talentrunde** (Turniersystem mit Aufstieg
-    ueber mehrere Turniertage bis zur Bezirksendrunde)
-  - **Plaetze 3–4:** Leistungsstaffeln; **Plaetze 5–8:** Kreisstaffeln
+    über mehrere Turniertage bis zur Bezirksendrunde)
+  - **Plätze 3–4:** Leistungsstaffeln; **Plätze 5–8:** Kreisstaffeln
 - Trainingsbeginn: ca. **Mitte September** nach den Sommerferien
 
-### Vorbereitung waehrend der Sommerferien
+### Vorbereitung während der Sommerferien
 
-- **Ausdauer:** mind. 2x pro Woche 3 km locker joggen fuer die Grundlagenausdauer
-  (das groessere Feld und die laengere Spielzeit in der C-Jugend erfordern mehr Ausdauer
+- **Ausdauer:** mind. 2x pro Woche 3 km locker joggen für die Grundlagenausdauer
+  (das größere Feld und die längere Spielzeit in der C-Jugend erfordern mehr Ausdauer
   als in der D-Jugend)
-- **Ballkontakte:** kein Tag ohne Ball – in der Freizeit kicken, gegen eine Mauer
-  spielen fuer bessere Passsicherheit und Technik
+- **Ballkontakte:** kein Tag ohne Ball – in der Freizeit kicken, gegen eine Maür
+  spielen für bessere Passsicherheit und Technik
 
 ### Vorbereitung am Spieltag
 
-- **Vorabend (Freitag):** Fruehzeitig schlafen, nicht bei Kumpels uebernachten
-  (Muedigkeit wirkt sich stark auf die Leistung aus)
+- **Vorabend (Freitag):** Frühzeitig schlafen, nicht bei Kumpels übernachten
+  (Müdigkeit wirkt sich stark auf die Leistung aus)
 - **Spieltag selbst:** Kein "Zocken" am Handy oder Tablet vor dem Spiel
-  (beeintraechtigt Augen und Raumgefuehl)
+  (beeinträchtigt Augen und Raumgefühl)
 
-### Ernaehrung und Sport
+### Ernährung und Sport
 
-- Taeglich Wasser oder ungesuessten Tee trinken; keine Softdrinks oder Energy Drinks
+- Täglich Wasser oder ungesüssten Tee trinken; keine Softdrinks oder Energy Drinks
 - Kein Koffein ab Mittags
 - Athletiktraining (Koordination, Belastungssteuerung) wird durch unsere Athletic
   Coach **Josi** abgedeckt – gute Erfahrungen aus der D-Jugend
-- Eigenverantwortliche Vorbereitung der Kinder (Schlafen, Ernaehrung, Bewegung
-  in der Freizeit) bleibt wichtig und ergaenzt das Training
+- Eigenverantwortliche Vorbereitung der Kinder (Schlafen, Ernährung, Bewegung
+  in der Freizeit) bleibt wichtig und ergänzt das Training
 
 ## 7. Umfeld - Erwartungen an Eltern und Kinder
 
 *Hintergrund: Abgeleitet aus der DFB-Basis-Lizenz-Ausbildung und den Erfahrungen
 der D-Jugend-Saison 2025/26.*
 
-### Kurzfassung fuer den Elternabend
+### Kurzfassung für den Elternabend
 
 - Wir sind ein Team: Eltern, Kinder und Trainer ziehen gemeinsam.
-- Verbindlichkeit ist Pflicht: Zu-/Absagen fruehzeitig und nur ueber Spond.
-- Seitenlinie ist Support-Zone: anfeuern ja, Eltern-Coaching nein.
-- Spielbetrieb braucht Mithilfe: Fahrdienste, Trikotwaesche, Helferdienste.
-- Unser Ziel: Entwicklung, Freude und Stabilitaet fuer alle Kinder.
+- Verbindlichkeit ist Pflicht: Zu-/Absagen frühzeitig und nur über Spond.
+- Seitenlinie ist Support-Zone: anfeürn ja, Eltern-Coaching nein.
+- Spielbetrieb braucht Mithilfe: Fahrdienste, Trikotwäsche, Helferdienste.
+- Unser Ziel: Entwicklung, Freude und Stabilität für alle Kinder.
 
 **Details zum Nachlesen:**
 [Umfeld: Freunde, Familie, Eltern und Kinder](../../umfeld/freunde-familie-eltern-kinder.md)
@@ -256,8 +256,8 @@ der D-Jugend-Saison 2025/26.*
 
 ![Teamorganisation und Treffpunkt](./c-jugend-planung-teamorganisation-finki-treffpunkt.jpg)
 
-- Spond bleibt der verbindliche Kanal fuer Training, Spiele und Veranstaltungen
-- Zu- und Absagen erfolgen ausschliesslich ueber Spond
+- Spond bleibt der verbindliche Kanal für Training, Spiele und Veranstaltungen
+- Zu- und Absagen erfolgen ausschließlich über Spond
 - WhatsApp bleibt ein informeller Eltern-only-Kanal (z. B. Fahrgemeinschaften)
 - Veranstaltungen wie Helferdienste, Abschlussfeiern und Turniere werden zentral in
  Spond geplant
@@ -276,15 +276,15 @@ der D-Jugend-Saison 2025/26.*
 
 ## 10. Abschluss: Fragen und Sonstiges
 
-- Offene Fragen der Eltern sammeln und direkt klaeren
+- Offene Fragen der Eltern sammeln und direkt klären
 - Offene Punkte mit Verantwortlichkeiten und Termin versehen
-- Naechste Schritte bis Saisonstart transparent festhalten
+- Nächste Schritte bis Saisonstart transparent festhalten
 
 ---
 
-## Beschlussbild fuer den Elternabend
+## Beschlussbild für den Elternabend
 
-- Sportlicher Uebergang auf das Grossfeld ist gestartet
+- Sportlicher Übergang auf das Grossfeld ist gestartet
 - Gemeinsames Ziel ist eine stabile 11er Mannschaft in der Saison 2026/27
 - Trainings- und Spielort ist das TSV Erbach Stadion
-- Verbindliche Teamorganisation laeuft ueber Spond
+- Verbindliche Teamorganisation läuft über Spond

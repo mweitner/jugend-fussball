@@ -3,12 +3,12 @@
 Diese Seite zeigt Fotos und visuelle Dokumentationen der Feldmarkierungsausrüstung,
 des Lagers und der richtigen Bedienung.
 
-## 🔗 Aktuelle Praxisberichte
+## Aktuelle Praxisberichte
 
 - [Praxisbericht Erstbestellung Nassfarbe](./praxisbericht-erstbestellung-nassfarbe.md)
    mit kompletter Schritt-für-Schritt-Dokumentation und Bildern.
 
-## 📸 Status der Fotodokumentation
+## Status der Fotodokumentation
 
 **Aktuell:** Fotos müssen noch aufgenommen und eingefügt werden.
 
@@ -16,7 +16,7 @@ Diese Seite wird schrittweise mit Bildern gefüllt. Unterstützung willkommen!
 
 ---
 
-## 🛠️ Handhaspel & Schnüre
+## ️ Handhaspel & Schnüre
 
 ### Zielbilder für Handhaspel & Schnüre
 
@@ -32,11 +32,11 @@ Falls du Fotos machst, bitte folgende Details dokumentieren:
 
 - **Format:** JPG oder PNG, min. 1920x1080 Pixel
 - **Beschreibung:** Kurze Bildunterschrift (2–3 Sätze)
-- **Fehler:** Falls Fehler sichtbar sind (z.B. Risse) → annotieren
+- **Fehler:** Falls Fehler sichtbar sind (z.B. Risse) -> annotieren
 
 ---
 
-## 🚗 Nassfarbe-Streuwagen
+## Nassfarbe-Streuwagen
 
 ### Zielbilder für den Nassfarbe-Streuwagen
 
@@ -49,7 +49,7 @@ Falls du Fotos machst, bitte folgende Details dokumentieren:
 
 ---
 
-## 🧴 Fass & Zubehör
+## Fass & Zubehör
 
 ### Zielbilder für Fass & Zubehör
 
@@ -61,7 +61,7 @@ Falls du Fotos machst, bitte folgende Details dokumentieren:
 
 ---
 
-## 🏢 Geräteraum
+## Geräteraum
 
 ### Zielbilder für den Geräteraum
 
@@ -88,7 +88,7 @@ Falls du Fotos machst, bitte folgende Details dokumentieren:
 
 ---
 
-## 👥 Teams & Personen
+## Teams & Personen
 
 ### Feldmarkierungs-Koordinator
 
@@ -100,7 +100,7 @@ Falls du Fotos machst, bitte folgende Details dokumentieren:
 
 ---
 
-## 📋 Bedienungs-Anleitungen (Visuell)
+## Bedienungs-Anleitungen (Visuell)
 
 ### Schritt-für-Schritt Handhaspel
 
@@ -163,7 +163,7 @@ Falls du Fotos machst, bitte folgende Details dokumentieren:
 
 ---
 
-## 🎬 Video-Tutorials (Geplant)
+## Video-Tutorials (Geplant)
 
 Falls möglich, könnten kurze Video-Clips helfen:
 
@@ -174,7 +174,7 @@ Falls möglich, könnten kurze Video-Clips helfen:
 
 ---
 
-## 📝 Bildbeschriftungen (Texte)
+## Bildbeschriftungen (Texte)
 
 ### Vorlage für Bildunterschriften
 
@@ -188,13 +188,13 @@ Wichtige Details:
 - [Punkt 2]
 
 Häufige Fehler:
-- ❌ [Fehler 1]
-- ❌ [Fehler 2]
+-  [Fehler 1]
+-  [Fehler 2]
 ```
 
 ---
 
-## 🖼️ Dateiverwaltung
+## ️ Dateiverwaltung
 
 ### Ordnerstruktur für Fotos
 
@@ -224,12 +224,12 @@ Häufige Fehler:
 ### Benennungs-Konvention
 
 - **Format:** `NN-beschreibung.jpg` (z.B. `01-uebersicht.jpg`)
-- **Größe:** Min. 1920×1080, Max. 5 MB
+- **Größe:** Min. 1920x1080, Max. 5 MB
 - **Format:** JPG oder PNG
 
 ---
 
-## 👥 Beitragen: Fotos einreichen
+## Beitragen: Fotos einreichen
 
 Du hast gute Fotos für diese Seite? Super! Bitte:
 
@@ -253,16 +253,16 @@ Max Müller
 
 ---
 
-## ⚠️ Leitlinie: Was macht ein gutes Dokumentationsfoto?
+## ️ Leitlinie: Was macht ein gutes Dokumentationsfoto?
 
-✅ **Gut:**
+ **Gut:**
 
 - Klare, helle Beleuchtung
 - Scharfes, gut fokussiertes Bild
 - Relevant zum Thema
 - Mehrere Perspektiven/Winkel
 
-❌ **Schlecht:**
+ **Schlecht:**
 
 - Zu dunkel, verschwommen, unscharf
 - Zu klein, zu großer Ausschnitt
@@ -271,7 +271,7 @@ Max Müller
 
 ---
 
-## 📞 Kontakt für Fotobeiträge
+## Kontakt für Fotobeiträge
 
 **Koordinator (Feldmarkierungs-Verantwortlicher):**
 

@@ -1,6 +1,6 @@
-# Leitfaden und Vorlage fuer Trainingseinheiten
+# Leitfaden und Vorlage für Trainingseinheiten
 
-Damit Trainingseinheiten als Kommunikationsmittel fuer Trainerteam, Spieler und
+Damit Trainingseinheiten als Kommunikationsmittel für Trainerteam, Spieler und
 Eltern funktionieren, nutzen wir einen einheitlichen Aufbau.
 
 ## Empfohlene Struktur pro Einheit
@@ -8,7 +8,7 @@ Eltern funktionieren, nutzen wir einen einheitlichen Aufbau.
 1. Kontext
 2. Plan (Datum, Zeit, Gruppe, Trainer, Standort, Feldaufbau, Material)
 3. Lernziele (2-4 klare Ziele)
-4. Ablauf in Bloecken mit Zeiten
+4. Ablauf in Blöcken mit Zeiten
 5. Coachingpunkte je Block
 6. Organisation und Sicherheitsaspekte
 7. Reflexion nach der Einheit
@@ -16,43 +16,43 @@ Eltern funktionieren, nutzen wir einen einheitlichen Aufbau.
 ## Ursprung des S-Ü-S-Modells
 
 Unser Ablauf orientiert sich am didaktischen Prinzip S-Ü-S
-(Spielen - Ueben - Spielen).
+(Spielen - Üben - Spielen).
 
 Als Merkhilfe nutzen wir das Wortspiel "SÜSS-Modell".
 
 Der Ursprung liegt im DFB- und WFV-Ausbildungskontext und wird in der
-DFB-Basis-Coach-Schulung als zentraler Aufbau fuer kind- und
+DFB-Basis-Coach-Schulung als zentraler Aufbau für kind- und
 jugendgerechtes Training vermittelt.
 
-Fuer unsere Dokumentation bedeutet das:
+Für unsere Dokumentation bedeutet das:
 
 - Erst eine Spielform mit klarem Schwerpunkt (Problem sichtbar machen).
-- Danach passende Uebungsform(en) fuer gezielte Wiederholungen.
-- Anschliessend wieder Spielform(en), um den Lerntransfer unter Gegnerdruck
- zu pruefen.
+- Danach passende Übungsform(en) für gezielte Wiederholungen.
+- Anschließend wieder Spielform(en), um den Lerntransfer unter Gegnerdruck
+ zu prüfen.
 
-## Kurzcheck vor Veroeffentlichung
+## Kurzcheck vor Veröffentlichung
 
 - Ist der Schwerpunkt klar benannt?
 - Sind Zielgruppe und Jahrgang eindeutig?
 - Sind Dauer und Belastung realistisch?
 - Sind Standort-ID, Feld-ID(s) und Aufbaucode eindeutig?
 - Sind Material und Feldaufbau nachvollziehbar?
-- Sind Lernziele fuer Eltern verstaendlich formuliert?
-- Sind in Uebersichtstabellen/-listen die Einheiten **historisch absteigend** sortiert
-  (neueste Einheit ganz oben)?
+- Sind Lernziele für Eltern verständlich formuliert?
+- Sind in Übersichtstabellen/-listen die Einheiten **historisch absteigend** sortiert
+  (neüste Einheit ganz oben)?
 
-## Abkuerzungen im Ablauf
+## Abkürzungen im Ablauf
 
-Fuer kurze und einheitliche Ablaufplaene verwenden wir folgende Kürzel:
+Für kurze und einheitliche Ablaufpläne verwenden wir folgende Kürzel:
 
 - SFx = Spielform x
-- UFx = Uebungsform x
+- UFx = Übungsform x
 
 Beispiel:
 
 - SF1 = erste Spielform im Hauptteil
-- UF1 = erste Uebungsform im Hauptteil
+- UF1 = erste Übungsform im Hauptteil
 - SF2 = zweite Spielform im Hauptteil
 
 ## Copy-Paste Vorlage

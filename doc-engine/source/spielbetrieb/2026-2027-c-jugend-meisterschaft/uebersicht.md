@@ -4,14 +4,14 @@ orphan: true
 
 # C-Jugend Meisterschaft 2026/27
 
-Diese Seite sammelt die Meisterschaftsplanung der C-Jugend fuer die Saison
+Diese Seite sammelt die Meisterschaftsplanung der C-Jugend für die Saison
 2026/27.
 
 ## Schnellzugriff
 
 - [Spieltage Hinrunde 2026/27](./spiele-hinrunde.md)
 
-## Uebersicht
+## Übersicht
 
 | Bereich | Stand | Details |
 | --- | --- | --- |
@@ -22,6 +22,6 @@ Diese Seite sammelt die Meisterschaftsplanung der C-Jugend fuer die Saison
 ## Hinweise
 
 - Diese Seiten sind Arbeitsstand, bis der offizielle Spielplan im DFBnet
-  veroeffentlicht ist.
-- Paarungen, Spielorte, Anstosszeiten und Spielnummern muessen danach final
+  veröffentlicht ist.
+- Paarungen, Spielorte, Anstosszeiten und Spielnummern müssen danach final
   nachgezogen werden.

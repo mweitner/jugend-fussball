@@ -1,12 +1,12 @@
 # Elternabende
 
-Uebersicht und Unterlagen fuer Elternabende im Jugendbereich.
+Übersicht und Unterlagen für Elternabende im Jugendbereich.
 
 ## Ziel
 
 - Transparente Kommunikation mit Eltern und Spielern
-- Klare Saisonplanung fuer Training, Spiele und Organisation
-- Verbindliche Absprachen fuer den Teamalltag
+- Klare Saisonplanung für Training, Spiele und Organisation
+- Verbindliche Absprachen für den Teamalltag
 
 ## Termine und Unterlagen
 

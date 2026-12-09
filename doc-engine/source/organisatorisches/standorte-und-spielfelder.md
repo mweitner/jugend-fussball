@@ -1,84 +1,84 @@
 # Trainingstandorte und Spielfelder
 
 Diese Seite definiert ein einheitliches Standort- und Feldschema, damit
-Trainingseinheiten im Team ohne Rueckfragen vorbereitet und durchgefuehrt werden
-koennen.
+Trainingseinheiten im Team ohne Rückfragen vorbereitet und durchgeführt werden
+können.
 
 ## Ziel
 
 - Klare Referenz auf den Trainingstandort je Einheit.
 - Nachvollziehbarer Feldaufbau mit festen Bezeichnungen.
-- Uebergabefaehige Planung, auch wenn der Autor der Einheit fehlt.
+- Übergabefähige Planung, auch wenn der Autor der Einheit fehlt.
 
 ## Planungsstand
 
 Stand: 13.07.2026
 
 Die folgende Liste bildet den aktuellen Arbeitsstand ab.
-Sie ist unabhaengig von der [Jugendtrainer Sitzung - 25.06.2026](./jugendleitung/jugendtrainer-sitzung-25.06.2026.md).
+Sie ist unabhängig von der [Jugendtrainer Sitzung - 25.06.2026](./jugendleitung/jugendtrainer-sitzung-25.06.2026.md).
 
-- Die Entscheidung ist gefallen: eigenstaendige C-Jugend unter TSV Erbach
+- Die Entscheidung ist gefallen: eigenständige C-Jugend unter TSV Erbach
   (ohne Spielgemeinschaft).
-- Der Hauptstandort der C-Jugend fuer Training und Spiele ist das TSV Stadion.
-- Das Stadion wird kuenftig auch von weiteren Jugendmannschaften genutzt.
+- Der Hauptstandort der C-Jugend für Training und Spiele ist das TSV Stadion.
+- Das Stadion wird künftig auch von weiteren Jugendmannschaften genutzt.
 - Trainingsfenster (aktuelle Teamplanung): Dienstag und Donnerstag,
   18:00 - 19:30 Uhr (90 Minuten Standard).
 - Spieltag (Planungsannahme): Samstag, voraussichtlich am Nachmittag
- (z. B. 15:30 Uhr), abhaengig von Verbandsansetzung und Platzbelegung.
+ (z. B. 15:30 Uhr), abhängig von Verbandsansetzung und Platzbelegung.
 
-## Offene Punkte fuer Vorstandsabstimmung
+## Offene Punkte für Vorstandsabstimmung
 
-Die folgenden Punkte sind fuer die Abstimmung im TSV-Erbach-Vorstand gebuendelt.
+Die folgenden Punkte sind für die Abstimmung im TSV-Erbach-Vorstand gebündelt.
 
-Vorab-Rueckmeldung (Stand 13.07.2026):
+Vorab-Rückmeldung (Stand 13.07.2026):
 
-- Umkleiden im Stadion werden regulaer nicht genutzt; Umziehen weiter im
+- Umkleiden im Stadion werden regulär nicht genutzt; Umziehen weiter im
   Sportheim.
 - Die Leichtathletik hat der Rasennutzung im Allgemeinen zugestimmt.
-- Bei Nutzung ausserhalb der Rasenflaeche erfolgt die Abstimmung direkt mit
-  Marcus als Hauptkontakt der Leichtathletikabteilung fuer das
+- Bei Nutzung ausserhalb der Rasenfläche erfolgt die Abstimmung direkt mit
+  Marcus als Hauptkontakt der Leichtathletikabteilung für das
   C-Jugend-Trainerteam.
-- Fuer den Stadionzugang gibt es einen zentralen Zugangstraeger der
+- Für den Stadionzugang gibt es einen zentralen Zugangsträger der
   Fussballabteilung (RFID/Sender); konkrete Ablage- und Sicherheitsdetails nur
   intern.
 
 1. Stadion als Hauptstandort verbindlich absichern
 
 - Trainingsfenster: Dienstag/Donnerstag 18:00-19:30
-- Spielbetrieb am Samstag verlässlich mitberuecksichtigen
+- Spielbetrieb am Samstag verlässlich mitberücksichtigen
 
-2. Sperrige Ausruestung im Stadion klaeren
+2. Sperrige Ausrüstung im Stadion klären
 
 - D-Jugend-Tore, Mini-Tore, mobile Grossfeldtore
-- Lagerort, Zugriff, Zustaendigkeit und dauerhafte Verfuegbarkeit
-- Details/Alternativen: [Trainingsausruestung C-Jugend](./trainingsausruestung-c-jugend.md)
+- Lagerort, Zugriff, Zuständigkeit und dauerhafte Verfügbarkeit
+- Details/Alternativen: [Trainingsausrüstung C-Jugend](./trainingsausruestung-c-jugend.md)
 
 3. Leichtathletik-Kontaktpersonen benennen
 
 - Direkter Erstkontakt zur Abstimmung: Marcus
-- Hauptkontakt der Leichtathletikabteilung fuer das C-Jugend-Trainerteam:
-  Marcus (Kontaktdetails bei Michael oder Jugendleitung anzufragen)
+- Hauptkontakt der Leichtathletikabteilung für das C-Jugend-Trainerteam:
+  Marcus (Kontaktdetails bei Michäl oder Jugendleitung anzufragen)
 - Kurzer Abstimmungsprozess zur Konfliktvermeidung bei Stadionnutzung
 
-4. Zugang fuer Trainer klaeren
+4. Zugang für Trainer klären
 
-- Zugangsweg und Regelung fuer den zentralen RFID/Sender final bestaetigen
-  (inkl. geplanter Pruefung des Haupteingangs)
-- Umkleiden: Sportheim (vorlaeufig geklaert)
+- Zugangsweg und Regelung für den zentralen RFID/Sender final bestätigen
+  (inkl. geplanter Prüfung des Haupteingangs)
+- Umkleiden: Sportheim (vorläufig geklärt)
 
-5. Einweisung zur Stadionnutzung fuer das C-Jugend-Trainerteam
+5. Einweisung zur Stadionnutzung für das C-Jugend-Trainerteam
 
 - Einweisung zu Zugang, RFID/Sender, Ansprechpartnern und Ablauf vor Ort
-- Gilt fuer: Michael, Jochen, Daniel, Josi
+- Gilt für: Michäl, Jochen, Daniel, Josi
 
-6. Flutlicht-/Winterbetrieb und Ausweichflaechen
+6. Flutlicht-/Winterbetrieb und Ausweichflächen
 
-- Verlaessliche Nutzung im Winter absichern
-- Abstimmung zur Tartanbahn als Ausweichflaeche
+- Verlässliche Nutzung im Winter absichern
+- Abstimmung zur Tartanbahn als Ausweichfläche
 
 ## Standortkatalog
 
-Uebersicht der aktiven TSV-Erbach-Standorte:
+Übersicht der aktiven TSV-Erbach-Standorte:
 
 | Standort-ID | Standortname | Status | Typische Nutzung |
 | --- | --- | --- | --- |
@@ -88,11 +88,11 @@ Uebersicht der aktiven TSV-Erbach-Standorte:
 | Sporthalle-Erbach | Sporthalle Erbach, Donaustetter Str. 13/15, 89155 Erbach | aktiv | Hallentraining C-Jugend; gemeinsam genutzt von Stadt Erbach, Vereinen und Schule |
 
 Hinweis: Ehemalige SG-Standorte werden nicht mehr als aktive Planungsstandorte
-gefuehrt.
+geführt.
 
 ## Lageplan TSV Erbach
 
-- Quelle: spaethmedia-CUP Lageplan 2026
+- Quelle: späthmedia-CUP Lageplan 2026
   - Datei: [TSV Erbach Lageplan (PDF)](../_static/organisatorisches/tsv-erbach-lageplan-spaethmedia-cup-2026.pdf)
 
 ### Google Maps
@@ -102,7 +102,7 @@ Alternativer Lageplan, Orientierung
 :
 
 - Oben (Top): Nord
-- Unten (Bottom): Sued
+- Unten (Bottom): Süd
 - Links (Left): West
 - Rechts (Right): Ost
 
@@ -112,14 +112,14 @@ Alternativer Lageplan, Orientierung
   :width: 50%
 ```
 
-Fuer Protokolle/Trainingseinheiten reicht in der Regel die Feld-ID oder Bereich-ID aus.
+Für Protokolle/Trainingseinheiten reicht in der Regel die Feld-ID oder Bereich-ID aus.
 
-- Optional kann je Einheit ein Screenshot aus Google Maps intern beigefuegt
- werden, falls eine visuelle Einweisung noetig ist.
+- Optional kann je Einheit ein Screenshot aus Google Maps intern beigefügt
+ werden, falls eine visuelle Einweisung nötig ist.
 
 ## Spielfeldbezeichnungen
 
-Der Lageplan weist vier Spielfelder aus. Fuer die Trainingsdokumentation verwenden wir folgende Feld-IDs:
+Der Lageplan weist vier Spielfelder aus. Für die Trainingsdokumentation verwenden wir folgende Feld-IDs:
 
 | Feld-ID | Lageplan-Name | Platzbereich |
 | --- | --- | --- |
@@ -130,35 +130,35 @@ Der Lageplan weist vier Spielfelder aus. Fuer die Trainingsdokumentation verwend
 
 ## Stadion-Aufteilung
 
-Das TSV Stadion kann je nach Trainingsziel in Teilbereiche aufgeteilt werden. Fuer die Dokumentation verwenden wir
+Das TSV Stadion kann je nach Trainingsziel in Teilbereiche aufgeteilt werden. Für die Dokumentation verwenden wir
 folgende Bereichs-IDs:
 
 | Bereich-ID | Nutzung | Beschreibung |
 | --- | --- | --- |
 | STADION-GESAMT | 11 gegen 11 / Abschlussspiel | gesamtes Feld |
-| STADION-HALB-A | Technik/Taktik in Gruppen | erste Platzhaelfte |
-| STADION-HALB-B | Parallelgruppe/Belastungssteuerung | zweite Platzhaelfte |
+| STADION-HALB-A | Technik/Taktik in Gruppen | erste Platzhälfte |
+| STADION-HALB-B | Parallelgruppe/Belastungssteuerung | zweite Platzhälfte |
 | STADION-QUER-1 | Kleinfeldspielformen | quer aufgebautes Feld 1 |
 | STADION-QUER-2 | Kleinfeldspielformen | quer aufgebautes Feld 2 |
 
-Empfehlung fuer die Planangabe im Trainingsdokument:
+Empfehlung für die Planangabe im Trainingsdokument:
 
 - Standort-ID: TSV-STADION
-- Bereich-ID: STADION-GESAMT oder konkrete Teilflaeche
-- Orientierung: laengs oder quer
+- Bereich-ID: STADION-GESAMT oder konkrete Teilfläche
+- Orientierung: längs oder quer
 
 ## Stadionbegehung
 
-- Begehung durch Daniel und Michael nach der letzten Besprechung.
-- Positiver Platzbefund: Das Spielfeld hat eine sehr gute Groesse fuer
+- Begehung durch Daniel und Michäl nach der letzten Besprechung.
+- Positiver Platzbefund: Das Spielfeld hat eine sehr gute Größe für
  C-Jugend Training und 11er-Spielbetrieb.
 - Im Spielfeld stehen zwei feste Grossfeldtore.
 
-### Tor Sued (hochgeklappt)
+### Tor Süd (hochgeklappt)
 
 Die Einweisung zur Verwendung ist notwendig. Im Trainingsbetrieb sollte der feste Torbereich möglichst geschont werden.
 
-Folgende Bilder zeigen das Grossfeldtor Sued hochgeklappt, also nicht bespielbar:
+Folgende Bilder zeigen das Grossfeldtor Süd hochgeklappt, also nicht bespielbar:
 
 ```{eval-rst}
 .. image:: ../_static/organisatorisches/standorte-und-spielfelder/festes-grosses-tor-sued-hochgeklappt-1-n.jpeg
@@ -176,7 +176,7 @@ Folgende Bilder zeigen das Grossfeldtor Sued hochgeklappt, also nicht bespielbar
 
 Das Grossfeldtor Nord ist heruntergeklappt und daher bespielbar.
 
-### Bereich Sued-Ost
+### Bereich Süd-Ost
 
 Mögliche Lagerung der mobilen Tore:
 
@@ -198,7 +198,7 @@ Mögliche Lagerung der mobilen Tore:
   :width: 50%
 ```
 
-### Bereich Sued-West
+### Bereich Süd-West
 
 ```{eval-rst}
 .. image:: ../_static/organisatorisches/standorte-und-spielfelder/sued-west.jpeg
@@ -214,16 +214,16 @@ Jede neue Trainingseinheit sollte im Abschnitt Plan diese Angaben enthalten:
 - Bereich-ID (bei TSV-STADION)
 - Feld-ID(s)
 - Aufbaucode
-- Orientierung (z. B. quer ueber das Feld)
+- Orientierung (z. B. quer über das Feld)
 - Feldmasse
 - Zonierung
 - Tor-Setup
 
-## Trainingsausruestung
+## Trainingsausrüstung
 
-Detaillierte Informationen zur Trainingsausruestung, Wuensche, Bereitstellung und Alternativen finden Sie in:
+Detaillierte Informationen zur Trainingsausrüstung, Wünsche, Bereitstellung und Alternativen finden Sie in:
 
-[Trainingsausruestung C-Jugend](./trainingsausruestung-c-jugend.md)
+[Trainingsausrüstung C-Jugend](./trainingsausruestung-c-jugend.md)
 
 Empfohlener Aufbaucode:
 
@@ -241,7 +241,7 @@ Das Beispiel zeigt einen klaren, reproduzierbaren Aufbau:
 - Standort-ID: TSV-SPORTHEIM
 - Feld-IDs: FELD-1 + FELD-2
 - Aufbaucode: D-2KF-28x30-6-9-M-9-6
-- Orientierung: zwei Kleinfelder quer ueber den Platz
+- Orientierung: zwei Kleinfelder quer über den Platz
 - Tore: pro Kleinfeld 2 D-Jugend-Tore und 4 Mini-Tore
 
 ```{toctree}

@@ -26,7 +26,7 @@ die du an den Stationen trainieren lassen kannst:
 * **Muster "Der Basketball-Block":** Nutze Dummys oder passive Verteidiger. Spieler A tut so, als ob er aus dem
  Halbfeld flankt. Spieler B stellt im Zentrum einen (fairen!) Block gegen den Verteidiger. Spieler C (der eigentliche
  Abnehmer) löst sich durch diesen Block in den freien Raum am 2. Pfosten und bekommt den Ball genau dorthin gechippt.
-* **Muster "Hinter die Mauer schleichen":** Freistoß zentral vorm Tor. Zwei Spieler stehen am Ball. Spieler 1 läuft an
+* **Muster "Hinter die Maür schleichen":** Freistoß zentral vorm Tor. Zwei Spieler stehen am Ball. Spieler 1 läuft an
  und überläuft den Ball. Die Abwehr rückt instinktiv einen Schritt raus oder ist abgelenkt. Spieler 2 chippt den Ball
  butterweich über die Abwehrkette, wo ein dritter Spieler (der aus dem Rückraum startet) einläuft und volley abschließt.
 

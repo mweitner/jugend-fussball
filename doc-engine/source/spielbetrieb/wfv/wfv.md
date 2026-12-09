@@ -5,13 +5,13 @@ orphan: true
 # WFV-Spielplanung C-Jugend 2026/27
 
 Diese Seite erklärt den Ablauf der Spielplanung im Rahmen des WFV und den Bezug
-zur aktuellen C-Jugend-Saison 2026/27. Sie dient als Einstiegspunkt fuer die
+zur aktuellen C-Jugend-Saison 2026/27. Sie dient als Einstiegspunkt für die
 offizielle Planung, die Staffeltage und die relevanten Dokumente aus der
 Jugendleitung.
 
 ## Ziel
 
-Dieser Abschnitt beschreibt den Zweck der WFV-Uebersicht fuer die C-Jugend.
+Dieser Abschnitt beschreibt den Zweck der WFV-Übersicht für die C-Jugend.
 
 - den Ablauf der WFV-Spielplanung nachvollziehbar machen
 - die wichtigsten Dokumente an einer Stelle zusammenfassen
@@ -20,18 +20,18 @@ Dieser Abschnitt beschreibt den Zweck der WFV-Uebersicht fuer die C-Jugend.
 
 ## Ablauf der Spielplanung
 
-Dieser Abschnitt erklaert den Weg von Staffeltag bis zur konkreten Saisonplanung.
+Dieser Abschnitt erklärt den Weg von Staffeltag bis zur konkreten Saisonplanung.
 
 ### 1. Staffeltage Jugendleitung
 
 Die Jugendleitung nimmt an den relevanten Staffeltagen teil und bringt die
-entscheidenden Informationen fuer die sportliche Einordnung der Mannschaft ein.
+entscheidenden Informationen für die sportliche Einordnung der Mannschaft ein.
 Dabei geht es insbesondere um:
 
 - die Einteilung in Staffeln
 - die Zuordnung zu Wettbewerben und Spielklassen
 - die Abstimmung mit dem Bezirks-/WFV-Umfeld
-- die Vorbereitung der organisatorischen Planung fuer Trainings- und Spielbetrieb
+- die Vorbereitung der organisatorischen Planung für Trainings- und Spielbetrieb
 
 Die Teilnahme der Jugendleitung an diesen Staffeltagen ist wichtig, weil erst
 über die dort festgelegten Rahmenbedingungen die konkrete Spielplanung der
@@ -39,7 +39,7 @@ Mannschaft sinnvoll vorbereitet werden kann.
 
 ### 2. RTK
 
-Der Rahmenterminkalender ist die Grundlage fuer die zeitliche Planung der
+Der Rahmenterminkalender ist die Grundlage für die zeitliche Planung der
 Saison. Er enthält die groben Spieltermine und den Rahmen, in dem die
 Wettbewerbe stattfinden.
 
@@ -73,12 +73,12 @@ dieser öffentlichen Doku nicht direkt verlinkt.
 ### RTK
 
 - Intern im Verein: RTK-Unterlagen der Jugendleitung (nicht öffentlich verlinkt).
-- Öffentliche Referenz: <https://www.wuerttfv.de/>
+- Öffentliche Referenz: <https://www.württfv.de/>
 
 ### Staffeleinteilung
 
 - Intern im Verein: Staffeleinteilung der Jugendleitung (nicht öffentlich verlinkt).
-- Öffentliche Referenz: <https://www.wuerttfv.de/spielbetrieb/junioren/>
+- Öffentliche Referenz: <https://www.württfv.de/spielbetrieb/junioren/>
 
 ### Spielerpass Online
 

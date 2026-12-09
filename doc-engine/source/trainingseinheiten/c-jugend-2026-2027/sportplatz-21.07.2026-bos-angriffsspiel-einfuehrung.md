@@ -1,12 +1,12 @@
-# Trainingsplan: Di 21.07.2026 - C-Jugend - Thema: BOS - Angriffsspiel (Einfuehrung)
+# Trainingsplan: Di 21.07.2026 - C-Jugend - Thema: BOS - Angriffsspiel (Einführung)
 
 ## Eltern-Kurzblick
 
-Nach den BOS-Ballgewinnspiel-Einheiten fuehren wir heute das Angriffsspiel ein.
-Schwerpunkt: Nach Ballgewinn oder bei Spieleroeffnung vom Torspieler klare
+Nach den BOS-Ballgewinnspiel-Einheiten führen wir heute das Angriffsspiel ein.
+Schwerpunkt: Nach Ballgewinn oder bei Spieleröffnung vom Torspieler klare
 Entscheidungen treffen.
 
-Leitlinie fuer die Kinder:
+Leitlinie für die Kinder:
 
 - 1. Blick: direkter Weg zum Tor
 - 2. Option: ballnahe Seite
@@ -14,18 +14,18 @@ Leitlinie fuer die Kinder:
 
 ## Kontext
 
-Im Testspiel gegen Soeflingen war das Ballgewinnspiel in vielen Phasen gut,
-das Angriffsspiel nach Ballgewinn aber oft zu hektisch. Diese Einheit schliesst
+Im Testspiel gegen Söflingen war das Ballgewinnspiel in vielen Phasen gut,
+das Angriffsspiel nach Ballgewinn aber oft zu hektisch. Diese Einheit schließt
 genau dort an: ruhig bleiben, klar entscheiden, sauber spielen.
 
-Parallel laeuft wieder der Split mit Athletikblock (Josi) und
-Spielform/Uebungsform (Michael), danach Gruppenwechsel.
+Parallel läuft wieder der Split mit Athletikblock (Josi) und
+Spielform/Übungsform (Michäl), danach Gruppenwechsel.
 
 Organisatorischer Rahmen:
 
 - Training am Dienstag erstmals im TSV Stadion.
-- Grund: Die anderen Plaetze sind wegen Besandung/Wartung bis 27.07 gesperrt.
-- Perspektive: Das TSV Stadion ist kuenftig der Haupttrainings- und
+- Grund: Die anderen Plätze sind wegen Besandung/Wartung bis 27.07 gesperrt.
+- Perspektive: Das TSV Stadion ist künftig der Haupttrainings- und
   Hauptspielplatz der C-Jugend.
 
 ## Plan
@@ -33,57 +33,57 @@ Organisatorischer Rahmen:
 **Datum:** Dienstag, 21.07.2026
 **Zeit:** 18:00-19:30 (90 Minuten)
 **Altersbereich:** C-Jugend
-**Trainerteam:** Michael, Josi, Daniel, Jochen (Aufgabenverteilung wird vor Ort abgestimmt)
+**Trainerteam:** Michäl, Josi, Daniel, Jochen (Aufgabenverteilung wird vor Ort abgestimmt)
 **Standort-ID:** TSV-STADION
 **Feld-ID(s):** Hauptfeld TSV Stadion, in 2 Zonen aufgebaut
 **Grundorganisation:** 4 Gruppen zu je 3-4 Kindern
 
 Aufbauvorschlag:
 
-- Aussenfeld fuer Aufwaermen und Abschlussspiel
-- Innenfeld 20 m x 20 m fuer SF/UF-Block
-- 2 Jugend-Tore + Huetchen fuer 3 Entscheidungszonen (direkt, ballnah,
+- Außenfeld für Aufwärmen und Abschlussspiel
+- Innenfeld 20 m x 20 m für SF/UF-Block
+- 2 Jugend-Tore + Hütchen für 3 Entscheidungszonen (direkt, ballnah,
   ballfern)
-- **Tabuzone** in Feldmitte (Haelfte der angreifenden Mannschaft):
-  ca. 6 m breit x 4 m tief, mit Huetchen klar abgesteckt.
+- **Tabuzone** in Feldmitte (Hälfte der angreifenden Mannschaft):
+  ca. 6 m breit x 4 m tief, mit Hütchen klar abgesteckt.
   Ein Angreifer lockt diese Zone und darf von Gegenspielern nicht betreten
-  werden; so wird der strukturierte Spielaufbau ueber die Mitte erzwungen.
+  werden; so wird der strukturierte Spielaufbau über die Mitte erzwungen.
 
 ## Lernziele
 
-- Nach Ballgewinn Ruhe behalten und den ersten Kontakt sauber loesen.
+- Nach Ballgewinn Ruhe behalten und den ersten Kontakt sauber lösen.
 - 3 BOS-Angriffsoptionen erkennen und anwenden:
   - direkt zum Tor
   - ballnah fortsetzen
   - ballfern verlagern
 - Vororientierung: Spielfeld scannen bevor der Ball kommt, um sofort die
   richtige Option parat zu haben.
-- Spieleroeffnung vom Torspieler strukturiert starten.
-- Nach Ballverlust schnell wieder in BOS-Grundordnung zurueckschalten.
+- Spieleröffnung vom Torspieler strukturiert starten.
+- Nach Ballverlust schnell wieder in BOS-Grundordnung zurückschalten.
 
 ## Ablauf
 
-### 0. Begruessung & Organisation (18:00-18:05 | 5 Minuten)
+### 0. Begrüssung & Organisation (18:00-18:05 | 5 Minuten)
 
-- Kurze Begruessung, 4 Gruppen bilden (durchzaehlen + Leibchenfarben).
+- Kurze Begrüssung, 4 Gruppen bilden (durchzählen + Leibchenfarben).
 - Schwerpunkt in einem Satz: "Nach Ballgewinn nicht hektisch - erst sehen,
   dann spielen."
 
-### 1. Aufwaermen gemeinsam (18:05-18:15 | 10 Minuten)
+### 1. Aufwärmen gemeinsam (18:05-18:15 | 10 Minuten)
 
-- Pass-/Orientierungsaufwaermen mit 3 Anschlussoptionen:
+- Pass-/Orientierungsaufwärmen mit 3 Anschlussoptionen:
   - Kommando "direkt" = vertikal Richtung Tor spielen
   - Kommando "ballnah" = auf der Ballseite fortsetzen
   - Kommando "ballfern" = Seite verlagern
-- Kurzkommandos: "Kopf hoch", "scannen", "1. Kontakt", "naechste Option".
-- Coachinghinweis Vororientierung: vor dem Ball-Empfang einmal ueber die
+- Kurzkommandos: "Kopf hoch", "scannen", "1. Kontakt", "nächste Option".
+- Coachinghinweis Vororientierung: vor dem Ball-Empfang einmal über die
   Schulter schauen und Mitspieler/Raum erfassen.
 
 ### 2. Splitphase 1 (18:15-18:35 | 20 Minuten)
 
 #### Block A - Athletik bei Josi (2 Gruppen)
 
-- Erweiterte Koordinationsuebungen mit integriertem Tennisball.
+- Erweiterte Koordinationsübungen mit integriertem Tennisball.
 - Schwerpunkte:
   - Reaktion auf visuelle Signale
   - Beidseitigkeit/Fussarbeit
@@ -117,7 +117,7 @@ Aufbauvorschlag:
   3. falls zugestellt: ballfern verlagern
 - Coaching: "scannen -> entscheiden -> sauber spielen".
 - Vororientierung explizit einfordern: Kinder sollen vor jedem Einpass kurz
-  ueber die Schulter schauen und die beste Option benennen.
+  über die Schulter schauen und die beste Option benennen.
 
 ### 3. Gruppenwechsel (18:35-18:40 | 5 Minuten)
 
@@ -133,14 +133,14 @@ Aufbauvorschlag:
 #### SF2: Richtungsangriff nach Ballgewinn
 
 - 6 gegen 6 auf 2 Tore (kompaktes Feld).- Tabuzone aktiv wie in SF1 (Ankerspieler-Rolle rotiert).- Nach Ballgewinn 8
- Sekunden Zeit fuer ersten klaren Angriff.
+ Sekunden Zeit für ersten klaren Angriff.
 - Bonuspunkt, wenn vor dem Abschluss die passende Option erkennbar war
   (direkt/ballnah/ballfern).
 
 #### UF2: Entscheidungs-Reset nach Ballverlust
 
-- Nach Ballverlust sofort 6-Sekunden-Rueckordnung in BOS.
-- Danach neue Spieleroeffnung wieder mit 3 Optionen.
+- Nach Ballverlust sofort 6-Sekunden-Rückordnung in BOS.
+- Danach neue Spieleröffnung wieder mit 3 Optionen.
 
 ### 6. Abschlussspiel (19:15-19:28 | 13 Minuten)
 
@@ -154,26 +154,26 @@ Aufbauvorschlag:
 
 - 2 kurze Fragen an die Kinder:
   - Welche Option war heute am leichtesten?
-  - Wann war Verlagerung die beste Loesung?
-- Ausblick auf naechste Einheit: Angriffsspiel weiter vertiefen.
+  - Wann war Verlagerung die beste Lösung?
+- Ausblick auf nächste Einheit: Angriffsspiel weiter vertiefen.
 
 ## Traineraufgaben
 
-- Michael: Begruessung, SF1/UF1, SF2/UF2, Coaching Gesamtsteuerung.
-- Josi: Athletikblock mit Tennisball-Koordination (beide 20-min-Bloecke) – fest eingeplant.
-- Daniel, Jochen: Unterstuetzung bei Feldcoaching und Wechseln.
-- Aufgabenverteilung der uebrigen Trainer wird vor Ort final abgestimmt.
+- Michäl: Begrüssung, SF1/UF1, SF2/UF2, Coaching Gesamtsteuerung.
+- Josi: Athletikblock mit Tennisball-Koordination (beide 20-min-Blöcke) – fest eingeplant.
+- Daniel, Jochen: Unterstützung bei Feldcoaching und Wechseln.
+- Aufgabenverteilung der übrigen Trainer wird vor Ort final abgestimmt.
 
 ## Materialcheck
 
 - 16-20 Leibchen (4 Farben)
-- 10-15 Baelle
-- 30+ Huetchen
+- 10-15 Bälle
+- 30+ Hütchen
 - 2 Jugend-Tore
-- 8-12 Tennisbaelle (Athletik)
+- 8-12 Tennisbälle (Athletik)
 - 2-3 Markierungsteller pro Entscheidungszone
 
-## Coachingpunkte ueber die gesamte Einheit
+## Coachingpunkte über die gesamte Einheit
 
 - Vororientierung: Spielfeld scannen bevor der Ball kommt.
 - Erst sehen, dann spielen.
@@ -181,11 +181,11 @@ Aufbauvorschlag:
 - Direkt ist gut, aber nicht erzwingen.
 - Ballnah sichern, wenn direkt nicht offen ist.
 - Ballfern verlagern, wenn Ballseite zugestellt ist.
-- Nach Ballverlust sofort Rueckordnung.
+- Nach Ballverlust sofort Rückordnung.
 
 ## Kurzreflexion nach der Einheit
 
 - Erkennen die Kinder die 3 Optionen im richtigen Moment?
 - Wird nach Ballgewinn ruhiger und klarer gespielt?
-- Klappt die Spieleroeffnung vom TS strukturierter?
+- Klappt die Spieleröffnung vom TS strukturierter?
 - Wie gut war die Verbindung aus Athletik-Reaktion und Spielentscheidung?

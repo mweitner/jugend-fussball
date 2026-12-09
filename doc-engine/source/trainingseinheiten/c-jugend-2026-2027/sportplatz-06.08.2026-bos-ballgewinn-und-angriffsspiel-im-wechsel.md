@@ -19,11 +19,11 @@ Angriffsspiel klar erkennen, als Mannschaft umschalten und im Spiel anwenden.
 **Altersbereich:** C-Jugend
 **Teilnehmer:** voraussichtlich 8-12 Kinder
 **Trainerteam:** 2 Trainer (du und Daniel)
-**Format:** Kleinfeld, Wechsel zwischen Spielform (SF) und Uebungsform (UF)
+**Format:** Kleinfeld, Wechsel zwischen Spielform (SF) und Übungsform (UF)
 
 ## 2-Trainer-Organisation (Ferienbetrieb)
 
-Empfehlung fuer heute (8-12 Kinder):
+Empfehlung für heute (8-12 Kinder):
 
 - **Standard:** SF und UF nacheinander auf einem Hauptfeld.
 - Grund: beide Trainer sehen alle Kinder, weniger Umbau, klarere Coachingpunkte.
@@ -32,21 +32,21 @@ Rollenverteilung:
 
 - **Du:** Gesamtsteuerung, Regeln/Progression, SF-Coaching (Mannschaftsverhalten).
 - **Daniel:** Aktiv mitcoachen, Korrekturen in Kleingruppen,
-  Ballmanagement/Restart, Intensitaet hochhalten.
+  Ballmanagement/Restart, Intensität hochhalten.
 
 Option nur bei 11-12 Kindern und hoher Energie:
 
-- Kurze 6-8-Minuten-Parallelfenster auf 2 Teilfeldern moeglich.
-- Danach wieder zusammenfuehren in eine gemeinsame SF.
+- Kurze 6-8-Minuten-Parallelfenster auf 2 Teilfeldern möglich.
+- Danach wieder zusammenführen in eine gemeinsame SF.
 
 ## Feldaufbau
 
 - Kleinfeld mit 2 Jugendtoren.
 - Feld in 3 Drittel markieren (Ballgewinnspiel sichtbar machen).
-- Linke, zentrale und rechte Angriffsspur mit Huetchen markieren.
-- Ausreichend Baelle rund ums Feld verteilen, um Pausen zu vermeiden.
+- Linke, zentrale und rechte Angriffsspur mit Hütchen markieren.
+- Ausreichend Bälle rund ums Feld verteilen, um Pausen zu vermeiden.
 
-Empfehlung Groesse:
+Empfehlung Größe:
 
 - Bei 8-9 Kindern: ca. 32 x 24 m
 - Bei 10-11 Kindern: ca. 38 x 26 m
@@ -54,18 +54,18 @@ Empfehlung Groesse:
 
 ## Lernziele
 
-- Im Ballgewinnspiel gemeinsam ins richtige Drittel einruecken und verschieben.
+- Im Ballgewinnspiel gemeinsam ins richtige Drittel einrücken und verschieben.
 - Nach Ballgewinn schnell in Angriffsspiel umschalten.
 - Im Angriffsspiel klar zwischen 3 Wegen unterscheiden:
   - direkt zum Tor
   - ballnahe Seite
   - ballferne Seite
 - Unterschied zwischen Ballgewinnmodus und Angriffsmodus sichtbar machen
- (Koerpersprache, Positionierung, Tempo, Entscheidungen).
+ (Körpersprache, Positionierung, Tempo, Entscheidungen).
 
 ## Ablauf
 
-### 1. Begruessung und Bild im Kopf (18:00-18:05 | 5 Minuten)
+### 1. Begrüssung und Bild im Kopf (18:00-18:05 | 5 Minuten)
 
 - Kurze Aktivierung: "Heute trainieren wir den Wechsel: erst Ball gewinnen,
  dann zielgerichtet angreifen."
@@ -73,10 +73,10 @@ Empfehlung Groesse:
   - Im Ballgewinnspiel sprechen und gemeinsam verschieben.
   - Im Angriffsspiel zuerst sehen, dann entscheiden.
 - Trainerfokus:
-  - Du erklaerst Thema und 2 Schluesselregeln.
+  - Du erklärst Thema und 2 Schlüsselregeln.
   - Daniel ordnet Teams/Leibchen und bereitet Startball-Setup vor.
 
-### 2. Aufwaermen: BOS-Kommandodribbling (18:05-18:18 | 13 Minuten)
+### 2. Aufwärmen: BOS-Kommandodribbling (18:05-18:18 | 13 Minuten)
 
 Organisation:
 
@@ -99,11 +99,11 @@ Kommandos Ballgewinnspiel:
 Kommandos Angriffsspiel:
 
 - "Angriff links, Tor 1"
-  - Alle nehmen Ball auf und dribbeln ueber linke Spur Richtung Tor 1.
+  - Alle nehmen Ball auf und dribbeln über linke Spur Richtung Tor 1.
 - "Angriff zentral, Tor 1"
-  - Alle nehmen Ball auf und dribbeln ueber zentrale Spur Richtung Tor 1.
+  - Alle nehmen Ball auf und dribbeln über zentrale Spur Richtung Tor 1.
 - "Angriff rechts, Tor 1"
-  - Alle nehmen Ball auf und dribbeln ueber rechte Spur Richtung Tor 1.
+  - Alle nehmen Ball auf und dribbeln über rechte Spur Richtung Tor 1.
 
 Coaching:
 
@@ -117,7 +117,7 @@ Coaching:
 
 Organisation:
 
-- Spiel 4v4 bis 6v6 (je nach Anzahl), feste Torspieler wenn moeglich.
+- Spiel 4v4 bis 6v6 (je nach Anzahl), feste Torspieler wenn möglich.
 - Die 3 Drittel bleiben klar sichtbar.
 
 Regelstufe 1 (leicht):
@@ -128,8 +128,8 @@ Regelstufe 1 (leicht):
 Regelstufe 2 (nach 6-8 Minuten):
 
 - Bei Ballverlust muss das Team in 3 Sekunden ins passende Ballgewinn-Drittel
- einruecken.
-- Bei Ballgewinn muss innerhalb von 6 Sekunden ein erkennbarer Angriff ueber
+ einrücken.
+- Bei Ballgewinn muss innerhalb von 6 Sekunden ein erkennbarer Angriff über
  links, zentral oder rechts starten.
 
 Beobachtungskriterium:
@@ -137,7 +137,7 @@ Beobachtungskriterium:
 - Erkennen die Kinder den Unterschied zwischen Ballgewinnphase und
  Angriffsphase im freien Spiel?
 - Trainerfokus:
-  - Du coachst Teamverhalten (Abstaende, Verschieben, Umschalten).
+  - Du coachst Teamverhalten (Abstände, Verschieben, Umschalten).
   - Daniel coacht Einzelentscheidungen (1. Kontakt, Blickrichtung, Passwahl).
 
 ### 4. UF1: Angriffsspiel gezielt aus Ballgewinn heraus (18:35-18:52 | 17 Minuten)
@@ -152,7 +152,7 @@ Ablauf je Aktion:
 
 1. Anspieler spielt auf Ballgewinn-Team.
 2. Ballgewinn-Team sichert den ersten Ball unter Druck.
-3. Sofortiger Uebergang ins Angriffsspiel mit klarer Entscheidung:
+3. Sofortiger Übergang ins Angriffsspiel mit klarer Entscheidung:
 
 - direkt zum Tor
 - ballnahe Seite
@@ -164,7 +164,7 @@ Progression:
 
 - Runde 1: Entscheidung vorgeben (nur direkt / nur ballnah / nur ballfern).
 - Runde 2: Entscheidung frei, aber laut ansagen vor dem Pass.
-- Runde 3: Entscheidung frei ohne Ansage, Gegnerdruck erhoehen.
+- Runde 3: Entscheidung frei ohne Ansage, Gegnerdruck erhöhen.
 
 Coaching:
 
@@ -180,11 +180,11 @@ Coaching:
 Organisation:
 
 - Wieder freies Spiel im Kleinfeld.
-- Teams bleiben moeglichst gleich.
+- Teams bleiben möglichst gleich.
 
 Teamauftrag pro Durchgang (je 5-6 Minuten):
 
-- Durchgang A: Fokus Ballgewinnspiel (Abstaende, gemeinsames Verschieben).
+- Durchgang A: Fokus Ballgewinnspiel (Abstände, gemeinsames Verschieben).
 - Durchgang B: Fokus Angriffsspiel (erste Aktion nach Ballgewinn).
 - Durchgang C: Fokus Wechsel (Ballgewinn -> Angriff in einem sauberen Ablauf).
 
@@ -194,22 +194,22 @@ Punktesystem (optional):
 - 1 Zusatzpunkt, wenn vor dem Tor ein klarer BOS-Wechsel erkennbar war
  (Ballgewinnstruktur + zielgerichteter Angriff).
 - Trainerfokus:
-  - Du moderierst die 3 Durchgaenge mit kurzen 20-30-Sekunden-Stopps.
-  - Daniel fuehrt Punkte mit und gibt pro Stopp 1 klares Individualfeedback.
+  - Du moderierst die 3 Durchgänge mit kurzen 20-30-Sekunden-Stopps.
+  - Daniel führt Punkte mit und gibt pro Stopp 1 klares Individualfeedback.
 
 ### 6. Abschluss (19:15-19:30 | 15 Minuten)
 
-- 10 Minuten Abschlussspiel moeglichst frei.
+- 10 Minuten Abschlussspiel möglichst frei.
 - 5 Minuten gemeinsamer Abschlusskreis.
 
 Reflexionsfragen an die Kinder:
 
 - Woran erkennen wir, dass wir im Ballgewinnmodus sind?
-- Was ist unser erstes Signal fuer den Wechsel ins Angriffsspiel?
+- Was ist unser erstes Signal für den Wechsel ins Angriffsspiel?
 - Wann ist direkt gut, wann ist ballnah/ballfern besser?
 - Trainerfokus:
   - Du leitest die Reflexion mit 2-3 Kindern pro Frage.
-  - Daniel sammelt Material ein und haelt die Gruppe in Bewegung.
+  - Daniel sammelt Material ein und hält die Gruppe in Bewegung.
 
 ## Varianten nach Kinderzahl
 
@@ -221,12 +221,12 @@ Reflexionsfragen an die Kinder:
 
 ## Material
 
-- 10-14 Baelle
-- 20-30 Huetchen fuer Drittel und Angriffsspuren
+- 10-14 Bälle
+- 20-30 Hütchen für Drittel und Angriffsspuren
 - 2 Jugendtore
-- 2 Leibchenfarben (besser 3 bei groesserer Gruppe)
+- 2 Leibchenfarben (besser 3 bei größerer Gruppe)
 
-## Coaching-Cues (kurz und wiederholbar)
+## Coaching-Cüs (kurz und wiederholbar)
 
 - "Ball weg? Gemeinsam ins Drittel!"
 - "Ball da? Kopf hoch, Entscheidung!"

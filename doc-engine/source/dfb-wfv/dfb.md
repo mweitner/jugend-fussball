@@ -20,7 +20,7 @@ Stattdessen gilt:
 - Für öffentliche Trainingsunterlagen nur eigene, selbst erstellte Grafiken nutzen.
 - Keine Übernahme externer Verbandsgrafiken ohne ausdrückliche Freigabe.
 
-> **⚠️ Urheberrechtshinweis:** Inhalte und Grafiken des DFB sowie des WFV (z.B. diese
+> **️ Urheberrechtshinweis:** Inhalte und Grafiken des DFB sowie des WFV (z.B. diese
 > Trainingsphilosophie-Darstellung) sind urheberrechtlich geschützt. Für diese
 > öffentliche Dokumentation werden daher nur eigene Darstellungen und offizielle
 > Quellenlinks verwendet.

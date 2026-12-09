@@ -5,7 +5,7 @@ beim TSV Erbach und bietet systematische Lösungsansätze.
 
 ---
 
-## 🔴 Problem 1: Anonymität und fehlende Verantwortung
+## Problem 1: Anonymität und fehlende Verantwortung
 
 ### Ausgangssituation Problem 1
 
@@ -29,7 +29,7 @@ einfach ignoriert und liegen gelassen.
 
 ---
 
-### ✅ Lösungsansatz: Logbuch & Check-in-System
+### Lösungsansatz: Logbuch & Check-in-System
 
 **Maßnahmen:**
 
@@ -56,14 +56,14 @@ einfach ignoriert und liegen gelassen.
 
 **Ergebnis:**
 
-- ✅ Nachvollziehbarkeit wer wann Equipment nutzte
-- ✅ Schnelle Defekt-Meldung möglich
-- ✅ Wertschätzung für Equipment steigt
-- ✅ Koordinator hat Überblick
+- Nachvollziehbarkeit wer wann Equipment nutzte
+- Schnelle Defekt-Meldung möglich
+- Wertschätzung für Equipment steigt
+- Koordinator hat Überblick
 
 ---
 
-## 🔴 Problem 2: Defekte Handhaspel (120m Schnur zerrissen)
+## Problem 2: Defekte Handhaspel (120m Schnur zerrissen)
 
 ### Ausgangssituation Problem 2
 
@@ -86,7 +86,7 @@ dem Koordinator mitgeteilt hatte.
 
 ---
 
-### ✅ Lösungsansatz: Reparatur & Prävention
+### Lösungsansatz: Reparatur & Prävention
 
 **Sofortmaßnahmen (erledigt):**
 
@@ -125,10 +125,10 @@ dem Koordinator mitgeteilt hatte.
 
 **Ergebnis:**
 
-- ✅ Handhaspel wieder funktionsfähig
-- ✅ Ersatz-Material verfügbar
-- ✅ Regelmäßige Überwachung implementiert
-- ✅ Trainer sind geschult
+- Handhaspel wieder funktionsfähig
+- Ersatz-Material verfügbar
+- Regelmäßige Überwachung implementiert
+- Trainer sind geschult
 
 **Kosten-Beispiel:**
 
@@ -138,12 +138,12 @@ dem Koordinator mitgeteilt hatte.
 
 ---
 
-## 🔴 Problem 3: Farbe läuft aus dem Großfass
+## Problem 3: Farbe läuft aus dem Großfass
 
 ### Ausgangssituation Problem 3
 
 **Beschreibung:** Beim Abfüllen von Nassfarbe aus dem 100–200 Liter Fass läuft
-regelmäßig Farbe aus und verschmutzt den Boden. Das ist eine Sauerei,
+regelmäßig Farbe aus und verschmutzt den Boden. Das ist eine Saürei,
 verschmutzt den Vereinsplatz und verschwendet Material.
 
 **Symptome:**
@@ -162,7 +162,7 @@ verschmutzt den Vereinsplatz und verschwendet Material.
 
 ---
 
-### ✅ Lösungsansatz: Infrastruktur & Schulung
+### Lösungsansatz: Infrastruktur & Schulung
 
 **Sofortmaßnahmen (Infrastruktur):**
 
@@ -211,10 +211,10 @@ verschmutzt den Vereinsplatz und verschwendet Material.
 
 **Ergebnis:**
 
-- ✅ Boden bleibt sauber
-- ✅ Materialverschwendung minimiert
-- ✅ Professioneller Eindruck für den Verein
-- ✅ Kostenersparnis durch weniger Verschwendung
+- Boden bleibt sauber
+- Materialverschwendung minimiert
+- Professioneller Eindruck für den Verein
+- Kostenersparnis durch weniger Verschwendung
 
 **Kosten-Übersicht:**
 
@@ -225,7 +225,7 @@ verschmutzt den Vereinsplatz und verschwendet Material.
 
 ---
 
-## 🔴 Problem 4: Nassfarbe-Streuwagen nach Nutzung nicht gereinigt
+## Problem 4: Nassfarbe-Streuwagen nach Nutzung nicht gereinigt
 
 ### Ausgangssituation Problem 4
 
@@ -249,7 +249,7 @@ unbrauchbar.
 
 ---
 
-### ✅ Lösungsansatz: Regeln & Infrastruktur
+### Lösungsansatz: Regeln & Infrastruktur
 
 **Maßnahmen:**
 
@@ -293,10 +293,10 @@ unbrauchbar.
 
 **Ergebnis:**
 
-- ✅ Streuwagen bleibt immer funktionsfähig
-- ✅ Keine unbrauchbaren Geräte
-- ✅ Längere Lebensdauer
-- ✅ Bessere Zusammenarbeit zwischen Trainers
+- Streuwagen bleibt immer funktionsfähig
+- Keine unbrauchbaren Geräte
+- Längere Lebensdauer
+- Bessere Zusammenarbeit zwischen Trainers
 
 **Kosten:**
 
@@ -305,7 +305,7 @@ unbrauchbar.
 
 ---
 
-## 🟡 Problem 5: Mangelnde Kommunikation zwischen Trainers & Koordinator
+## Problem 5: Mangelnde Kommunikation zwischen Trainers & Koordinator
 
 ### Ausgangssituation Problem 5
 
@@ -321,7 +321,7 @@ oder Farbe verbraucht ist. Der Koordinator erfährt erst zufällig, dass etwas n
 
 ---
 
-### ✅ Lösungsansatz: Kommunikationsstruktur
+### Lösungsansatz: Kommunikationsstruktur
 
 **Etablierte Kanäle:**
 
@@ -346,18 +346,18 @@ oder Farbe verbraucht ist. Der Koordinator erfährt erst zufällig, dass etwas n
 
 **Ergebnis:**
 
-- ✅ Klare Kommunikationswege
-- ✅ Schnellere Problemlösung
-- ✅ Bessere Zusammenarbeit
+- Klare Kommunikationswege
+- Schnellere Problemlösung
+- Bessere Zusammenarbeit
 
 ---
 
-## 🟡 Problem 6: Unregelmäßige Nassfarbe-Verfügbarkeit
+## Problem 6: Unregelmäßige Nassfarbe-Verfügbarkeit
 
 ### Ausgangssituation Problem 6
 
 **Beschreibung:** Manchmal ist nicht bekannt, wie viel Farbe noch vorhanden ist.
-Nachbestellungen erfolgen zu spät → Engpässe entstehen.
+Nachbestellungen erfolgen zu spät -> Engpässe entstehen.
 
 **Symptome:**
 
@@ -368,7 +368,7 @@ Nachbestellungen erfolgen zu spät → Engpässe entstehen.
 
 ---
 
-### ✅ Lösungsansatz: Bestandsverwaltung
+### Lösungsansatz: Bestandsverwaltung
 
 **Maßnahmen:**
 
@@ -393,13 +393,13 @@ Nachbestellungen erfolgen zu spät → Engpässe entstehen.
 
 **Ergebnis:**
 
-- ✅ Nassfarbe immer verfügbar
-- ✅ Keine Training-Ausfälle wegen Material-Mangel
-- ✅ Kosteneffizienz durch gute Planung
+- Nassfarbe immer verfügbar
+- Keine Training-Ausfälle wegen Material-Mangel
+- Kosteneffizienz durch gute Planung
 
 ---
 
-## 🟢 Problem 7: Mangelndes Verständnis für Ehrenamt-Belastung
+## Problem 7: Mangelndes Verständnis für Ehrenamt-Belastung
 
 ### Ausgangssituation Problem 7
 
@@ -416,7 +416,7 @@ manchmal gering.
 
 ---
 
-### ✅ Lösungsansatz: Aufgaben verteilen & Würdigung
+### Lösungsansatz: Aufgaben verteilen & Würdigung
 
 **Maßnahmen:**
 
@@ -442,14 +442,14 @@ manchmal gering.
 
 **Ergebnis:**
 
-- ✅ Koordinator wird gewürdigt
-- ✅ Aufgaben verteilt, nicht überbelastet
-- ✅ Bessere Team-Kultur entsteht
-- ✅ Langfristige Nachhaltigkeit
+- Koordinator wird gewürdigt
+- Aufgaben verteilt, nicht überbelastet
+- Bessere Team-Kultur entsteht
+- Langfristige Nachhaltigkeit
 
 ---
 
-## 📊 Zusammenfassung: Problem-Lösungs-Matrix
+## Zusammenfassung: Problem-Lösungs-Matrix
 
 | Problem | Ursache | Lösung | Verantwortung | Kosten |
 |---------|--------|--------|---|---|
@@ -463,7 +463,7 @@ manchmal gering.
 
 ---
 
-## 🎯 Nächste Schritte (Jahresbeginn 2026/27)
+## Nächste Schritte (Jahresbeginn 2026/27)
 
 **Bei Saisonstart (September 2026):**
 

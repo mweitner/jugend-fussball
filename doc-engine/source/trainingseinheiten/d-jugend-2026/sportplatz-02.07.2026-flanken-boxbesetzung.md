@@ -2,7 +2,7 @@
 
 ## Eltern-Kurzblick
 
-Heute dreht sich alles ums Angreifen ueber die Außenbahnen. Die Kinder lernen, wann
+Heute dreht sich alles ums Angreifen über die Außenbahnen. Die Kinder lernen, wann
 eine Flanke sinnvoll ist und wie man sich im Strafraum richtig positioniert, um aus
 einer Flanke ein Tor zu machen.
 
@@ -25,7 +25,7 @@ Die Einheit folgt dem S-Ü-S-Rhythmus (Spielform – Übungsform – Spielform) 
 DFB-Ausbildungsphilosophie.
 
 Schulungsunterlagen aus dem Lehrgang werden vereinsintern dokumentiert.
-Öffentliche Referenz: <https://www.wuerttfv.de/>
+Öffentliche Referenz: <https://www.württfv.de/>
 
 ## Plan
 
@@ -46,8 +46,8 @@ Die Flügelzonen werden mit Hütchen markiert (ca. 5 m breit).
 
 - Erkennen, wann eine Flanke vom Flügel sinnvoll ist (freier Fuß auf der Halbspur).
 - Schnelles Einlaufen in den Strafraum zum richtigen Zeitpunkt (Timing).
-- Boxbesetzung: zentraler Stuermer laeuft hinter den Torsteher, ballferner Spieler auf den 2. Pfosten.
-- Kopf hoch vor der Flanke – die beste Loesung erkennen (Pass oder Flanke).
+- Boxbesetzung: zentraler Stürmer läuft hinter den Torsteher, ballferner Spieler auf den 2. Pfosten.
+- Kopf hoch vor der Flanke – die beste Lösung erkennen (Pass oder Flanke).
 
 ## Ablauf
 
@@ -69,7 +69,7 @@ Die Flügelzonen werden mit Hütchen markiert (ca. 5 m breit).
 
 ### ⏱️ 2. Hauptteil: S-Ü-S-Rhythmus (ca. 45 Minuten)
 
-#### ⚽ Spielform 1 (SF1): Freies Spiel mit Flanken-Bonus (ca. 10 Minuten)
+#### Spielform 1 (SF1): Freies Spiel mit Flanken-Bonus (ca. 10 Minuten)
 
 Angelehnt an **TF 1 aus den Schulungsunterlagen** (3+2 vs. 2+1).
 
@@ -81,15 +81,15 @@ Angelehnt an **TF 1 aus den Schulungsunterlagen** (3+2 vs. 2+1).
   - Ein Treffer direkt auf ein **Mini-Tor** (von außen) zählt immer – belohnt das Ausspielen.
 - **Coaching:** Kaum eingreifen. Beobachten, ob die Kinder die Flanke von alleine suchen.
 
-#### 🎯 Übungsform 1: Flanke mit Laufweg – 3 Spieler (ca. 10 Minuten)
+#### Übungsform 1: Flanke mit Laufweg – 3 Spieler (ca. 10 Minuten)
 
-- **Aufbau:** Außenspieler (A) steht auf dem Flügel mit Ball. Zwei Stuermer (S1, S2) starten
+- **Aufbau:** Außenspieler (A) steht auf dem Flügel mit Ball. Zwei Stürmer (S1, S2) starten
   von der Mittellinie.
 - **Ablauf:**
-  1. Trainer gibt Signal → A dribbelt Richtung Grundlinie.
+  1. Trainer gibt Signal -> A dribbelt Richtung Grundlinie.
   2. S1 (ballferner Pfosten) startet diagonal in Richtung 2. Pfosten.
-  3. S2 (zentraler Stürmer) laeuft in den Rücken des gedachten Torstehers.
-  4. A flankt – S1 oder S2 schliesst ab.
+  3. S2 (zentraler Stürmer) läuft in den Rücken des gedachten Torstehers.
+  4. A flankt – S1 oder S2 schließt ab.
 - **Coaching-Punkte:**
   - „Kopf hoch vor der Flanke – schau, wer wo steht!"
   - „S1: Erst warten, dann explosiv anlaufen – nicht zu früh starten!"
@@ -97,52 +97,52 @@ Angelehnt an **TF 1 aus den Schulungsunterlagen** (3+2 vs. 2+1).
   - Wenn-Dann-Regel laut aussprechen lassen: „Wenn ich auf der Halbspur frei bin, dann..."
 - **Übergang:** *Kurze Trinkpause.*
 
-#### ⚽ Spielform 2 (SF2): 1 vs. 1 auf dem Flügel + Boxbesetzung (ca. 10 Minuten)
+#### Spielform 2 (SF2): 1 vs. 1 auf dem Flügel + Boxbesetzung (ca. 10 Minuten)
 
 Angelehnt an **TF 2 aus den Schulungsunterlagen** (1 vs. 1 und Boxbesetzung), vereinfacht
-fuer D-Jugend.
+für D-Jugend.
 
-- **Ablauf:** Angreifer (A) startet auf dem Flügel gegen einen Verteidiger (V). Zwei Stuermer
+- **Ablauf:** Angreifer (A) startet auf dem Flügel gegen einen Verteidiger (V). Zwei Stürmer
   warten an der Strafraumkante.
   1. A versucht per Dribbling auf die Halbspur zu gelangen.
-  2. Falls A Durchbruch schafft: Flanke oder Hereingabe → Stürmer besetzen den Strafraum.
+  2. Falls A Durchbruch schafft: Flanke oder Hereingabe -> Stürmer besetzen den Strafraum.
   3. Falls V den Ball gewinnt: sofortiger Gegenangriff auf zwei Mini-Kontertore.
-- **Sonderregel fuer Kinder:**
-  - A darf beim Verteidiger entweder **links oder rechts** vorbei → V muss aktiv entscheiden.
+- **Sonderregel für Kinder:**
+  - A darf beim Verteidiger entweder **links oder rechts** vorbei -> V muss aktiv entscheiden.
 - **Coaching:**
   - „Diagonal durchbrechen und so früh wie möglich in die Mitte passen."
   - „Falls kein Durchbruch: abbrechen und aufdrehen, nicht in die Ecke dribbeln."
 
-#### 🎯 Übungsform 2: Wann flanke ich – Entscheidungstraining (ca. 5 Minuten)
+#### Übungsform 2: Wann flanke ich – Entscheidungstraining (ca. 5 Minuten)
 
 - **Aufbau:** Außenspieler A steht auf dem Flügel. Trainer steht als passiver Verteidiger
   im Weg.
 - **Ablauf:** Trainer zeigt mit Körpersprache an, ob der Weg zur Grundlinie offen oder
   gesperrt ist:
-  - **Weg offen** (Trainer weicht zurück) → A dribbelt weiter zur Grundlinie und flankt flach.
-  - **Weg gesperrt** (Trainer stellt sich hin) → A dreht auf, spielt den Ball auf die Halbspur
-    zurück oder schiesst direkt.
+  - **Weg offen** (Trainer weicht zurück) -> A dribbelt weiter zur Grundlinie und flankt flach.
+  - **Weg gesperrt** (Trainer stellt sich hin) -> A dreht auf, spielt den Ball auf die Halbspur
+    zurück oder schießt direkt.
 - **Coaching:** „Erst schauen, dann entscheiden – nicht blind dribbeln!"
 
-#### ⚽ Spielform 3 (SF3): Flanken unter Druck – 5 gegen 5 (ca. 10 Minuten)
+#### Spielform 3 (SF3): Flanken unter Druck – 5 gegen 5 (ca. 10 Minuten)
 
-- **Ablauf:** Wie SF1, aber jetzt mit erhoehtem Zeitdruck.
+- **Ablauf:** Wie SF1, aber jetzt mit erhöhtem Zeitdruck.
 - **Regelanpassung (je nach Gruppe):**
-  - *Leistungssstaerker:* Außenspieler darf max. **2 Ballkontakte** in der Flügelzone, bevor
+  - *Leistungssstärker:* Außenspieler darf max. **2 Ballkontakte** in der Flügelzone, bevor
     er flanken muss.
-  - *Leistungsschwaecher:* Außenspieler ist in der Flügelzone **nicht angreifbar** – er hat
+  - *Leistungsschwächer:* Außenspieler ist in der Flügelzone **nicht angreifbar** – er hat
     Zeit und Ruhe zum Flanken.
 - **Übergang:** *Trinkpause.* Kinder helfen beim Abbau der Kleinfelder.
 
 ### ⏱️ 3. Abschlussspiel (ca. 25 Minuten)
 
 - **Aufbau:** Großfeld (D-Jugend-Maße).
-- **Einteilung:** 2 Mannschaften à 10 Spieler. Leistungsschwaecher und -staerker mischen
+- **Einteilung:** 2 Mannschaften à 10 Spieler. Leistungsschwächer und -stärker mischen
   (z.B. Gruppe 1+3 gegen Gruppe 2+4).
 - **Ablauf:** Freies Spiel ohne Provokationsregeln.
-- **Optionale Regelanpassung fuer mehr Flanken:** Ein Tor zählt nur, wenn zuvor ein Pass
-  von der Außenspur gespielt wurde (nach Bedarf einfuehren).
-- **Coaching-Verhalten:** Zurückhalten. Nur positive Bestaerkung, wenn die Wenn-Dann-Regel
+- **Optionale Regelanpassung für mehr Flanken:** Ein Tor zählt nur, wenn zuvor ein Pass
+  von der Außenspur gespielt wurde (nach Bedarf einführen).
+- **Coaching-Verhalten:** Zurückhalten. Nur positive Bestärkung, wenn die Wenn-Dann-Regel
   sichtbar angewendet wird.
 
 ### ⏱️ 4. Abschlussbesprechung (vor 19:00 Uhr)
@@ -151,17 +151,17 @@ fuer D-Jugend.
 - **Rückblick (Interaktiv):**
   - „Was haben wir heute geübt?" -> *Flanken und Strafraum besetzen!*
   - „Was ist die Wenn-Dann-Regel?" -> *Wenn ich auf der Halbspur frei bin, dann läuft jemand auf den 2. Pfosten!*
-- **Ausblick:** Naechste Einheit.
+- **Ausblick:** Nächste Einheit.
 - **Abschlussritual:** Gemeinsamer Ruf / Abklatschen und pünktliches Ende.
 
-## Coachingpunkte ueber die gesamte Einheit
+## Coachingpunkte über die gesamte Einheit
 
 - Kopf hoch vor der Flanke – immer erst schauen.
-- Timing der Laeufer: nicht zu frueh starten, explosiv anlaufen wenn der Ball kommt.
-- Zentraler Stuermer: in den Ruecken des Torstehers, nicht vor ihn.
-- Ballferner Spieler: Weg auf den 2. Pfosten, diagonal und fruehzeitig.
+- Timing der Läufer: nicht zu früh starten, explosiv anlaufen wenn der Ball kommt.
+- Zentraler Stürmer: in den Rücken des Torstehers, nicht vor ihn.
+- Ballferner Spieler: Weg auf den 2. Pfosten, diagonal und frühzeitig.
 - Korrekturen kurz halten, damit Spielzeit hoch bleibt.
-- Mut bestaerken: Flankenversuche und Laeufe immer positiv kommentieren.
+- Mut bestärken: Flankenversuche und Läufe immer positiv kommentieren.
 
 ## Kurzreflexion nach der Einheit
 

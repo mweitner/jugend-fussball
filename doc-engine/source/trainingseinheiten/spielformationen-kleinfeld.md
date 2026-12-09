@@ -80,7 +80,7 @@ Kleinfeld-Trainingsaufbau (5-gegen-5 und 7-gegen-7).
 - **Einsatz bei Turnieren:** Beliebte Aufwärmformation für 5-gegen-5 Gruppenturniere
 - **Trainingsschwerpunkt:** Transitions und schnelle Umschalts
 
-**⚠️ Wichtiger Hinweis:**
+**️ Wichtiger Hinweis:**
 
 - Fliegender Torwart macht nur Sinn mit einem **großen Tor** (z.B. D-Jugend Tor in der Feldmitte)
 - **Auf Mini-Tore gibt es generell keinen Torwart** – die Mini-Tore dienen nur als zusätzliche Tore neben dem D-Jugend Tor
@@ -209,7 +209,7 @@ Kleinfeld-Trainingsaufbau (5-gegen-5 und 7-gegen-7).
 - **Breite Abwehr:** 3er-Kette mit Sicherheit
 - **Dominantes Mittelfeld:** 3 zentrale Spieler kontrollieren das Spiel
 - **Flexible Offensive:** 2 Stürmer oder optional erweiterbar auf 3
-- **Feldgröße:** ca. 55 m × 35 m bis 70 m × 55 m (mit Abweichungen ±5 m)
+- **Feldgröße:** ca. 55 m x 35 m bis 70 m x 55 m (mit Abweichungen ±5 m)
 - **Trainingsschwerpunkt:** Positionsspiel, Ballzirkulation, schnelle Gegenpresse
 
 ---
@@ -218,7 +218,7 @@ Kleinfeld-Trainingsaufbau (5-gegen-5 und 7-gegen-7).
 
 ```text
 Phase 1: Aufwärmen (Formation 2-2 + Pass-Vierecke)
-+- 4 Kleingruppen × 4 Spieler → Pass-Vierecke 20m × 20m
++- 4 Kleingruppen x 4 Spieler -> Pass-Vierecke 20m x 20m
 +- Fokus: Ballkontrolle, schnelle Pässe
 +- Dauer: 15 min
 
@@ -254,7 +254,7 @@ Phase 4: Turnierform (Formation 3-3-2 oder 3-2-1)
 
 ---
 
-## Zonen-Definition (Kleinfeld 28 m × 30 m)
+## Zonen-Definition (Kleinfeld 28 m x 30 m)
 
 ```text
 6 m Abschlusszone (Rot) | = Verteidigungszone (Blau)
@@ -263,7 +263,7 @@ Phase 4: Turnierform (Formation 3-3-2 oder 3-2-1)
 |  Rot (Angriff)       | Abschlusszone: 0–6 m von Tor A
 |                      |
 +----------------------+
-|  Mittelzone          | Mittelzone: 6–15 m (9 m breit, 2×)
+|  Mittelzone          | Mittelzone: 6–15 m (9 m breit, 2x)
 |  (9 m je Seite)      |
 +----------------------+ Mittellinie
 |  Mittelzone          |

@@ -17,7 +17,7 @@ Hinweis:
 1. Was bedeutet BOS in eurem Training am besten?
    - A) Jeder verteidigt nur seinen direkten Gegner
    - B) Das Team orientiert sich gemeinsam am Ball
-   - C) Wir spielen nur lange Baelle
+   - C) Wir spielen nur lange Bälle
 
 2. Was ist beim Ballgewinnspiel das Wichtigste?
    - A) Einer gewinnt den Ball alleine
@@ -26,10 +26,10 @@ Hinweis:
 
 3. Welche Breitenstaffelung ist korrekt?
    - A) links, zentral, rechts
-   - B) aussen, innen, mitte-aussen
+   - B) außen, innen, mitte-außen
    - C) links, hinten, vorne
 
-4. Welche Hoehenstaffelung ist korrekt?
+4. Welche Höhenstaffelung ist korrekt?
    - A) tief, mittel, hoch
    - B) ganz hinten, hinten, mitte, vorne
    - C) links, mitte, rechts, zentral
@@ -41,26 +41,26 @@ Hinweis:
 
 6. Warum sind die Spielreihen wichtig?
    - A) Damit jede Reihe den Ball ignoriert
-   - B) Damit Abstaende, Kompaktheit und Absicherung stimmen
+   - B) Damit Abstände, Kompaktheit und Absicherung stimmen
    - C) Damit nur die vordersten Spieler laufen
 
 7. Was ist nach Ballgewinn meistens richtig?
    - A) Sofort auseinanderlaufen
-   - B) Erst kompakt bleiben, dann naechste Aktion sichern
+   - B) Erst kompakt bleiben, dann nächste Aktion sichern
    - C) Ball blind nach vorne schlagen
 
 8. Was passt zur Kommunikation im BOS?
-   - A) Lange Erklaerungen waehrend des Spiels
+   - A) Lange Erklärungen während des Spiels
    - B) Gar nicht sprechen
    - C) Kurze, klare Kommandos
 
-9. Ball auf der linken Seite: Was ist fuer ballferne Spieler meist richtig?
+9. Ball auf der linken Seite: Was ist für ballferne Spieler meist richtig?
    - A) Richtung Ballseite einschieben
-   - B) Noch weiter nach aussen weggehen
+   - B) Noch weiter nach außen weggehen
    - C) Stehen bleiben und warten
 
 10. Was bedeutet "kompakt" am ehesten?
-    - A) Die Mannschaft hat kurze, sinnvolle Abstaende
+    - A) Die Mannschaft hat kurze, sinnvolle Abstände
     - B) Alle Spieler stehen auf einer Linie
     - C) Jeder steht direkt beim eigenen Tor
 
@@ -76,7 +76,7 @@ Hinweis:
     - B) MS
     - C) ZS
 
-13. Welche Position gehoert zu "Links-Hinten"?
+13. Welche Position gehört zu "Links-Hinten"?
     - A) LH
     - B) LV
     - C) LS
@@ -92,8 +92,8 @@ Hinweis:
     - C) ZzV
 
 16. Welche Aussage zu den 11 Positionen ist am besten?
-    - A) Positionen helfen, Aufgaben und Abstaende klar zu machen
-    - B) Positionen sind nur fuer Aufstellungen vor dem Spiel
+    - A) Positionen helfen, Aufgaben und Abstände klar zu machen
+    - B) Positionen sind nur für Aufstellungen vor dem Spiel
     - C) Positionen braucht man nur bei Ecken
 
 17. Wenn ein Trainerkommando "mitte" kommt, dann solltet ihr...
@@ -112,6 +112,6 @@ Hinweis:
     - C) Jeder entscheidet ohne Bezug zum Team
 
 20. Welche Aktion passt am besten zur BOS-Idee?
-    - A) Ballnah aktiv, ballfern einruecken, Reihen halten
+    - A) Ballnah aktiv, ballfern einrücken, Reihen halten
     - B) Ballnah wegbleiben, ballfern breit bleiben
     - C) Nach Ballgewinn sofort Einzelaktion erzwingen

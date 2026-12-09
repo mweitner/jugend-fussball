@@ -3,7 +3,7 @@
 Diese Dokumentation begleitet unsere Arbeit als Jugendtrainer.
 
 Sie sammelt Trainingskonzepte, Trainingseinheiten und organisatorische Unterlagen
-fuer eine systematische, zielgerichtete Trainingsarbeit nach DFB/WFV-Richtlinien.
+für eine systematische, zielgerichtete Trainingsarbeit nach DFB/WFV-Richtlinien.
 
 ## Organisatorisches
 
@@ -42,7 +42,7 @@ Familie / Eltern / Kinder <./umfeld/freunde-familie-eltern-kinder.md>
 - [Kleinfeld Formationen](./trainingseinheiten/spielformationen-kleinfeld.md)
 - [Leitfaden und Vorlage](./trainingseinheiten/leitfaden-und-vorlage)
 - [Aufbau-Template](./trainingseinheiten/aufbau-template)
-- [Einheiten fuer Eltern erklaert](./trainingseinheiten/fuer-eltern)
+- [Einheiten für Eltern erklärt](./trainingseinheiten/fuer-eltern)
 - [Planung](./trainingseinheiten/trainingsplanung.md)
 - [Einheiten](./trainingseinheiten/uebersicht.md)
 

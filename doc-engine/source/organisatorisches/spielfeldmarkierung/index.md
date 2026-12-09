@@ -8,7 +8,7 @@ Seit der Saison 2026/2027 liegt die Verantwortung für die Feldmarkierungsausrü
 Nassmarkierungsfarben in meinen Händen. Ich folge dabei auf unseren langjährigen
 Vereinskollegen Josef, der die Aufgabe im Alter von über 70 Jahren übergeben hat.
 
-## 📋 Dokumentation
+## Dokumentation
 
 ```{toctree}
 :maxdepth: 2
@@ -25,7 +25,7 @@ Problembeispiel Handhaspel <./problem-beispiel-handhaspel.md>
 Praxisbericht Erstbestellung Nassfarbe <./praxisbericht-erstbestellung-nassfarbe.md>
 ```
 
-## 🎯 Kurzübersicht
+## Kurzübersicht
 
 Die Feldmarkierung in der Jugendabteilung erfolgt dezentralisiert durch die Trainer
 selbst. Um Qualität, Sicherheit und Langlebigkeit unserer Ausrüstung zu gewährleisten,
@@ -41,9 +41,9 @@ Ziel ist es, eine transparente, verteilte Verantwortung zu schaffen und die Kult
 der offenen Kommunikation zu stärken, damit Defekte schnell gemeldet und behoben
 werden können.
 
-## 🔗 Wichtige Kontakte & Informationen
+## Wichtige Kontakte & Informationen
 
-- **Feldmarkierungs-Koordinator (Hausmeister):** Michael Weitner
+- **Feldmarkierungs-Koordinator (Hausmeister):** Michäl Weitner
 - **Lagerort Equipment:** Geräteraum / Geräte-Garage
    ([Google Maps](https://maps.app.goo.gl/5xtcYw473QL7cjS59))
 - **Notfall-Reparatur:** email: <michael@weitner.io>, handy: +49 170 7014698

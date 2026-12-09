@@ -3,7 +3,7 @@
 Auf dieser Seite finden sich konkrete Checklisten für den täglichen Gebrauch und
 regelmäßige Abläufe. Diese können ausgedruckt und direkt im Geräteraum verwendet werden.
 
-## 📋 Checkliste: Vor der Saison (Koordinator)
+## Checkliste: Vor der Saison (Koordinator)
 
 **Ziel:** Equipment vorbereiten und Tests durchführen vor dem ersten Einsatz
 
@@ -39,13 +39,13 @@ regelmäßige Abläufe. Diese können ausgedruckt und direkt im Geräteraum verw
 
 ---
 
-## ✅ Checkliste: Für jeden Trainingsplatz (Trainers, wenn Streuwagen nutzen)
+## Checkliste: Für jeden Trainingsplatz (Trainers, wenn Streuwagen nutzen)
 
 **Ziel:** Sicherstellen, dass Equipment wieder in gutem Zustand in den Raum zurückkommt
 
 **VOR dem Training:**
 
-- [ ] Equipment aus Geräteraum entnommen? (→ ins Logbuch eintragen!)
+- [ ] Equipment aus Geräteraum entnommen? (-> ins Logbuch eintragen!)
 - [ ] Schnur- & Farbbestände überprüft?
 - [ ] Alles beschädigungsfrei?
 
@@ -60,7 +60,7 @@ regelmäßige Abläufe. Diese können ausgedruckt und direkt im Geräteraum verw
 - [ ] Streuwagen mit Wasser gereinigt? (**WICHTIG!** Farbe trocknet sonst an)
 - [ ] Schnüre entwirrt und auf Haspel aufgerollt?
 - [ ] Alles eingespült/gereinigt?
-- [ ] Schäden oder Defekte bemerkt? → **→ ins Logbuch oder an Koordinator melden!**
+- [ ] Schäden oder Defekte bemerkt? -> **-> ins Logbuch oder an Koordinator melden!**
 - [ ] Equipment wieder in Geräteraum eingelagert?
 - [ ] Check-in/Rückgabe ins Logbuch eingetragen?
 
@@ -72,7 +72,7 @@ regelmäßige Abläufe. Diese können ausgedruckt und direkt im Geräteraum verw
 
 ---
 
-## 🧴 Checkliste: Farbentnahme vom Großfass
+## Checkliste: Farbentnahme vom Großfass
 
 **Ziel:** Sicherstellen, dass beim Abfüllen nichts daneben läuft
 
@@ -92,12 +92,12 @@ regelmäßige Abläufe. Diese können ausgedruckt und direkt im Geräteraum verw
 
 - [ ] Hahn **fest zudrehen!** (nicht nur anlehnen)
 - [ ] Tropfen in der Auffangwanne aufwischen?
-- [ ] Eventuell Boden um das Fass abwischen?
+- [ ] Eventüll Boden um das Fass abwischen?
 - [ ] Auffangwanne kontrollieren und ggf. leeren?
 
 ---
 
-## 🚚 Checkliste: Vorbereitung auf SPORT-LINES Lieferung
+## Checkliste: Vorbereitung auf SPORT-LINES Lieferung
 
 **Ziel:** Fass und Lieferumgebung sauber vorbereiten, damit Anlieferung und Befüllung reibungslos laufen
 
@@ -128,7 +128,7 @@ regelmäßige Abläufe. Diese können ausgedruckt und direkt im Geräteraum verw
 
 ---
 
-## 🔧 Checkliste: Monatliche Inspektionen (Koordinator)
+## Checkliste: Monatliche Inspektionen (Koordinator)
 
 **Ziel:** Früh erkennen, wenn Wartung oder Reparaturen notwendig werden
 
@@ -171,7 +171,7 @@ Durchgeführt bis: ______________
 
 ---
 
-## 📞 Notfall-Reaktion: Was tun bei Defekten?
+## Notfall-Reaktion: Was tun bei Defekten?
 
 ### Trainer entdeckt einen Schaden
 
@@ -189,7 +189,7 @@ Durchgeführt bis: ______________
 
 ---
 
-## 💡 Tipps & Best Practices
+## Tipps & Best Practices
 
 **Schnürenbindung & Reparatur:**
 
@@ -198,7 +198,7 @@ Durchgeführt bis: ______________
 
 **Farbentnahme leicht gemacht:**
 
-- Mehrmals wöchentliche Einnahmen? → Kleinere Kannen in den Geräteraum stellen
+- Mehrmals wöchentliche Einnahmen? -> Kleinere Kannen in den Geräteraum stellen
 - So muss man nicht jedes Mal zum großen Fass gehen
 
 **Streuwagen-Pflege:**

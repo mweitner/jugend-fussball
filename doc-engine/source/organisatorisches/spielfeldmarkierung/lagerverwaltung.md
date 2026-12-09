@@ -3,7 +3,7 @@
 Auf dieser Seite werden alle Bestandteile der Feldmarkierungsausrüstung dokumentiert,
 Lieferanten aufgelistet und die Lagerverwaltung transparent gemacht.
 
-## 📦 Ausrüstungsinventar
+## Ausrüstungsinventar
 
 ### A. Handhaspel & Messschnüre
 
@@ -41,7 +41,7 @@ Lieferanten aufgelistet und die Lagerverwaltung transparent gemacht.
 
 ---
 
-## 🎨 Nassfarbe – Spezifikationen & Bestellung
+## Nassfarbe – Spezifikationen & Bestellung
 
 ### Aktuelle Farbe (im Einsatz)
 
@@ -68,7 +68,7 @@ Lieferanten aufgelistet und die Lagerverwaltung transparent gemacht.
 
 ---
 
-## 📞 Lieferanten & Kontakte
+## Lieferanten & Kontakte
 
 ### Hauptlieferant: Nassfarbe-Hersteller
 
@@ -107,7 +107,7 @@ Lieferanten aufgelistet und die Lagerverwaltung transparent gemacht.
 
 ---
 
-## 📊 Bestandsverwaltung & Nachbestellzyklus
+## Bestandsverwaltung & Nachbestellzyklus
 
 ### Verbrauchskalkulation
 
@@ -131,7 +131,7 @@ Koordinator: ______________
 
 ---
 
-## 🔄 Jahres-Verwaltungszyklus
+## Jahres-Verwaltungszyklus
 
 ### September (Saisonstart)
 
@@ -155,7 +155,7 @@ Koordinator: ______________
 
 ---
 
-## 💾 Dokumentation & Nachverfolgung
+## Dokumentation & Nachverfolgung
 
 ### Bestellhistorie
 
@@ -216,7 +216,7 @@ Siehe separate Datei oder unten:
 
 ---
 
-## 📝 Tipps für effiziente Lagerverwaltung
+## Tipps für effiziente Lagerverwaltung
 
 - **Digitale Notizen:** Bestandslisten als Smartphone-Fotos dokumentieren
 - **Automatische Reminder:** Kalender-Erinnerungen für monatliche Inspektionen setzen

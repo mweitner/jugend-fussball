@@ -10,7 +10,7 @@ die Schnittstellen zwischen Koordinator und Trainern.
 
 | Aufgabe | Beschreibung | Häufigkeit | Verantwortung |
 |---------|-------------|-----------|--------------|
-| **Funktionsprüfung** | Vor jeder Saison: Schnüre auf Risse, Verschleiß und Wicklung prüfen | 1× vor Saison | Koordinator |
+| **Funktionsprüfung** | Vor jeder Saison: Schnüre auf Risse, Verschleiß und Wicklung prüfen | 1x vor Saison | Koordinator |
 | **Entwirren & Reinigen** | Schnüre detanglieren, Verschmutzung entfernen | Nach Bedarf | Koordinator |
 | **Ersetzen gerissener Teile** | Beschädigte Schnürabschnitte mit Maurerschnur verbinden oder ersetzen | Nach Bedarf | Koordinator |
 | **Lagerung** | Handhaspel trocken lagern, vor Verwitterung schützen | Daueraufgabe | Trainer & Koordinator |
@@ -20,7 +20,7 @@ die Schnittstellen zwischen Koordinator und Trainern.
 | Aufgabe | Beschreibung | Häufigkeit | Verantwortung |
 |---------|-------------|-----------|--------------|
 | **Reinigung nach Benutzung** | Streuwagen direkt nach Verwendung mit Wasser reinigen, um Farbantrocknung zu vermeiden | Nach jedem Einsatz | Trainers, die ihn nutzen |
-| **Technische Kontrolle** | Räder, Griffe, Ventile auf Verschleiß prüfen | 1× vor Saison | Koordinator |
+| **Technische Kontrolle** | Räder, Griffe, Ventile auf Verschleiß prüfen | 1x vor Saison | Koordinator |
 | **Wartung & Reparatur** | Defekte Teile reparieren oder austauschen | Nach Bedarf | Koordinator |
 | **Lagerung** | Streuwagen mit Abdeckung lagern, vor Witterung geschützt | Daueraufgabe | Koordinator |
 
@@ -30,7 +30,7 @@ die Schnittstellen zwischen Koordinator und Trainern.
 
 | Aufgabe | Beschreibung | Häufigkeit | Verantwortung |
 |---------|-------------|-----------|--------------|
-| **Bestandskontrolle** | Fass-Markierung (60 L) überprüfen; regelmäßig prüfen, ob Nachbestellung erforderlich ist | 2× pro Monat (saisonabhängig) | Koordinator |
+| **Bestandskontrolle** | Fass-Markierung (60 L) überprüfen; regelmäßig prüfen, ob Nachbestellung erforderlich ist | 2x pro Monat (saisonabhängig) | Koordinator |
 | **Nachbestellung** | Bei 60-Liter-Marke über die Nachbestellnummer bestellen. Kontakt: SPORT-LINES, Tel. +49 2381 871880, <www.sportline.de> | Nach Bedarf | Koordinator |
 | **Kostenweitergabe** | Bestell- und Wartungsinformationen strukturiert an die Jugendleitung übergeben (Grundlage für Kostenberichte) | Nach Bestellung/Wartung | Koordinator |
 
@@ -51,9 +51,9 @@ die Schnittstellen zwischen Koordinator und Trainern.
 
 | Aufgabe | Beschreibung | Häufigkeit | Verantwortung |
 |---------|-------------|-----------|--------------|
-| **Zapfhahn-Kontrolle** | Dichtsitz überprüfen, bei Lecks reparieren/austauschen | 1× vor Saison + nach Bedarf | Koordinator |
+| **Zapfhahn-Kontrolle** | Dichtsitz überprüfen, bei Lecks reparieren/austauschen | 1x vor Saison + nach Bedarf | Koordinator |
 | **Auffangwanne** | Große Mörtelwanne unter Zapfhahn positionieren und leeren | Vor jeder Saison, nach Bedarf | Koordinator |
-| **Visuelle Anleitung** | Einlaminierte Kurzanleitung am Fass anbringen und aktuell halten | 1× zu Beginn | Koordinator |
+| **Visuelle Anleitung** | Einlaminierte Kurzanleitung am Fass anbringen und aktuell halten | 1x zu Beginn | Koordinator |
 | **Sauberkeit** | Umgebung um das Fass sauber halten, ausgelaufene Farbe aufwischen | Täglich (Trainingstage) | Trainers, die Farbe nutzen |
 
 ### Ordnung im Geräteraum
@@ -66,15 +66,15 @@ die Schnittstellen zwischen Koordinator und Trainern.
 
 ## Schnittstellen & Kommunikation
 
-### Trainers → Koordinator
+### Trainers -> Koordinator
 
 Die Trainer sind die Hauptnutzer des Equipments. Sie berichten dem Koordinator:
 
-- **Defekte & Schäden:** Risse, Verschleiß, nicht funktionierende Teile (→ siehe Logbuch/Check-in)
+- **Defekte & Schäden:** Risse, Verschleiß, nicht funktionierende Teile (-> siehe Logbuch/Check-in)
 - **Verbrauch:** Wenn Farbe zur Neige geht oder Material aufgebraucht ist
 - **Probleme bei der Nutzung:** Unklarheiten bei der Bedienung
 
-### Koordinator → Trainers
+### Koordinator -> Trainers
 
 Der Koordinator informiert die Trainer über:
 
@@ -82,7 +82,7 @@ Der Koordinator informiert die Trainer über:
 - **Wartungsarbeiten:** Wenn Equipment temporär nicht verfügbar ist
 - **Schulungen:** Neue Trainer oder Updates zu Bedienung
 
-### Koordinator → Jugendleitung
+### Koordinator -> Jugendleitung
 
 Der Koordinator übergibt der Jugendleitung:
 
@@ -91,7 +91,7 @@ Der Koordinator übergibt der Jugendleitung:
 - **Neuanschaffungsvorschläge:** Technische Bewertung inkl. Empfehlungen
 - **Kostenrelevante Fakten:** Bestellungen, Lieferungen, Wartungsergebnisse
 
-### Jugendleitung → Vereinsvorstand
+### Jugendleitung -> Vereinsvorstand
 
 Die Jugendleitung verantwortet die Kommunikation in die Vorstandschaft:
 

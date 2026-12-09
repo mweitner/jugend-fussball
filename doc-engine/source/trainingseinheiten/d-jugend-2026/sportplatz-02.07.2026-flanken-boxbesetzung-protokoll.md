@@ -7,7 +7,7 @@ orphan: true
 **Trainingsplan:** [sportplatz-02.07.2026-flanken-boxbesetzung.md](sportplatz-02.07.2026-flanken-boxbesetzung.md)
 **Videoaufzeichnung:** VEO (TSV Erbach Vereinskamera)
 **Kontext:** DFB Basis-Coach Online Phase II+III – Aufgabe: Video im Heimatverein
-**Trainer:** Daniel Riss, Michael Weitner
+**Trainer:** Daniel Riss, Michäl Weitner
 
 ---
 
@@ -16,9 +16,9 @@ orphan: true
 - **Ort:** TSV-Sportheim, Feld 2
 - **Feldnutzung:** Spontane Anpassung wegen F-Jugend auf Feld 1
 - **Aufbau:** 2x „Doppelter 16er" quer über Feld 2
-  - Jedes Kleinfeld: Breite 32 m, Länge 32 m (2×16 m)
+  - Jedes Kleinfeld: Breite 32 m, Länge 32 m (2x16 m)
   - 1 D-Jugend-Tor in der Feldmitte, je 1 Minitor links und rechts
-  - **Material:** 8× Minitor, 4× D-Jugend-Tore
+  - **Material:** 8x Minitor, 4x D-Jugend-Tore
 - **Vorbereitung:** ca. 40 Min. vor Trainingsbeginn – **gut gelaufen**
 - **Teilnehmer:** 14 Kinder (erwartet: ~20, inkl. Nachzügler)
 - **Einteilung:** 4 farbige Leibchen für 4 Gruppen
@@ -37,7 +37,7 @@ orphan: true
 - **Ablauf:** 2 Spieler, 1 Ball – Dribbling + Pass
 - **Probleme:**
   - Etwas chaotisch – v.a. wegen Nachzüglern, die nachträglich in Gruppen eingeteilt werden mussten
-  - **Organisationsfehler:** Zwei Gruppen mit gleicher Leibchen-Farbe zugewiesen → Verwirrung
+  - **Organisationsfehler:** Zwei Gruppen mit gleicher Leibchen-Farbe zugewiesen -> Verwirrung
 - **Anpassung nach 5 Min:** Aufwärmen schwieriger gemacht
   - Spieler mit Ball: Dribbling zur Außenlinie
   - Partner ohne Ball: entfernt sich, läuft auf andere Seite

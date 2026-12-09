@@ -1,9 +1,9 @@
-# 📋 Trainingsplan: Do 18.06 - D-Jugend (Jahrgang 2013/14) – Thema: Finten
+# Trainingsplan: Do 18.06 - D-Jugend (Jahrgang 2013/14) – Thema: Finten
 
 ## Eltern-Kurzblick
 
 Heute steht mutiges 1-gegen-1 im Mittelpunkt. Die Kinder sollen Finten nicht nur
-technisch ausfuehren, sondern in Spielsituationen erkennen, wann und wo sie sinnvoll sind.
+technisch ausführen, sondern in Spielsituationen erkennen, wann und wo sie sinnvoll sind.
 
 ## Kontext
 
@@ -24,16 +24,16 @@ Variationen der Spielformen S2 und S3.
 **Standort-ID:** TSV-SPORTHEIM
 **Feld-ID(s):** FELD-1 + FELD-2
 **Aufbaucode:** D-2KF-28x21-6-9-6
-**Orientierung:** zwei Kleinfelder quer ueber den Platz
+**Orientierung:** zwei Kleinfelder quer über den Platz
 
 **Aufbau:** 2 Kleinfelder (28m breit x 21m lang). Länge unterteilt in Zonen: 6m - 9m - 6m. Tore pro Grundlinie:
 Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
 
 ## Lernziele
 
-- Finten im richtigen Moment mit Tempoveraenderung einsetzen.
-- 1-gegen-1-Situationen mutig annehmen statt frueh abzuspielen.
-- Kopf oben behalten und freie Raeume nach der Finte erkennen.
+- Finten im richtigen Moment mit Tempoveränderung einsetzen.
+- 1-gegen-1-Situationen mutig annehmen statt früh abzuspielen.
+- Kopf oben behalten und freie Räume nach der Finte erkennen.
 - Entscheidungen unter Gegnerdruck treffen.
 
 ## Ablauf
@@ -58,7 +58,7 @@ Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
 
 ### ⏱️ 2. Hauptteil: S-Ü-S-Rhythmus (ca. 40 Minuten)
 
-#### ⚽ Spielform 1: Das Zonen-Spiel (5-10 Minuten)
+#### Spielform 1: Das Zonen-Spiel (5-10 Minuten)
 
 - **Ablauf:** Freies 5-gegen-5 im Kleinfeld. Fliegender Torwart für das große mittige Tor.
 - **Sonderregel (wie von dir vorgegeben):**
@@ -67,7 +67,7 @@ Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
    tief in die gegnerische Hälfte).
 - **Coaching:** Kaum eingreifen, laufen lassen. Beobachten, wie die Kinder die Räume nutzen.
 
-#### 🎯 Übungsform 1: Freie Finten am Hütchen (ca. 5 Minuten)
+#### Übungsform 1: Freie Finten am Hütchen (ca. 5 Minuten)
 
 - **Ablauf:** Im Kleinfeld werden Hütchen (ca. 6-8 Stück) wild verteilt. Jeder Spieler hat einen Ball.
 - **Aufgabe:** Die Kinder dribbeln auf ein Hütchen zu und wenden *selbstständig* eine Finte an (Körpertäuschung,
@@ -75,7 +75,7 @@ Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
 - **Coaching:** Kurze Korrekturen anbringen (z.B. "Nach der Finte explosiv antreten!").
 - **Übergang:** *Kurze Trinkpause.*
 
-#### ⚽ Spielform 2: Provokation des 1-gegen-1 (5-10 Minuten)
+#### Spielform 2: Provokation des 1-gegen-1 (5-10 Minuten)
 
 - **Ablauf:** Wieder 5-gegen-5 im Kleinfeld.
 - **Regelanpassung (zur Erzwingung von Finten):**
@@ -85,7 +85,7 @@ Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
    wurde.
 - **Coaching:** Mut einfordern! Ballverluste nach Finten werden positiv kommentiert ("Klasse probiert, weiter so!").
 
-#### 🎯 Übungsform 2: Entscheidungsfindung am Trainer (5-10 Minuten)
+#### Übungsform 2: Entscheidungsfindung am Trainer (5-10 Minuten)
 
 - **Ablauf:** Start vom Kleinfeld aus. Die Kinder dribbeln zentral auf das große Tor zu. Der Trainer steht ca. 10 Meter
  vor dem Tor als "passiver Verteidiger".
@@ -96,7 +96,7 @@ Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
    abzuschließen.
 - **Coaching:** Kopf hoch beim Andribbeln! Die Kinder müssen den Trainer anschauen, um zu reagieren.
 
-#### ⚽ Spielform 3: Finten unter Zeit/Gegnerdruck (ca. 5 Minuten)
+#### Spielform 3: Finten unter Zeit/Gegnerdruck (ca. 5 Minuten)
 
 - **Ablauf:** Letztes 5-gegen-5 im Kleinfeld.
 - **Erhöhung des Schwierigkeitsgrads:**
@@ -126,17 +126,17 @@ Mini-Tor (links) – D-Jugend-Tor (Mitte) – Mini-Tor (rechts).
 - **Ausblick:** „Nächstes Mal wird es laut und wir brauchen viel Schusskraft: Unser Thema wird der **Torschuss** sein."
 - **Abschlussritual:** Gemeinsamer Ruf / Abklatschen und pünktliches Ende.
 
-## Coachingpunkte ueber die gesamte Einheit
+## Coachingpunkte über die gesamte Einheit
 
-- Ballverluste nach mutigen Finten positiv bestaerken.
+- Ballverluste nach mutigen Finten positiv bestärken.
 - Nach jeder Finte den explosiven ersten Schritt einfordern.
-- Wahrnehmung staerken: erst schauen, dann handeln.
+- Wahrnehmung stärken: erst schauen, dann handeln.
 - Korrekturen kurz halten, damit Spielzeit hoch bleibt.
 
-Die Einheit verbindet Wahrnehmen, Verstehen und Entscheiden mit viel Spielnaehe.
+Die Einheit verbindet Wahrnehmen, Verstehen und Entscheiden mit viel Spielnähe.
 
 ## Kurzreflexion nach der Einheit
 
 - Was lief gut? (z. B. mutige 1-gegen-1-Aktionen)
-- Was wird angepasst? (z. B. Feldgroesse, Regeln, Gruppierung)
-- Naechster Schwerpunkt: Torschuss
+- Was wird angepasst? (z. B. Feldgröße, Regeln, Gruppierung)
+- Nächster Schwerpunkt: Torschuss

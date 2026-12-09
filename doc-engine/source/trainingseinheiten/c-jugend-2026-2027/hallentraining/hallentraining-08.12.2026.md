@@ -12,7 +12,7 @@
 
 - Ballan- und mitnahme unter Gegnerdruck mit Schulterblick vorbereiten
 - Mut im 1 gegen 1 mit schnellem Abschluss
-- Viele Spielminuten im 5 gegen 5 auf grosse Tore
+- Viele Spielminuten im 5 gegen 5 auf große Tore
 - Kurze Teamrunde zu Hallenturnieren am Ende
 
 ## Hallenlogik und Sofortvorbereitung (ab 20:00, <= 3 Minuten)
@@ -65,7 +65,7 @@ Gruppenaufteilungsregeln nach Teilnahme:
 ### 2) AW1: Beschützt das Eis (20:12-20:20 | 8 Min.)
 
 Quelle (Ablaufidee):
-<https://training.advance.football/programs/beschuetz-das-eis_hallenfussball-uebung?cid=3489921&permalink=115_2_beschutz-das-eis_orga-f142a9>
+<https://training.advance.football/programs/beschütz-das-eis_hallenfussball-übung?cid=3489921&permalink=115_2_beschutz-das-eis_orga-f142a9>
 
 - Feld: ca. 25 x 25 m
 - Organisation: Gruppe 1 gegen 2, Gruppe 3 gegen 4 (parallel, falls genug Material/Platz)
@@ -87,7 +87,7 @@ Coaching:
 ### 3) ÜF1: Around the goal 1 gegen 1 (20:20-20:27 | 7 Min.)
 
 Quelle (Ablaufidee):
-<https://training.advance.football/programs/around-the-goal-1-gegen-1_hallenfussball-uebung?from=related>
+<https://training.advance.football/programs/around-the-goal-1-gegen-1_hallenfussball-übung?from=related>
 
 Ziel:
 
@@ -101,7 +101,7 @@ Organisation:
 - kurze Aktionen (15-20 Sek.), danach sofort Rollenwechsel
 - hohe Wiederholungszahl statt langer Erklärung
 
-Coaching-Cues:
+Coaching-Cüs:
 
 - "Schulterblick vor dem ersten Kontakt"
 - "Mit dem ersten Kontakt weg vom Druck"

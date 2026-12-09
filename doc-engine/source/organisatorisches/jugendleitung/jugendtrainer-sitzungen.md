@@ -1,12 +1,12 @@
 # Jugendtrainer Sitzungen
 
-Uebersicht und Protokolle der Jugendtrainer Sitzungen.
+Übersicht und Protokolle der Jugendtrainer Sitzungen.
 
 ## Ziel
 
 - Abstimmung zwischen Trainerteam und Jugendleitung
 - Dokumentation von Zusagen, Rahmenbedingungen und offenen Punkten
-- Verbindliche Referenz fuer die Nachverfolgung besprochener Themen
+- Verbindliche Referenz für die Nachverfolgung besprochener Themen
 
 ## Protokolle
 

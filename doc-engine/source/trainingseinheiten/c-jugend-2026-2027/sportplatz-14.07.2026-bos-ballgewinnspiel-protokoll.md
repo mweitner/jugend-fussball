@@ -7,7 +7,7 @@ orphan: true
 **Trainingsplan:**
 [sportplatz-14.07.2026-bos-ballgewinnspiel.md](sportplatz-14.07.2026-bos-ballgewinnspiel.md)
 **Kontext:** Erste BOS-Einheit der Saison 2026
-**Trainer:** Michael, Josi
+**Trainer:** Michäl, Josi
 
 ---
 
@@ -15,30 +15,30 @@ orphan: true
 
 - Thema war der erste BOS-Baustein: **Ballgewinnspiel** - gemeinsam auf den Ball
   reagieren, kompakt verschieben, Ballgewinnen.
-- 13 Kinder waren puenktlich da - der spaetere Start um 18:00 Uhr hat sichtbar geholfen.
-- Die Grundordnung (11 Positionen, Reihen, Breitenstaffelung) wurde im Aufwaermen
+- 13 Kinder waren pünktlich da - der spätere Start um 18:00 Uhr hat sichtbar geholfen.
+- Die Grundordnung (11 Positionen, Reihen, Breitenstaffelung) wurde im Aufwärmen
   spielerisch erarbeitet - die Kinder haben das erstaunlich schnell aufgenommen.
 - Das Ballgewinnspiel im Innenfeld lief in beiden Runden gut durch, mit Anpassungen
-  waehrend des Trainings (Regelanpassung, Abseitsregel eingebaut).
+  während des Trainings (Regelanpassung, Abseitsregel eingebaut).
 - Am Schluss gab es ein Quizblatt mit 20 BOS-Fragen, das die Kinder bis
-  Donnerstag ausfuellen sollen.
+  Donnerstag ausfüllen sollen.
 
-Weiterfuehrende Links:
+Weiterführende Links:
 
 - Einheit im Detail: [Trainingsplan 14.07.2026](./sportplatz-14.07.2026-bos-ballgewinnspiel.md)
-- C-Jugend Uebersicht: [Uebersicht C-Jugend 2026](./uebersicht.md)
+- C-Jugend Übersicht: [Übersicht C-Jugend 2026](./uebersicht.md)
 
 ---
 
 ## Rahmenbedingungen & Feldaufbau
 
 - **Ort:** TSV-Sportheim (Sportheimplatz, nicht Flutlichtplatz)
-- **Ankunft Trainer:** ca. 35 Minuten vor Trainingsbeginn (Michael)
-- **Aufbau:** Aussenfeld mit 2 Innenfeldern (je 20 m x 20 m), 2 Jugend-Tore
+- **Ankunft Trainer:** ca. 35 Minuten vor Trainingsbeginn (Michäl)
+- **Aufbau:** Außenfeld mit 2 Innenfeldern (je 20 m x 20 m), 2 Jugend-Tore
 - **Material:** 4 Leibchenfarben (je 5), im Schatten am Sportheim ausgelegt
-- **Besonderheit:** Flutlichtplatz urspruenglich eingeplant; nach Absage des
+- **Besonderheit:** Flutlichtplatz ursprünglich eingeplant; nach Absage des
   Aktiven-Spiels konnte doch auf dem Sportheimplatz trainiert werden
-- **Teilnehmer:** 13 Kinder, alle puenktlich
+- **Teilnehmer:** 13 Kinder, alle pünktlich
 - **Gruppenaufteilung:** 4 Gruppen zu je 3-4 Kindern
 
 ---
@@ -47,64 +47,64 @@ Weiterfuehrende Links:
 
 ### Vorbesprechung Trainerteam
 
-Josi und Michael haben sich kurz abgestimmt. Angepasstes Ablaufmodell:
+Josi und Michäl haben sich kurz abgestimmt. Angepasstes Ablaufmodell:
 
-- Gemeinsame Begruessung und kurzes Aufwaermen (5-10 min, alle zusammen)
+- Gemeinsame Begrüssung und kurzes Aufwärmen (5-10 min, alle zusammen)
 - Dann Split: 2 Gruppen Athletiktraining (Josi, ca. 20 min pro Gruppe),
-  2 Gruppen SF1/UF1 (Michael)
+  2 Gruppen SF1/UF1 (Michäl)
 - Nach ca. 20 min Wechsel der 2er-Gruppen
 
-### Begruessung (ca. 5 Minuten)
+### Begrüssung (ca. 5 Minuten)
 
 - Einteilung in 4 Gruppen mit farbigen Leibchen.
-- Thema BOS angesprochen: Ballorientiertes Spielen mit staendiger Angriffsbereitschaft,
+- Thema BOS angesprochen: Ballorientiertes Spielen mit ständiger Angriffsbereitschaft,
   kompakt stehen, gemeinsam auf Ballbesitz des Gegners verschieben und Ballgewinnen.
 - Kernbotschaft aktiv erarbeitet mit Fragen an die Kinder: Wir verteidigen nicht -
   wir gewinnen den Ball, um ein Tor zu erzielen.
 
-### Aufwaermen: Grundordnung auf dem Halbfeld (ca. 5-8 Minuten)
+### Aufwärmen: Grundordnung auf dem Halbfeld (ca. 5-8 Minuten)
 
 - Alle 13 Kinder nehmen die 11 Positionen der Grundordnung 1-4-4-2 ein.
   Positionen durften doppelt besetzt sein.
 - Hat schnell und gut geklappt.
 - Unser Torspieler war kurz in der Umkleide, konnte danach aber einbezogen werden.
-- Dabei wurde der Unterschied zwischen Torwart/Torhueter und Torspieler herausgearbeitet:
+- Dabei wurde der Unterschied zwischen Torwart/Torhüter und Torspieler herausgearbeitet:
   unser TS ist Torwart und Feldspieler in einem.
-- Danach Kommando-Aufwaermen mit simuliertem Gegner in Ballbesitz:
-  - Hoehenstaffelung: ganz hinten, hinten, mitte, vorne
+- Danach Kommando-Aufwärmen mit simuliertem Gegner in Ballbesitz:
+  - Höhenstaffelung: ganz hinten, hinten, mitte, vorne
   - Breitenstaffelung: links, zentral, rechts
   - Beispiele:
     - ganz hinten: Hampelmann
     - links: Hampelmann
     - zentral: Hampelmann
-    - vorne: Fussbewegung von innen nach aussen
+    - vorne: Fussbewegung von innen nach außen
 - Einzelpositionen (z. B. Links-zentral-Hinten) wurden bewusst noch nicht abgefragt,
-  um die Kinder nicht zu ueberforden.
+  um die Kinder nicht zu überforden.
 - Fazit: Die Kinder haben die Reihen und Breitenstaffelung erstaunlich schnell verinnerlicht.
 
-### SF1/UF1 - Gruppe 1+2 bei Michael (ca. 20 Minuten)
+### SF1/UF1 - Gruppe 1+2 bei Michäl (ca. 20 Minuten)
 
 **Handrollen im Innenfeld (20 m x 20 m), 3 gegen 3:**
 
-- Regeln: kein Koerperkontakt, Ball mit Haenden rollen, 10 mal zum Mitspieler rollen
+- Regeln: kein Körperkontakt, Ball mit Händen rollen, 10 mal zum Mitspieler rollen
   = 1 Tor.
-- Anfangs leichte Verwirrung warum Hand-Rollen; nach kurzer Erklaerung klar.
+- Anfangs leichte Verwirrung warum Hand-Rollen; nach kurzer Erklärung klar.
 - Feldmarkierung war nicht optimal erkennbar - Lessons Learned: Feld muss
-  naechstes Mal deutlicher abgesteckt werden.
-- Im 1. Durchgang Ergebnis 1:0, Torzaehlung bei 10 Rollen zu hoch gegriffen.
+  nächstes Mal deutlicher abgesteckt werden.
+- Im 1. Durchgang Ergebnis 1:0, Torzählung bei 10 Rollen zu hoch gegriffen.
 - Ab 2. Durchgang auf 5 Rollen reduziert: deutlich mehr Tore (ca. 2-3 pro Durchgang).
-- 3-4 Durchgaenge zu je 3-4 min ausgereicht.
-- Bewertung: Eher eine Uebungsform als Spielform, hat den Fokus gut herausgebracht.
+- 3-4 Durchgänge zu je 3-4 min ausgereicht.
+- Bewertung: Eher eine Übungsform als Spielform, hat den Fokus gut herausgebracht.
 
-**Ballgewinnspiel mit Fuss (Innenfeld 20 m x 40 m):**
+**Ballgewinnspiel mit Fuß (Innenfeld 20 m x 40 m):**
 
-- Ziel: kontrolliert ueber die Aussenlinie ins naechste Innenfeld dribbeln.
+- Ziel: kontrolliert über die Außenlinie ins nächste Innenfeld dribbeln.
 - Hat gut funktioniert.
 - Nach Trinkpause (5-8 min, Schatten wegen Hitze) 2. Durchgang mit Abseitsregel.
 - Positiver Effekt: Kinder haben selbst erkannt, wie Abseits beim Ballgewinnen hilft
   (Kompaktheit halten, statt Angreifer hinterherlaufen).
 
-### SF1/UF1 - Gruppe 3+4 bei Michael (ca. 20 Minuten nach Wechsel)
+### SF1/UF1 - Gruppe 3+4 bei Michäl (ca. 20 Minuten nach Wechsel)
 
 - Gleicher Ablauf wie Gruppe 1+2 - hat ebenfalls sehr gut funktioniert.
 
@@ -113,34 +113,34 @@ Josi und Michael haben sich kurz abgestimmt. Angepasstes Ablaufmodell:
 - Feld: 40 m x 60 m auf die Jugend-Tore.
 - Jeweils 2 Gruppen zusammen:
   - Gelb + Blau: Grundordnung 1-3-1-2
-  - Rot + Gruen: Grundordnung 1-3-2
-- Die Kinder konnten die Formation selbst waehlen; bei einer Gruppe hatte Michael
-  kurz unterstuetzt.
-- Ein Kind war zwischenzeitlich nicht einsatzfaehig (Uebelkeit nach SF1),
+  - Rot + Grün: Grundordnung 1-3-2
+- Die Kinder konnten die Formation selbst wählen; bei einer Gruppe hatte Michäl
+  kurz unterstützt.
+- Ein Kind war zwischenzeitlich nicht einsatzfähig (Übelkeit nach SF1),
   konnte aber am Abschlussspiel teilnehmen.
-- Coaching-Ansatz Michael: simultan, stop, zeitlupe - BOS-Ballgewinnspiel aktiv
-  herausarbeiten; bereits ein Stueck in Richtung naechste Einheit gearbeitet
+- Coaching-Ansatz Michäl: simultan, stop, zeitlupe - BOS-Ballgewinnspiel aktiv
+  herausarbeiten; bereits ein Stück in Richtung nächste Einheit gearbeitet
   (Wo mache ich das Ballgewinnspiel?).
-- Angriffsspiel bewusst nicht kommentiert - waere zu viel Input gewesen.
+- Angriffsspiel bewusst nicht kommentiert - wäre zu viel Input gewesen.
 
 ### Abschlussrunde (19:30, ca. 2 Minuten)
 
-- Kurze gemeinsame Besprechung, BOS nochmals bestaetigt.
-- Ausgabe des BOS-Quiz-Blatts (20 Fragen): Ausfuellen bis Donnerstag und mitbringen.
-- Aufloesung und Preisvergabe beim naechsten Training Do 16.07.2026.
+- Kurze gemeinsame Besprechung, BOS nochmals bestätigt.
+- Ausgabe des BOS-Quiz-Blatts (20 Fragen): Ausfüllen bis Donnerstag und mitbringen.
+- Auflösung und Preisvergabe beim nächsten Training Do 16.07.2026.
 
 ---
 
 ## Was lief gut?
 
-- 13 Kinder puenktlich - spaeterer Start um 18:00 Uhr hat geholfen.
-- 35 Minuten Vorlaufzeit reichten fuer Feldaufbau und Organisation.
+- 13 Kinder pünktlich - späterer Start um 18:00 Uhr hat geholfen.
+- 35 Minuten Vorlaufzeit reichten für Feldaufbau und Organisation.
 - Trotz Platzwechsel (Sportheim statt Flutlicht) kein organisatorischer Mehraufwand.
-- Grundordnung im Aufwaermen schnell und sauber erarbeitet.
-- Kommando-Aufwaermen mit Reihen und Breite hat erstaunlich gut funktioniert.
+- Grundordnung im Aufwärmen schnell und sauber erarbeitet.
+- Kommando-Aufwärmen mit Reihen und Breite hat erstaunlich gut funktioniert.
 - Trinkpause und Schattenpause waren sinnvoll und gut platziert.
 - Athletiktraining in 2er-Gruppen hat deutlich besser funktioniert als in der
-  Gesamtgruppe - weniger Unruhe, hoehere Qualitaet.
+  Gesamtgruppe - weniger Unruhe, höhere Qualität.
 - Abseitsregel spontan integriert - Kinder haben den Nutzen selbst erkannt.
 - Abschlussspiel ruhig und mit gutem BOS-Coaching-Ansatz abgeschlossen.
 - Quiz als Abschluss-Element klug eingesetzt, erzeugt Spannung bis Donnerstag.
@@ -149,22 +149,22 @@ Josi und Michael haben sich kurz abgestimmt. Angepasstes Ablaufmodell:
 
 ## Was lief weniger gut / Verbesserungspotenzial?
 
-- Feldmarkierung im Innenfeld war zu wenig sichtbar - Huetchen naechstes Mal
-  grossflaechiger setzen.
+- Feldmarkierung im Innenfeld war zu wenig sichtbar - Hütchen nächstes Mal
+  grossflächiger setzen.
 - 10 Rollen als Tor-Schwelle zu hoch - direkt mit 5 starten.
-- Hand-Rollen braucht kurze Vorerklaerung warum (BOS-Bezug zum Spielfluss).
-- Einzelpositionen (z. B. LzH) noch nicht eingefuehrt - sinnvoll bewusst
-  zurueckgehalten, aber fuer naechste Einheit vorbereiten.
+- Hand-Rollen braucht kurze Vorerklärung warum (BOS-Bezug zum Spielfluss).
+- Einzelpositionen (z. B. LzH) noch nicht eingeführt - sinnvoll bewusst
+  zurückgehalten, aber für nächste Einheit vorbereiten.
 - **Koordination:** Im Athletiktraining haben die Kinder deutliches Verbesserungspotenzial
-  bei koordinativen Aufgaben gezeigt. Josi plant fuer naechste Woche einen
+  bei koordinativen Aufgaben gezeigt. Josi plant für nächste Woche einen
   Koordinationsblock mit Tennisball-Einbau (Di 21.07.2026).
 
 ---
 
 ## Reaktion der Spieler
 
-- Sehr positive Beteiligung, schnelles Verstaendnis der Reihen und Breitenstaffelung.
-- Abseitsregel wurde eigenstaendig als Hilfsmittel entdeckt und gut angenommen.
+- Sehr positive Beteiligung, schnelles Verständnis der Reihen und Breitenstaffelung.
+- Abseitsregel wurde eigenständig als Hilfsmittel entdeckt und gut angenommen.
 - Quizblatt als Abschluss wurde motiviert empfangen.
 
 ---
@@ -172,18 +172,18 @@ Josi und Michael haben sich kurz abgestimmt. Angepasstes Ablaufmodell:
 ## Coaching-Beobachtungen
 
 - Kommandos (ganz hinten, hinten, mitte, vorne, links, zentral, rechts) funktionieren
-  sehr gut und koennen kuenftig direkt als Signal im Spiel genutzt werden.
+  sehr gut und können künftig direkt als Signal im Spiel genutzt werden.
 - Simultan-Stop-Zeitlupe-Methode hat BOS-Aspekte gut hervorgehoben.
 - Kinder haben das Prinzip "gemeinsam auf Ball reagieren" schneller aufgenommen
   als erwartet.
 
 ---
 
-## Anpassungen fuer die naechste Einheit (Do 16.07.2026)
+## Anpassungen für die nächste Einheit (Do 16.07.2026)
 
-- Feldmarkierung klarer und grossflaechiger aufbauen.
-- Athletiktraining weiterhin in 2er-Gruppen organisieren (Josi + Michael einig).
-- Einzelpositionen (LzH, RzH, LzV, RzV usw.) schrittweise einfuehren.
-- Quizaufloesung und Preisvergabe einplanen (ca. 30 min nach dem Training).
-- BOS-Ballgewinnspiel vertiefen: Wo ist die richtige Zone fuer den Ballgewinn?
-- Abseitsregel als regulaeres BOS-Werkzeug weiter festigen.
+- Feldmarkierung klarer und grossflächiger aufbauen.
+- Athletiktraining weiterhin in 2er-Gruppen organisieren (Josi + Michäl einig).
+- Einzelpositionen (LzH, RzH, LzV, RzV usw.) schrittweise einführen.
+- Quizauflösung und Preisvergabe einplanen (ca. 30 min nach dem Training).
+- BOS-Ballgewinnspiel vertiefen: Wo ist die richtige Zone für den Ballgewinn?
+- Abseitsregel als reguläres BOS-Werkzeug weiter festigen.

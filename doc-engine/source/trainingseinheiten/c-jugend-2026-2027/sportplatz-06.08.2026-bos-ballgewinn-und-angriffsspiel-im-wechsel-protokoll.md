@@ -6,7 +6,7 @@ orphan: true
 
 **Trainingsplan:**
 [sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel.md](sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel.md)
-**Trainer:** Michael, Daniel
+**Trainer:** Michäl, Daniel
 
 ---
 
@@ -24,24 +24,24 @@ orphan: true
 
 ## Verlauf und Beobachtung
 
-- Mit den 3 D-Jugend-Spielern war 5 gegen 5 sehr gut moeglich.
-- Aufwaermen, SF und UF konnten dadurch in guter Qualitaet durchgefuehrt werden.
+- Mit den 3 D-Jugend-Spielern war 5 gegen 5 sehr gut möglich.
+- Aufwärmen, SF und UF konnten dadurch in guter Qualität durchgeführt werden.
 - Zu Beginn war der Hauptpunkt klar erkennbar: Ballgewinn in bestimmter Zone und
-  anschliessender Wechsel ins Angriffsspiel.
+  anschließender Wechsel ins Angriffsspiel.
 - Im Verlauf bis zum Abschlussspiel nahm diese Klarheit ab
   (u. a. Konzentration und Kraft).
 
 ## Fazit
 
-- Insgesamt ein positives Training trotz zusammengewuerfelter Gruppe.
+- Insgesamt ein positives Training trotz zusammengewürfelter Gruppe.
 - Vorteilhaft war, dass in der C-Jugend viele starke Spieler da waren und aus der
   D-Jugend ebenfalls starke Spieler mittrainiert haben.
 
 ---
 
-Weiterfuehrende Links:
+Weiterführende Links:
 
 - Einheit im Detail:
   [sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel.md](./sportplatz-06.08.2026-bos-ballgewinn-und-angriffsspiel-im-wechsel.md)
-- C-Jugend Uebersicht:
+- C-Jugend Übersicht:
   [uebersicht.md](./uebersicht.md)

@@ -4,15 +4,15 @@ orphan: true
 
 # C-Jugend 2026/2027 - Hallenturnier Team- und Kaderkonzept
 
-Diese Seite beschreibt den organisatorischen Rahmen fuer die Hallenturnierphase
-als Diskussionsgrundlage fuer Trainerkollegen sowie zur transparenten
+Diese Seite beschreibt den organisatorischen Rahmen für die Hallenturnierphase
+als Diskussionsgrundlage für Trainerkollegen sowie zur transparenten
 Kommunikation mit Eltern und Kindern.
 
 ## Zielbild
 
 - Alle Kinder bleiben Teil des Gesamtteams.
-- Turnierorganisation wird planbar und fuer alle nachvollziehbar.
-- Spielzeiten werden moeglichst fair verteilt.
+- Turnierorganisation wird planbar und für alle nachvollziehbar.
+- Spielzeiten werden möglichst fair verteilt.
 - Verantwortung wird in kleinen Formationsgruppen konkret erfahrbar.
 
 ## Grundstruktur
@@ -25,34 +25,34 @@ Kommunikation mit Eltern und Kindern.
   - Formation 2
 
 Damit entsteht ein klarer Wechselrahmen pro Spiel, ohne Kinder aus dem
-Gesamtsystem auszuschliessen.
+Gesamtsystem auszuschließen.
 
 ## Einsatzlogik im Turnier
 
-### Wenn zwei Teams gemeldet werden koennen
+### Wenn zwei Teams gemeldet werden können
 
 - C1 und C2 spielen als zwei Mannschaften.
 - Jedes Team wechselt intern zwischen Formation 1 und Formation 2.
 
 ### Wenn nur ein Team gemeldet werden kann
 
-- C1 und C2 werden im Wechsel ueber Turniereinsatztage eingesetzt.
-- Ziel bleibt eine faire Verteilung der Gesamtspielzeit ueber die Hallenrunde.
+- C1 und C2 werden im Wechsel über Turniereinsatztage eingesetzt.
+- Ziel bleibt eine faire Verteilung der Gesamtspielzeit über die Hallenrunde.
 
 ## Ausnahme Torwartposition (nur Hallenrunde 2026/2027)
 
-Fuer diese Hallenrunde gilt eine bewusst zeitlich begrenzte Ausnahme auf der
+Für diese Hallenrunde gilt eine bewusst zeitlich begrenzte Ausnahme auf der
 Torwartposition:
 
-- Der Torwart aus C1.F1 kann bei Bedarf zusaetzlich in C2 eingesetzt werden.
+- Der Torwart aus C1.F1 kann bei Bedarf zusätzlich in C2 eingesetzt werden.
 - Ziel ist die Stabilisierung auf der zentralen Hallenposition und die
-  Unterstuetzung der noch unerfahrenen Torhueter.
+  Unterstützung der noch unerfahrenen Torhüter.
 - Der Einsatz erfolgt nur, wenn es organisatorisch und sportlich sinnvoll ist.
 
-Rueckkehr zum Standardmodell:
+Rückkehr zum Standardmodell:
 
-- Sobald sich die unerfahrenen Torhueter ausreichend entwickelt haben,
-  entfaellt die Zusatzrolle des C1.F1-Torwarts in C2.
+- Sobald sich die unerfahrenen Torhüter ausreichend entwickelt haben,
+  entfällt die Zusatzrolle des C1.F1-Torwarts in C2.
 - Danach gilt wieder die normale Kadertrennung ohne Torwart-Ausnahme.
 
 ## Wechselregel im Spiel
@@ -70,46 +70,46 @@ Beispiel:
 
 ## Generelle Kaderregel C1/C2
 
-Grundsaetzlich koennen Kinder zwischen C1 und C2 wechseln. Die Entscheidung
+Grundsätzlich können Kinder zwischen C1 und C2 wechseln. Die Entscheidung
 trifft das Trainerteam auf Basis einer Gesamtbewertung.
 
 Bewertungskriterien:
 
 - Trainingsfleiss
-- Persoenliche Spielerentwicklung sowie Potenzial/Talent
-- Physische Gesichtspunkte (Alter, Koerperrobustheit)
-- Laeuferische Faehigkeiten sowie Teilnahme am Athletiktraining
+- Persönliche Spielerentwicklung sowie Potenzial/Talent
+- Physische Gesichtspunkte (Alter, Körperrobustheit)
+- Läuferische Fähigkeiten sowie Teilnahme am Athletiktraining
 - Ausdauer
-- Technische Faehigkeiten
+- Technische Fähigkeiten
 - Umsetzung der Spielphilosophie und taktisches Verhalten
-- Zweikampfstaerke
+- Zweikampfstärke
 
 Harte Kaderregel:
 
 - In C2 werden keine Kinder des Jahrgangs 2012 eingesetzt.
-- Bei Turnieren mit Jahrgangsrahmen <= 2013 wird grundsaetzlich mit C2 gespielt.
+- Bei Turnieren mit Jahrgangsrahmen <= 2013 wird grundsätzlich mit C2 gespielt.
 
 Regel zum Wechseleinsatz von C1 und C2:
 
 - Der turnierweise Wechseleinsatz von C1 und C2 wird durch das Trainerteam
   festgelegt.
-- Die Entscheidung haengt insbesondere von Verfuegbarkeit, Turnierformat,
+- Die Entscheidung hängt insbesondere von Verfügbarkeit, Turnierformat,
   Belastungssteuerung und Torwartsituation ab.
 
 ## Teamkultur
 
 - Ein Spiel gewinnt oder verliert immer das gesamte Team.
-- Beide Formationen tragen Verantwortung fuer Verlauf und Ergebnis.
-- Coaching-Fokus: gegenseitiges Unterstuetzen statt bewerten.
+- Beide Formationen tragen Verantwortung für Verlauf und Ergebnis.
+- Coaching-Fokus: gegenseitiges Unterstützen statt bewerten.
 
-## Hinweise fuer Kommunikation mit Eltern und Kindern
+## Hinweise für Kommunikation mit Eltern und Kindern
 
-- Rollen und Wechselprinzip vor Turnieren klar erklaeren.
-- Wechselzeiten sichtbar und verlaesslich umsetzen.
-- Nach Turnieren kurz reflektieren: Was war fair? Was muessen wir anpassen?
+- Rollen und Wechselprinzip vor Turnieren klar erklären.
+- Wechselzeiten sichtbar und verlässlich umsetzen.
+- Nach Turnieren kurz reflektieren: Was war fair? Was müssen wir anpassen?
 
 ## Datenschutz-Hinweis
 
-Diese oeffentliche Seite enthaelt bewusst keine personenbezogenen Daten und
+Diese öffentliche Seite enthält bewusst keine personenbezogenen Daten und
 keine namentliche Kaderzuordnung. Die konkrete Zuordnung wird im internen
 Teambereich gepflegt.

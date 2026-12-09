@@ -8,7 +8,7 @@ reagieren, kompakt verschieben und nach Ballgewinn direkt weiter spielen.
 
 ## Kontext
 
-Die Einheit fuehrt das Saisonthema BOS erstmals ein. Wir beginnen bewusst mit
+Die Einheit führt das Saisonthema BOS erstmals ein. Wir beginnen bewusst mit
 einfachen Reaktionen, klaren Kommandos und vielen Wiederholungen in kleinen
 Gruppen, damit die Grundidee schnell verstanden wird.
 
@@ -17,16 +17,16 @@ Gruppen, damit die Grundidee schnell verstanden wird.
 **Datum:** Dienstag, 14.07.2026
 **Zeit:** 18:00-19:30 (90 Minuten)
 **Altersbereich:** C-Jugend
-**Trainerteam:** Michael, Josi, (noch offen Daniel, Jochen)
+**Trainerteam:** Michäl, Josi, (noch offen Daniel, Jochen)
 **Standort-ID:** TSV-SPORTHEIM
 **Feld-ID(s):** Kleinfeld mit 2 Innenfeldern
-**Aufbau:** Aussenfeld 40 m breit x 60 m tief; 2 Innenfelder je 40 m x 20 m,
-Mittellinie und 10-m-Markierungen mit Aussenhuetchen
+**Aufbau:** Außenfeld 40 m breit x 60 m tief; 2 Innenfelder je 40 m x 20 m,
+Mittellinie und 10-m-Markierungen mit Außenhütchen
 **Grundorganisation:** 4 Gruppen zu je 4 Kindern, alternativ 4 Gruppen zu je 5
 **Hinweis Schuhwerk:** Bei Nutzung des Flutlichtplatzes bleibt das Athletiktraining dort,
 daher bitte Fussballschuhe.
 
-Standardisierte Aufbau-Skizzen fuer Teamuebergabe und Vertretung:
+Standardisierte Aufbau-Skizzen für Teamübergabe und Vertretung:
 [Aufbau-Template](../aufbau-template.md)
 
 Zum Nachschlagen:
@@ -37,36 +37,36 @@ Zum Nachschlagen:
 
 - Ballgewinn als gemeinsame Reaktion lesen, nicht als Einzelaktion.
 - BOS-Positionen und Kommandos sauber verstehen und im Feld zuordnen.
-- Nach Ballgewinn sofort kompakt bleiben und den naechsten Ball sichern.
+- Nach Ballgewinn sofort kompakt bleiben und den nächsten Ball sichern.
 
 ## Ablauf
 
-### 0. Begruessung & Organisation (18:00-18:05 | 5 Minuten)
+### 0. Begrüssung & Organisation (18:00-18:05 | 5 Minuten)
 
-- Kurze Begruessung und Hinweis auf das Saisonmotto BOS.
+- Kurze Begrüssung und Hinweis auf das Saisonmotto BOS.
 - Einteilung in 4 Gruppen mit farbigen Leibchen.
-- Feldaufbau und Innenfelder kurz erklaeren.
+- Feldaufbau und Innenfelder kurz erklären.
 
-### 1. Aufwaermen + Athletik (18:05-18:25 | 20 Minuten)
+### 1. Aufwärmen + Athletik (18:05-18:25 | 20 Minuten)
 
 **Leitung:** Josi
 
 - Zwei Gruppen mit jeweils 8 Kindern.
-- Kombination aus Stabilitaet, Koordination und Schnelligkeit.
-- Athletik- und Aktivierungsblock mit Lauf-, Stabilitaets-, Koordinations- und
+- Kombination aus Stabilität, Koordination und Schnelligkeit.
+- Athletik- und Aktivierungsblock mit Lauf-, Stabilitäts-, Koordinations- und
   Schnelligkeitsaufgaben.
 - Saubere Bewegung vor Tempo: erst koordinativ, dann intensiver.
 
-### 2. Hauptteil im S-Ue-S-Modell (18:25-19:10 | 45 Minuten)
+### 2. Hauptteil im S-Ü-S-Modell (18:25-19:10 | 45 Minuten)
 
-Abkuerzungen: SFx = Spielform x, UFx = Uebungsform x.
+Abkürzungen: SFx = Spielform x, UFx = Übungsform x.
 
 #### SF1: Ballgewinnspiel mit Handball-Rollen (18:25-18:37 | 12 Minuten)
 
 - 3 gegen 3 oder 4 gegen 4 in den Innenfeldern.
-- Ball wird mit den Haenden gerollt.
-- Kein Koerperkontakt.
-- Ziel: Ball ueber die Linie in das naechste Feld spielen.
+- Ball wird mit den Händen gerollt.
+- Kein Körperkontakt.
+- Ziel: Ball über die Linie in das nächste Feld spielen.
 - Coachingfokus:
   - Gemeinsam zum Ball schuieben.
   - Sofort nachsetzen, wenn der Ball frei wird.
@@ -86,14 +86,14 @@ Abkuerzungen: SFx = Spielform x, UFx = Uebungsform x.
 - Aufgaben:
   - Position schnell finden.
   - In Reihen gemeinsam verschieben.
-  - Auf den naechsten Befehl sofort reagieren.
+  - Auf den nächsten Befehl sofort reagieren.
 - Zwischen den Wiederholungen kurze Korrektur in Trainer-Sprache.
 
-#### SF2: Ballgewinnspiel mit Fuss ueber die Linie (18:50-19:02 | 12 Minuten)
+#### SF2: Ballgewinnspiel mit Fuß über die Linie (18:50-19:02 | 12 Minuten)
 
 - Gleiche Feldidee wie SF1.
-- Ball jetzt mit dem Fuss dribbeln.
-- Ziel: kontrolliert ueber die Linie in die Innenfelder kommen.
+- Ball jetzt mit dem Fuß dribbeln.
+- Ziel: kontrolliert über die Linie in die Innenfelder kommen.
 - Kein wildes Durchspielen, sondern kompakt und gemeinsam nachschieben.
 - Coachingfokus:
   - Ballnahen Druck herstellen.
@@ -103,14 +103,14 @@ Abkuerzungen: SFx = Spielform x, UFx = Uebungsform x.
 #### UF2: BOS-Verschieben mit Trainerkommando (19:02-19:15 | 13 Minuten)
 
 - Gleiche Positionsstruktur wie UF1.
-- Trainer laesst den Ball fallen, das ist das Kommando fuer gemeinsames
+- Trainer lässt den Ball fallen, das ist das Kommando für gemeinsames
   ballorientiertes Verschieben.
 - In den Pausen kurze Zusatzaufgaben, zum Beispiel:
   - ganz hinten: Hampelmann
   - mitte: Knieheben
   - vorne: kurze Antrittsbewegung
 - Coachingfokus:
-  - Ball als Signal fuer gemeinsames Reagieren lesen.
+  - Ball als Signal für gemeinsames Reagieren lesen.
   - Distanz zur Ballseite verkleinern.
   - Reihen kompakt halten.
 
@@ -122,27 +122,27 @@ Abkuerzungen: SFx = Spielform x, UFx = Uebungsform x.
 
 ## Traineraufgaben
 
-- Michael: Gesamtsteuerung, Spielfeldorganisation, Kommandos im BOS-Teil.
-- Josi: Aufwaermen und Athletik.
-- Bei Bedarf kurze Wechsel in den Uebungsformen, damit beide den BOS-Bezug
+- Michäl: Gesamtsteuerung, Spielfeldorganisation, Kommandos im BOS-Teil.
+- Josi: Aufwärmen und Athletik.
+- Bei Bedarf kurze Wechsel in den Übungsformen, damit beide den BOS-Bezug
   sichtbar machen.
 
 ## Materialcheck
 
 - 16-20 Leibchen in 4 Farben
-- 10-15 Baelle
-- 20-30 Huetchen fuer Feld- und Innenfeldmarkierung
-- 2-4 Minitore oder klare Linienmarkierung fuer die Abschlusszonen
+- 10-15 Bälle
+- 20-30 Hütchen für Feld- und Innenfeldmarkierung
+- 2-4 Minitore oder klare Linienmarkierung für die Abschlusszonen
 
-## Coachingpunkte ueber die gesamte Einheit
+## Coachingpunkte über die gesamte Einheit
 
 - Gemeinsam auf den Ball reagieren.
 - Kompakt bleiben, sobald der Ball frei wird.
 - Die BOS-Kommandos konsequent gleich verwenden.
-- Nach Ballgewinn direkt den naechsten Raum sichern.
+- Nach Ballgewinn direkt den nächsten Raum sichern.
 
 ## Kurzreflexion nach der Einheit
 
 - Welches Kommando hat heute am schnellsten funktioniert?
 - Wann war das Verschieben als Gruppe am saubersten?
-- Welche BOS-Position muss in der naechsten Einheit noch klarer werden?
+- Welche BOS-Position muss in der nächsten Einheit noch klarer werden?

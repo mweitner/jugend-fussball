@@ -87,6 +87,14 @@ EXACT_EXCLUDE = {"uebungsformen", "uebersicht", "gesamtuebersicht"}
 # Whole words (case-insensitive) that contain "ae"/"oe"/"ue" purely by letter
 # coincidence (not a German umlaut diphthong) and must be left alone.
 EXACT_EXCLUDE_CI = {
+    # YAML booleans/null in frontmatter must stay ASCII literals.
+    "true",
+    "false",
+    "null",
+    "yes",
+    "no",
+    "on",
+    "off",
     "neue",
     "neuen",
     "neuer",
@@ -129,6 +137,8 @@ INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
 # `](images/foo.png)` - must never be touched, these are literal file paths
 # on disk (not renamed as part of this prose-only umlaut fix).
 LINK_TARGET_RE = re.compile(r"(?<=\]\()[^)\s][^)]*(?=\))")
+# Email addresses are identifiers and must never be rewritten by umlaut rules.
+EMAIL_RE = re.compile(r"(?<![\w.+-])[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}(?![\w.-])")
 
 # Words needing "ss" -> "ß" that are unrelated to any ae/oe/ue digraph
 # (handled as a plain whole-word, case-preserving pass).
@@ -250,6 +260,7 @@ def protect_spans(text: str) -> tuple[str, dict[str, str]]:
     text = FENCE_RE.sub(_stash, text)
     text = INLINE_CODE_RE.sub(_stash, text)
     text = LINK_TARGET_RE.sub(_stash, text)
+    text = EMAIL_RE.sub(_stash, text)
     return text, placeholders
 
 

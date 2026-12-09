@@ -2,7 +2,7 @@
 orphan: true
 ---
 
-# Anpfiff-Ansage (90 Sekunden) - Testspiel gegen TSV Soeflingen C2
+# Anpfiff-Ansage (90 Sekunden) - Testspiel gegen TSV Söflingen C2
 
 ## Kurzansage vor Anpfiff (zum Vorlesen)
 
@@ -10,31 +10,31 @@ Jungs, jetzt gilt unser BOS.
 
 Wir bleiben geduldig und kompakt.
 Wir jagen nicht wild hinterher.
-Wir pressen ab Mittellinie in unserer Haelfte.
+Wir pressen ab Mittellinie in unserer Hälfte.
 
 Ballnah: Einer geht drauf, zwei sichern ab.
 Ballfern: Erst mal egal.
-Wenn der lange Ball kommt, schieben wir alle gemeinsam rueber.
+Wenn der lange Ball kommt, schieben wir alle gemeinsam rüber.
 
 Wenn wir den Ball gewinnen: Ruhe.
-Erster Kontakt sauber, Kopf hoch, naechster Pass klar.
+Erster Kontakt sauber, Kopf hoch, nächster Pass klar.
 Kein Hektikball.
 
-Wenn wir den Ball verlieren: sofort zurueck in unsere Grundordnung.
+Wenn wir den Ball verlieren: sofort zurück in unsere Grundordnung.
 Maximal 6 Sekunden bis wir wieder geordnet sind.
 
-Heute zaehlt nicht perfekt sein.
-Heute zaehlt: zusammen spielen, zusammen arbeiten, zusammen reagieren.
+Heute zählt nicht perfekt sein.
+Heute zählt: zusammen spielen, zusammen arbeiten, zusammen reagieren.
 
 Mutig sein, laut sein, als Team auftreten.
 Jetzt raus und zeigen, was wir trainiert haben.
 
-## 4 Triggerwoerter fuer den Spielfeldrand
+## 4 Triggerwörter für den Spielfeldrand
 
 - Druck - Sicherung - Sicherung
 - Kompakt nachschieben
 - Erster Kontakt sauber
-- 6 Sekunden zurueck in Ordnung
+- 6 Sekunden zurück in Ordnung
 
 ## Pausen-Coaching bei 3 x 25 Minuten
 
@@ -57,21 +57,21 @@ Auftrag geben.
 
 - **Fokus:** Ordnung + Pressingzone.
 - **Check:** Jagen wir wild oder pressen wir im Dreieck?
-- **Auftrag naechste 25 Min:**
-  - Ab Mittellinie in unserer Haelfte anlaufen.
+- **Auftrag nächste 25 Min:**
+  - Ab Mittellinie in unserer Hälfte anlaufen.
   - Ballnah Druck, zwei sichern.
   - Bei langem Ball sofort gemeinsam verschieben.
 
 ### Pause 2 (nach 50 Minuten)
 
-- **Fokus:** Ballqualitaet + Rueckordnung.
+- **Fokus:** Ballqualität + Rückordnung.
 - **Check:** Erster Kontakt sauber? Nach Ballgewinn ruhig genug?
 - **Auftrag letzte 25 Min:**
   - Erst Ballkontrolle, dann klarer Pass.
   - Kein Hektikball.
-  - Bei Ballverlust sofort in Grundordnung zurueck.
+  - Bei Ballverlust sofort in Grundordnung zurück.
 
-### Merksatz fuer beide Pausen
+### Merksatz für beide Pausen
 
 - Maximal 3 Kernbotschaften.
 - Keine neue Taktik in der Pause.

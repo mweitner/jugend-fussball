@@ -1,9 +1,9 @@
-# Aufbau-Template fuer Trainingseinheiten
+# Aufbau-Template für Trainingseinheiten
 
-Dieses Template sorgt dafuer, dass der Feldaufbau im Trainerteam einheitlich,
-reproduzierbar und schnell verstaendlich dokumentiert wird.
+Dieses Template sorgt dafür, dass der Feldaufbau im Trainerteam einheitlich,
+reproduzierbar und schnell verständlich dokumentiert wird.
 
-## Copy-Paste Block fuer den Abschnitt Plan
+## Copy-Paste Block für den Abschnitt Plan
 
 ```md
 **Standort-ID:** <z. B. TSV-SPORTHEIM>
@@ -18,19 +18,19 @@ reproduzierbar und schnell verstaendlich dokumentiert wird.
 
 ## Bild 1: Basisaufbau mit 2 Kleinfeldern
 
-Beispiel fuer zwei Kleinfelder auf einem Trainingsplatz mit je 2 D-Jugend-Toren
+Beispiel für zwei Kleinfelder auf einem Trainingsplatz mit je 2 D-Jugend-Toren
 und 4 Mini-Toren.
 
 ![Basisaufbau 2 Kleinfelder](/_static/organisatorisches/aufbau-template-2-kleinfelder.svg)
 
 ## Bild 2: Ausbaustufe mit Pass-Vierecken
 
-Beispiel wie zusaetzliche Pass-Vierecke (20 m x 20 m) neben dem
-Kleinfeldaufbau dokumentiert werden koennen.
+Beispiel wie zusätzliche Pass-Vierecke (20 m x 20 m) neben dem
+Kleinfeldaufbau dokumentiert werden können.
 
 ![Aufbau 2 Kleinfelder mit Pass-Vierecken](/_static/organisatorisches/aufbau-template-2-kleinfelder-passvierecke.svg)
 
-## Empfehlung fuer den Alltag
+## Empfehlung für den Alltag
 
 - Basisbild als Standard in allen Einheiten nutzen.
 - Bei Abweichungen (z. B. nur 2 D-Jugend-Tore, keine Mini-Tore) die Tore direkt
@@ -38,12 +38,12 @@ Kleinfeldaufbau dokumentiert werden koennen.
 - Bei Zusatzstationen (Pass-Vierecke, Athletikstation, Torwartzone) immer Bild 2
   oder eine davon abgeleitete Skizze referenzieren.
 
-Damit kann jedes Trainerteam den Aufbau auch ohne Rueckfragen uebernehmen.
+Damit kann jedes Trainerteam den Aufbau auch ohne Rückfragen übernehmen.
 
-## Abkuerzungen in Einheitsablaeufen
+## Abkürzungen in Einheitsabläufen
 
 In den Einheiten werden kurze Kürzel verwendet, damit Traineransagen und
-Ablaufplaene kompakt bleiben:
+Ablaufpläne kompakt bleiben:
 
 - SFx = Spielform x
-- UFx = Uebungsform x
+- UFx = Übungsform x

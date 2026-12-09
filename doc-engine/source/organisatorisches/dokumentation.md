@@ -26,7 +26,7 @@ Die Website ist öffentlich erreichbar unter:
 
 Der Kontext dieser Inhalte ist meine Trainerarbeit in der D- und C-Jugend beim TSV Erbach.
 
-Die Dokumentation wird regelmaessig aktualisiert. Aktuelle Trainingseinheiten werden
+Die Dokumentation wird regelmäßig aktualisiert. Aktuelle Trainingseinheiten werden
 nach Durchführung dokumentiert und archiviert.
 
 ## Organisationsdokumente

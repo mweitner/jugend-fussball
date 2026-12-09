@@ -8,20 +8,20 @@ Selbstlernmodule nutzen.
 
 ---
 
-## 🎯 Schulungsziele
+## Schulungsziele
 
 Nach dieser Schulung können alle Trainers:
 
-- ✅ Die Feldmarkierungsausrüstung selbstständig entnehmen und einlagern
-- ✅ Die Handhaspel & Schnüre korrekt verwenden und pflegen
-- ✅ Den Nassfarbe-Streuwagen bedienen und reinigen
-- ✅ Sicher mit dem Großfass und Zapfhahn umgehen
-- ✅ Defekte korrekt melden (Logbuch-System)
-- ✅ Kleine Wartungsarbeiten selbst durchführen
+- Die Feldmarkierungsausrüstung selbstständig entnehmen und einlagern
+- Die Handhaspel & Schnüre korrekt verwenden und pflegen
+- Den Nassfarbe-Streuwagen bedienen und reinigen
+- Sicher mit dem Großfass und Zapfhahn umgehen
+- Defekte korrekt melden (Logbuch-System)
+- Kleine Wartungsarbeiten selbst durchführen
 
 ---
 
-## 📚 Modul 1: Geräteraum & Lagerung
+## Modul 1: Geräteraum & Lagerung
 
 ### Ort & Zugang
 
@@ -74,31 +74,31 @@ Neben dem Geräteraum:
 
 - [ ] Streuwagen mit Wasser abspülen (**sehr wichtig!**)
 - [ ] Handhaspel auf Schnüre prüfen (sauber? entwirrt?)
-- [ ] Defekte bemerkt? → Ins Logbuch eintragen!
+- [ ] Defekte bemerkt? -> Ins Logbuch eintragen!
 - [ ] Alles zurück in den Geräteraum
 - [ ] Check-out ins Logbuch: „Alles OK" oder „Defekt: ..."
 - [ ] Tür abschließen
 
 ---
 
-## 📚 Modul 2: Handhaspel & Messschnüre
+## Modul 2: Handhaspel & Messschnüre
 
 ### Anatomie der Handhaspel
 
 ```text
-        ┌─────────────────────────────┐
-        │     HANDHASPEL 120m         │
-        ├─────────────────────────────┤
-        │                             │
-        │  ┌─────────────────────┐    │
-        │  │     Schnur (120m)   │    │  ← Aufgerollt auf Haspel
-        │  │   Weiß, reißfest    │    │
-        │  └─────────────────────┘    │
-        │                             │
-        │  [Griff zum Tragen]         │  ← Holzgriff
-        │  [Befestigung am Boden]     │  ← Schlaufe für Hering
-        │                             │
-        └─────────────────────────────┘
+
+             HANDHASPEL 120m
+
+
+
+               Schnur (120m)         <- Aufgerollt auf Haspel
+             Weiß, reißfest
+
+
+          [Griff zum Tragen]           <- Holzgriff
+          [Befestigung am Boden]       <- Schlaufe für Hering
+
+
 ```
 
 ### Bedienung Schritt für Schritt
@@ -125,20 +125,20 @@ Neben dem Geräteraum:
 - Ordentlich auf Haspel aufwickeln (nicht verknoten!)
 - Zurück in Geräteraum
 
-### ⚠️ Was man NICHT tun sollte
+### ️ Was man NICHT tun sollte
 
-- ❌ Schnur mit Gewalt reißen
-- ❌ Schnur verschlungen ablegen (entwirrt im Geräteraum!)
-- ❌ Haspel fallenlassen oder wegwerfen
-- ❌ Schnur nass in Geräteraum lagern
-- ❌ Bei Rissen einfach ignorieren (→ melden!)
+- Schnur mit Gewalt reißen
+- Schnur verschlungen ablegen (entwirrt im Geräteraum!)
+- Haspel fallenlassen oder wegwerfen
+- Schnur nass in Geräteraum lagern
+- Bei Rissen einfach ignorieren (-> melden!)
 
-### 🛠️ Kleine Reparatur: Schnur-Risse selbst flicken
+### ️ Kleine Reparatur: Schnur-Risse selbst flicken
 
 **Falls die Schnur reißt:**
 
 1. **Beschädigten Teil inspizieren**
-   - Wenn nur kleine Fasern: Mit Feuer leicht versiegeln
+   - Wenn nur kleine Fasern: Mit Feür leicht versiegeln
    - Wenn größerer Riss: Beiden Enden mit Maurerschnur verbinden
 
 2. **Verbindung mit Maurerschnur**
@@ -153,24 +153,24 @@ Neben dem Geräteraum:
 
 ---
 
-## 📚 Modul 3: Nassfarbe-Streuwagen
+## Modul 3: Nassfarbe-Streuwagen
 
 ### Teile & Funktionsweise
 
 ```text
-         ┌──────────────────────────────┐
-         │   NASSFARBE-STREUWAGEN       │
-         ├──────────────────────────────┤
-         │                              │
-         │    ___   Griff / Henkel      │
-         │   /   \                      │
-         │   -----  abnehmbarer         │  ← Farbbehälter
-         │   |   |  Behälter            │     (mit Zapfhahn)
-         │   -----                      │
-         │   |   |  Räder (2x)          │  ← Rollen zum Fahren
-         │   --o---o--                  │
-         │                              │
-         └──────────────────────────────┘
+
+            NASSFARBE-STREUWAGEN
+
+
+             ___   Griff / Henkel
+            /   \
+            -----  abnehmbarer           <- Farbbehälter
+            |   |  Behälter                 (mit Zapfhahn)
+            -----
+            |   |  Räder (2x)            <- Rollen zum Fahren
+            --o---o--
+
+
 ```
 
 ### Bedienung des Streuwagens Schritt für Schritt
@@ -202,17 +202,17 @@ Neben dem Geräteraum:
 5. [ ] Alles trocknenlassen
 6. [ ] Zurück in Geräteraum
 
-### ⚠️ Was man beim Streuwagen NICHT tun sollte
+### ️ Was man beim Streuwagen NICHT tun sollte
 
-- ❌ Farbe tagelang im Behälter lassen (trocknet an)
-- ❌ Mit vollem Behälter grobe Bewegungen machen (spritzt)
-- ❌ Zapfhahn reißen (bricht ab)
-- ❌ Streuwagen fallen lassen
-- ❌ Nach Benutzung nicht reinigen (nächster kann ihn nicht nutzen!)
+- Farbe tagelang im Behälter lassen (trocknet an)
+- Mit vollem Behälter grobe Bewegungen machen (spritzt)
+- Zapfhahn reißen (bricht ab)
+- Streuwagen fallen lassen
+- Nach Benutzung nicht reinigen (nächster kann ihn nicht nutzen!)
 
 ---
 
-## 📚 Modul 4: Farbentnahme vom Großfass
+## Modul 4: Farbentnahme vom Großfass
 
 ### Ort & Material
 
@@ -237,16 +237,16 @@ Neben dem Geräteraum:
 1. [ ] Zapfhahn **langsam** öffnen (nicht reißen!)
 2. [ ] Kanne unter den Hahn halten
 3. [ ] Farbe laufen lassen (ca. 5–10 Sekunden, bis Kanne zu 2/3 voll)
-4. [ ] Tapsen im Hahn? → Stop, Tropfen aufwischen
+4. [ ] Tapsen im Hahn? -> Stop, Tropfen aufwischen
 5. [ ] Zapfhahn wieder **fest zudrehen**
 
 **NACH Abfüllung:**
 
 1. [ ] Kanne vorsichtig transportieren (nicht kippen!)
-2. [ ] Eventuell verschüttete Farbe am Fass/Boden aufwischen
+2. [ ] Eventüll verschüttete Farbe am Fass/Boden aufwischen
 3. [ ] Auffangwanne ggf. leeren (wenn viel Tropfen)
 
-### 🚨 Notfall: Farbe läuft aus
+### Notfall: Farbe läuft aus
 
 **Wenn Farbe kontinuierlich läuft:**
 
@@ -257,33 +257,33 @@ Neben dem Geräteraum:
 
 ---
 
-## 📚 Modul 5: Logbuch & Check-in-System
+## Modul 5: Logbuch & Check-in-System
 
 ### Zweck des Logbuchs
 
 Das Logbuch dient dazu:
 
-- ✅ Nachzuvollziehen, wer wann Equipment genutzt hat
-- ✅ Defekte transparent zu dokumentieren
-- ✅ Die Anonymität zu brechen → mehr Verantwortung
-- ✅ Dem Koordinator schnell einen Überblick zu geben
+- Nachzuvollziehen, wer wann Equipment genutzt hat
+- Defekte transparent zu dokumentieren
+- Die Anonymität zu brechen -> mehr Verantwortung
+- Dem Koordinator schnell einen Überblick zu geben
 
 ### Logbuch-Format
 
 ```text
-═════════════════════════════════════════════════════════════════
+
         FELDMARKIERUNGS-LOGBUCH – Saison 2026/2027
-═════════════════════════════════════════════════════════════════
+
 
 Datum    | Name         | Uhrzeit | Equipment  | Bemerkungen
          | (Trainer)    | Ein/Aus | Entnommen  |
-─────────┼──────────────┼─────────┼────────────┼──────────────
+
 03.09.   | Max Müller   | 15:30   | Haspel +   | Alles OK
          |              | 18:00   | Streuwagen |
-─────────┼──────────────┼─────────┼────────────┼──────────────
+
 03.09.   | Anna Schmidt | 18:15   | Streuwagen | Riss in Schnur!
          |              | 19:45   |            | Ins Logbuch!
-─────────┼──────────────┼─────────┼────────────┼──────────────
+
 ...
 ```
 
@@ -313,7 +313,7 @@ Bemerkung:  „Alles OK" ODER „Defekt: [Beschreibung]"
 ```text
 Datum:      Unbekannt
 Name:       [Leer]
-Bemerkung:  [Leer] → Haspel liegt kaputt im Raum
+Bemerkung:  [Leer] -> Haspel liegt kaputt im Raum
 ```
 
 **RICHTIG (offene Kommunikation):**
@@ -341,7 +341,7 @@ Falls Papier-Logbuch unpraktisch:
 
 ---
 
-## 📚 Modul 6: Fehlerkultur & Kommunikation
+## Modul 6: Fehlerkultur & Kommunikation
 
 ### Die „neuen Spielregeln"
 
@@ -358,14 +358,14 @@ Was nicht okay ist: Defekte zu verschweigen und Equipment kaputt liegen zu lasse
 
 **Richtig:**
 
-- Schaden bemerkt? → Sofort melden (Logbuch oder Koordinator)
+- Schaden bemerkt? -> Sofort melden (Logbuch oder Koordinator)
 - Koordinator hat Zeit, es vor dem nächsten Wochenende zu reparieren
 
 **Falsch:**
 
 - Schaden bemerkt, aber nicht melden
 - Equipment kaputt im Geräteraum liegen lassen
-- Nächster Trainer kann nicht trainieren → Frust!
+- Nächster Trainer kann nicht trainieren -> Frust!
 
 #### Regel 3: Koordinator hilft, nicht bestraft
 
@@ -375,7 +375,7 @@ Was nicht okay ist: Defekte zu verschweigen und Equipment kaputt liegen zu lasse
 
 ---
 
-## 🎓 Abschlussprüfung (Optional)
+## Abschlussprüfung (Optional)
 
 Nach dieser Schulung kannst du gerne eine kleine Selbstprüfung machen:
 
@@ -401,7 +401,7 @@ Nach dieser Schulung kannst du gerne eine kleine Selbstprüfung machen:
 
 ---
 
-## 📞 Kontakt & Support
+## Kontakt & Support
 
 ### Dein Ansprechpartner (Feldmarkierungs-Koordinator)
 
@@ -422,7 +422,7 @@ Falls Equipment dringend defekt ist und Koordinator nicht erreichbar:
 
 ---
 
-## 📖 Weitere Ressourcen
+## Weitere Ressourcen
 
 - **Checklisten & Abläufe:** Siehe Seite [Checklisten](./checklisten.md)
 - **Lagerverwaltung & Ersatzteile:** Siehe Seite [Lagerverwaltung](./lagerverwaltung.md)

@@ -1,14 +1,14 @@
 # Trainingseinheiten
 
-Diese Sektion sammelt konkrete Trainingsplanungen fuer den Platzalltag.
+Diese Sektion sammelt konkrete Trainingsplanungen für den Platzalltag.
 
 Der aktuelle operative Schwerpunkt liegt bei der D-Jugend. Gleichzeitig wird die
-C-Jugend-Planung schrittweise vorbereitet, damit der Uebergang klar dokumentiert ist.
+C-Jugend-Planung schrittweise vorbereitet, damit der Übergang klar dokumentiert ist.
 
-Abkuerzungen in den Einheiten:
+Abkürzungen in den Einheiten:
 
 - SFx = Spielform x
-- UFx = Uebungsform x
+- UFx = Übungsform x
 
 ```{toctree}
 :maxdepth: 2

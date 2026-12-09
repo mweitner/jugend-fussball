@@ -1,16 +1,16 @@
-# 📋 Trainingsplan: Di 30.06 - D-Jugend (Jahrgang 2013) - Thema: Torschuss
+# Trainingsplan: Di 30.06 - D-Jugend (Jahrgang 2013) - Thema: Torschuss
 
 ## Eltern-Kurzblick
 
-Die Einheit foerdert schnelle und saubere Abschluesse unter Gegner- und Zeitdruck.
+Die Einheit fördert schnelle und saubere Abschlüsse unter Gegner- und Zeitdruck.
 Aufgrund der Hitze werden Belastung und Pausen bewusst gesteuert.
 
 ## Kontext
 
-Dienstagseinheit mit 120 Minuten Trainingszeit (17:30-19:30) bei vorhergesagter Hitze ueber 30 Grad.
+Dienstagseinheit mit 120 Minuten Trainingszeit (17:30-19:30) bei vorhergesagter Hitze über 30 Grad.
 Variante 1 ist die Downsize-Version der Ringingen-Einheit: gleiche Spiellogik,
 gleiche Torschussregeln, aber skaliert auf weniger Kinder und 2 Kleinfelder.
-Spezifischer Unterschied bleibt der Aufwaermblock mit Josi.
+Spezifischer Unterschied bleibt der Aufwärmblock mit Josi.
 Wir planen mit ca. 20 Kindern und 3 Trainern.
 
 ## Plan
@@ -22,13 +22,13 @@ Wir planen mit ca. 20 Kindern und 3 Trainern.
 **Standort-ID:** TSV-SPORTHEIM
 **Feld-ID(s):** FELD-1 + FELD-2
 **Aufbaucode:** D-2KF-28x36-9-9-M-9-9
-**Orientierung:** 2 Kleinfelder quer ueber den Platz, je Feldhaelfte ein Kleinfeld
+**Orientierung:** 2 Kleinfelder quer über den Platz, je Feldhälfte ein Kleinfeld
 **Aufbau:** 2 Kleinfelder je 28 m x 36 m
 **Zonen je Feldlänge:** 9 m - 9 m - Mittellinie - 9 m - 9 m
 **Tore:** 2 D-Jugend-Tore pro Kleinfeld (je 1 mittig pro Grundlinie), Mini-Tore entfallen
 **Grundorganisation:** 4 Gruppen, je Feld 2 Gruppen
 
-Standardisierte Aufbau-Skizzen fuer Teamuebergabe und Vertretung:
+Standardisierte Aufbau-Skizzen für Teamübergabe und Vertretung:
 [Aufbau-Template](../aufbau-template.md)
 
 Alternative bei gemeinsamem Kennenlerntraining mit SV Ringingen:
@@ -36,10 +36,10 @@ Alternative bei gemeinsamem Kennenlerntraining mit SV Ringingen:
 
 ## Lernziele
 
-- Abschluesse schneller vorbereiten und frueher suchen.
+- Abschlüsse schneller vorbereiten und früher suchen.
 - Vor dem Abschluss den Kopf oben behalten und Signale wahrnehmen.
 - Mit maximal 2-3 Kontakten zielgerichtet zum Torabschluss kommen.
-- Trotz Hitze technische Qualitaet stabil halten.
+- Trotz Hitze technische Qualität stabil halten.
 
 ## Hitzeregeln (verbindlich)
 
@@ -56,11 +56,11 @@ Alternative bei gemeinsamem Kennenlerntraining mit SV Ringingen:
 - Kurze Ansprache im Kreis: Thema Torschuss unter Zeit- und Gegnerdruck.
 - Hinweis auf Hitzeregeln und Trinkrhythmus.
 - Standard: Gruppeneinteilung im Trainerteam mit gezielter Auswahl nach Leistungsstand.
-- Ziel: moeglichst passende Leistungsgruppen, weil wir die Kinder gut kennen.
-- Fallback bei Zeitdruck oder Diskussionen: schnelles Durchzaehlen 1 bis 4.
+- Ziel: möglichst passende Leistungsgruppen, weil wir die Kinder gut kennen.
+- Fallback bei Zeitdruck oder Diskussionen: schnelles Durchzählen 1 bis 4.
 - Verteilung: je 2 Gruppen pro Kleinfeld (Gruppe 1+2 auf Feld A, 3+4 auf Feld B).
 
-Weitere schnelle Varianten fuer abwechslungsreiche Gruppeneinteilung:
+Weitere schnelle Varianten für abwechslungsreiche Gruppeneinteilung:
 
 - Allgemeine Best Practices und Standardvarianten:
   [Trainingsplanung - Schnelle Gruppenaufteilung](../trainingsplanung.md)
@@ -70,10 +70,10 @@ Weitere schnelle Varianten fuer abwechslungsreiche Gruppeneinteilung:
 **Leitung (verbindlich):** Josi
 
 Hinweis: Josi bringt die Athletikeinheit ins Training ein und steuert diesen
-gesamten Block (Aufwaermen + Athletik + torschuss-spezifische Aktivierung).
+gesamten Block (Aufwärmen + Athletik + torschuss-spezifische Aktivierung).
 Die folgenden Punkte bleiben als feste Orientierung bestehen.
 
-- 5 Minuten Schweinchen in der Mitte in 4 Gruppenfeldern (4 aussen, 1 innen).
+- 5 Minuten Schweinchen in der Mitte in 4 Gruppenfeldern (4 außen, 1 innen).
 - 6 Minuten Athletikzirkel im Schatten (Stabi, Sprunggelenk, Rumpf, kurze Aktivierungen).
 - 4 Minuten torschuss-spezifische Aktivierung (Anlauf, letzter Kontakt, Schusstechnik trocken).
 
@@ -84,21 +84,21 @@ Die folgenden Punkte bleiben als feste Orientierung bestehen.
 
 ### ⏱️ 2. Hauptteil: Skalierte Spiellogik wie Ringingen-Variante (17:50-19:00 | 70 Minuten)
 
-Abkuerzungen im Hauptteil: SFx = Spielform x, UFx = Uebungsform x.
+Abkürzungen im Hauptteil: SFx = Spielform x, UFx = Übungsform x.
 
-#### ⚽ SF1: Relativ freies Spiel mit Schussregel (17:50-18:00 | 10 Minuten)
+#### SF1: Relativ freies Spiel mit Schussregel (17:50-18:00 | 10 Minuten)
 
-- Ultra-Kurzansage: "Tor nur von ausserhalb 9 m, mutig frueh abschliessen."
+- Ultra-Kurzansage: "Tor nur von ausserhalb 9 m, mutig früh abschließen."
 - 5 gegen 5 pro Feld, fliegender Torwart.
 - Torregel: Tore zählen nur, wenn der Abschluss ausserhalb der gegnerischen 9-m-Zone erfolgt.
 - Coachingfokus: Positiv bestärken, nur kurz unterbrechen, Schussmomente fördern.
 
 **Trinkpause:** 18:00-18:02
 
-#### 🎯 UF1: Diagonales Dribbling mit Tempowechsel und Abschluss (18:02-18:12 | 10 Minuten)
+#### UF1: Diagonales Dribbling mit Tempowechsel und Abschluss (18:02-18:12 | 10 Minuten)
 
-- Ultra-Kurzansage: "Locker diagonal starten, am Huetchen Tempo hoch, Richtung wechseln,
-  sauber abschliessen."
+- Ultra-Kurzansage: "Locker diagonal starten, am Hütchen Tempo hoch, Richtung wechseln,
+  sauber abschließen."
 - Je Feld stehen sich die zwei Gruppen diagonal gegenüber.
 - Jeweils 2 Spieler starten gleichzeitig diagonal auf die Mittellinie (2 Hütchen als Orientierung).
 - Start locker, am Hütchen klarer Tempo- und Richtungswechsel Richtung Tor, direkter Abschluss.
@@ -106,14 +106,14 @@ Abkuerzungen im Hauptteil: SFx = Spielform x, UFx = Uebungsform x.
 
 **Trinkpause:** 18:12-18:14
 
-#### ⚽ SF2: Spielform mit Regelmix zur Torschussfoerderung (18:14-18:36 | 22 Minuten)
+#### SF2: Spielform mit Regelmix zur Torschussförderung (18:14-18:36 | 22 Minuten)
 
-- Ultra-Kurzansage: "Tor nur nach Rueckpass aus der 9-m-Zone, dann max. 8 Kontakte
+- Ultra-Kurzansage: "Tor nur nach Rückpass aus der 9-m-Zone, dann max. 8 Kontakte
   bis zum Schuss."
 - Gespielt wird auf beiden Kleinfeldern mit den Paarungen 1+2 und 3+4.
 - Basisregel 1: Tor zählt nur, wenn vorher aus der 9-m-Zone ein kontrollierter
-  Rueckpass in den Rueckraum erfolgt.
-- Basisregel 2: Ab Rueckraum maximal 8 Teamkontakte bis zum Abschluss.
+  Rückpass in den Rückraum erfolgt.
+- Basisregel 2: Ab Rückraum maximal 8 Teamkontakte bis zum Abschluss.
 - Basisregel 3: Kein Sicherheitspass zurück in die eigene Zone.
 - Zusatzregel je nach Niveau: individuelle Kontaktbegrenzung auf 2-3 Kontakte.
 
@@ -121,12 +121,12 @@ Regelmischung nach Spielstärke:
 
 - Einstieg/ausgeglichen: nur Basisregel 1, danach Basisregel 2 dazunehmen.
 - Fortgeschritten: Basisregel 1 + 2 konstant, danach Kontaktlimit 3 auf 2.
-- Dominant: Abschluss innerhalb von 6-8 Sekunden oder direkt nach Rueckpass.
-- Überforderung: 8 Teamkontakte auf 10 erhöhen, Rueckpassregel beibehalten.
+- Dominant: Abschluss innerhalb von 6-8 Sekunden oder direkt nach Rückpass.
+- Überforderung: 8 Teamkontakte auf 10 erhöhen, Rückpassregel beibehalten.
 
 **Trinkpause:** 18:36-18:38
 
-#### ⚽ Block C: Spielform unter Zeitdruck mit Progression (18:38-19:00 | 22 Minuten)
+#### Block C: Spielform unter Zeitdruck mit Progression (18:38-19:00 | 22 Minuten)
 
 - Ultra-Kurzansage: "Drei Stufen, steigender Druck, je Feld passend nachschärfen oder lockern."
 - Struktur: 3 Stufen a 6-7 Minuten mit kurzer Regelansage dazwischen.
@@ -137,11 +137,11 @@ Stufe 1 (18:38-18:45):
 
 Stufe 2 (18:45-18:52):
 
-- Tor nur nach Rueckpass aus der 9-m-Zone, danach max. 8 Teamkontakte bis zum Schuss.
+- Tor nur nach Rückpass aus der 9-m-Zone, danach max. 8 Teamkontakte bis zum Schuss.
 
 Stufe 3 (18:52-19:00):
 
-- Regelmix aus Stufe 1 + 2, direkter Abschluss nach Balleroberung kann doppelt zaehlen.
+- Regelmix aus Stufe 1 + 2, direkter Abschluss nach Balleroberung kann doppelt zählen.
 - Bei Dominanz Regeln verschärfen, bei Überforderung sofort lockern.
 
 ### ⏱️ 3. Abschlussteil hitzegerecht (19:00-19:25 | 25 Minuten)
@@ -183,15 +183,15 @@ Stufe 3 (18:52-19:00):
 - 4 D-Jugend-Tore (2 pro Kleinfeld)
 - Trinkwasser zentral an beiden Feldern, Kühlmöglichkeit im Schatten
 
-## Coachingpunkte ueber die gesamte Einheit
+## Coachingpunkte über die gesamte Einheit
 
-- Abschlussentscheidung nicht zu lange verzoegern.
+- Abschlussentscheidung nicht zu lange verzögern.
 - Ersten Kontakt vor dem Schuss aktiv in Schussposition mitnehmen.
 - Klare, kurze Coaching-Impulse und viele Wiederholungen.
-- Belastung in der Hitze laufend beobachten und frueh steuern.
+- Belastung in der Hitze laufend beobachten und früh steuern.
 
 ## Kurzreflexion nach der Einheit
 
 - Was lief gut? (z. B. Abschlussfrequenz, Entscheidungsverhalten)
 - Was wird angepasst? (z. B. Zeitfenster, Kontaktbegrenzung, Pausendichte)
-- Naechster Schwerpunkt: wird im Teamkreis festgelegt
+- Nächster Schwerpunkt: wird im Teamkreis festgelegt

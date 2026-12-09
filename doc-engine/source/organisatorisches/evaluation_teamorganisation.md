@@ -42,7 +42,7 @@ Wir setzen die App **Spond** seit der E-Jugend im Jahr 2023 erfolgreich im Train
 
 ### Schwächen <!-- 2. Bestandsaufnahme -->
 
-* **Keine direkte DFBnet-Schnittstelle:** Spielpläne und offizielle Spieldaten müssen manuell eingepflegt oder per
+* **Keine direkte DFBnet-Schnittstelle:** Spielpläne und offizielle Spieldaten müssen manüll eingepflegt oder per
  Kalender-Import (ICS) einmalig geladen werden. Kurzfristige Änderungen im DFBnet synchronisieren sich nicht automatisch.
 * **Fahrgemeinschaften:** Es gibt kein dediziertes Modul für Fahrgemeinschaften (wie z. B. bei SpielerPlus).
  Koordinationen dazu müssen pragmatisch über die Kommentarfunktion des jeweiligen Events gelöst werden.
@@ -89,7 +89,7 @@ SpielerPlus ist eine im Amateursport extrem weit verbreitete App mit einem sehr 
 * **Starke Werbeeinblendungen in der Gratisversion:** Die kostenlose Variante ist optisch sehr überladen mit Werbung.
  Die werbefreie Premium-Version verursacht monatliche/jährliche Kosten, die entweder das Team oder der Verein tragen
  müsste.
-* **Keine DFBnet-Schnittstelle:** Wie bei Spond müssen Spieldaten manuell oder per Export eingepflegt werden.
+* **Keine DFBnet-Schnittstelle:** Wie bei Spond müssen Spieldaten manüll oder per Export eingepflegt werden.
 * **Funktionale Überladung:** Für Eltern, die lediglich Zu- und Absagen wollen, ist die App oft zu komplex und
  unübersichtlich.
 
@@ -117,7 +117,7 @@ als ungeeignet.
 
 ---
 
-## 6. Unser bewährtes Konzept: Die Koexistenz von Spond & WhatsApp
+## 6. Unser bewährtes Konzept: Die Köxistenz von Spond & WhatsApp
 
 Auf Basis unserer 3-jährigen Erfahrung empfehlen wir ausdrücklich ein **Zwei-Säulen-Modell**, das wir auch im Übergang
 von der E- zur D-Jugend erfolgreich etabliert haben:
@@ -149,8 +149,8 @@ Ehrenamt nicht mehr darstellbar. Spond fängt diese Fälle zudem gut ab, da Bena
 | :--- | :--- | :--- | :--- | :--- |
 | **Zu-/Absagen Übersicht** | **Sehr gut** (mit Fristen & Limits) | **Sehr gut** | Gut | Mangelhaft (Chat-Chaos) |
 | **Kosten & Werbung** | **Kostenlos & werbefrei** | Kostenlos mit viel Werbung (Premium kostet) | **Kostenlos & werbefrei** | Kostenlos |
-| **Fahrgemeinschaften** | Über Kommentare (manuell) | **Hervorragend gelöst** | Über Kommentare | Unübersichtlich |
-| **DFBnet Integration** | Nein (manuell/ICS) | Nein (manuell/ICS) | **Ja (Automatisch)** | Nein |
+| **Fahrgemeinschaften** | Über Kommentare (manüll) | **Hervorragend gelöst** | Über Kommentare | Unübersichtlich |
+| **DFBnet Integration** | Nein (manüll/ICS) | Nein (manüll/ICS) | **Ja (Automatisch)** | Nein |
 | **Datenschutz / DSGVO** | **Ja (Konform)** | **Ja (Konform)** | **Ja (Konform)** | Nein (Kritisch) |
 | **Vereins- & Helferevents**| **Sehr flexibel anlegbar** | Gut anlegbar | Basis-Funktionen | Mangelhaft |
 | **Mannschaftskasse** | Nein (nur Bezahl-Links) | **Sehr gut integriert** | Nein | Nein |
@@ -175,12 +175,12 @@ Ehrenamt nicht mehr darstellbar. Spond fängt diese Fälle zudem gut ab, da Bena
 
 ## 9. Verbindlicher Team-Beschluss (Stand 2026)
 
-Auf Basis der Evaluation und der Praxiserfahrung seit 2023 gilt fuer die C-Jugend
+Auf Basis der Evaluation und der Praxiserfahrung seit 2023 gilt für die C-Jugend
 folgende verbindliche Regelung im Trainerteam:
 
-* **Spond ist der verbindliche Organisationskanal** fuer Trainings, Spiele,
+* **Spond ist der verbindliche Organisationskanal** für Trainings, Spiele,
   Helferdienste, Turniere und weitere offizielle Teamtermine.
 * **WhatsApp ist Eltern-only und informell** (z. B. Fahrgemeinschaften,
-  kurzfristige Rueckfragen, Fundsachen).
-* **WhatsApp ist kein verbindlicher Organisationskanal** fuer Zu-/Absagen,
+  kurzfristige Rückfragen, Fundsachen).
+* **WhatsApp ist kein verbindlicher Organisationskanal** für Zu-/Absagen,
   Terminplanung oder offizielle Teaminformationen.
