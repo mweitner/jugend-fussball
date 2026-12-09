@@ -49,6 +49,13 @@ repos:
         files: ^doc-engine/source/(?!_static/).*\.txt$
         pass_filenames: true
         stages: [pre-commit]
+      - id: fix-german-umlauts
+        name: Fix German umlauts and disallowed special characters
+        language: script
+        entry: doc-engine/scripts/fix-german-umlauts.py
+        files: ^doc-engine/source/.*\.md$
+        pass_filenames: true
+        stages: [pre-commit]
 
 exclude: |
   (?x)^(\
