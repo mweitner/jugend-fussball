@@ -44,12 +44,12 @@ Status-Legende:
 | --- | --- | --- | --- | --- | --- | --- |
 | 06.12.2026 | Weihnachts-Hallenturnier SV Ringingen (C2) | Oxx Sport-Arena Ringingen | Durchgefuehrt | 8. Platz von 10; Gruppenphase: 0:1, 1:2, 3:0, 1:2; Platzierungsspiel um Platz 7: 1:4 verloren | C2 | Detaillierte Nachbereitung intern dokumentiert |
 | 06.12.2026 | WFV SparkassenJunior Cup, 1. Runde Gruppe 13 | Turn- und Festhalle Allmendingen | Durchgefuehrt | 5. Platz von 5, nicht qualifiziert | C1 | Ausgeschieden nach der 1. Runde |
-| 28.12.2026 | Weihnachtshallenturnier FV Senden (Halle C) | Senden | Geplant | offen | offen | Kurzfristig angemeldet, Rueckmeldung steht noch aus |
-| 30.12.2026 | 24. Karl-Knab-Gedaechtnisturnier TSV Allmendingen | Allmendingen | Warteliste | offen | offen | Teilnahme noch nicht final bestaetigt |
-| 10.01.2027 | Junior-Hallencup TSV Wain | Wain | Geplant | offen | offen | Angemeldet, Uhrzeit folgt |
+| 28.12.2026 | Weihnachtshallenturnier FV Senden (Halle C) | Senden | Geplant | offen | C1 | Kurzfristig angemeldet, Rueckmeldung steht noch aus |
+| 30.12.2026 | 24. Karl-Knab-Gedaechtnisturnier TSV Allmendingen | Allmendingen | Warteliste | offen | C2 (falls Nachruecker) | Teilnahme noch nicht final bestaetigt |
+| 10.01.2027 | Junior-Hallencup TSV Wain | Wain | Geplant | offen | C1 (Planstand) | Angemeldet, Uhrzeit folgt |
 | 15.01.2027 | Hallenturnier TSV Erbach | Sporthalle Erbach | Zugesagt | offen | C1+C2 | Gemischter Jahrgang laut Turnierstand |
-| 07.02.2027 | Hallenturnier VfB Schwarz-Rot Ulm | Sporthalle Ulm Nord | Zugesagt | offen | offen | Teilnahme zugesagt, Zuordnung laut Ausrichterplan noch offen |
-| 19.02.2027 | Hallenturnier SV Pappelau/Beiningen | Halle am Schinderwasen, Blaubeuren | Zugesagt | offen | offen | Teilnahme zugesagt, genaue Zeiten noch offen |
+| 07.02.2027 | Hallenturnier VfB Schwarz-Rot Ulm | Sporthalle Ulm Nord | Zugesagt | offen | C1 | Teilnahme zugesagt, Kaderzuordnung laut Einsatzplan |
+| 19.02.2027 | Hallenturnier SV Pappelau/Beiningen | Halle am Schinderwasen, Blaubeuren | Zugesagt | offen | C2 | Teilnahme zugesagt, Kaderzuordnung laut Einsatzplan |
 
 ## Pflegeformat pro Turnier
 
