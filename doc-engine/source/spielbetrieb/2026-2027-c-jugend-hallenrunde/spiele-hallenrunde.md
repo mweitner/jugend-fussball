@@ -37,18 +37,14 @@ Status-Legende:
 - Warteliste: Teilnahme noch nicht final bestaetigt.
 - Platzhalter: Turnier findet nur bei Qualifikation statt.
 - Entfaellt: Turnier wurde nicht erreicht oder findet fuer uns nicht statt.
-- Abgesagt: Turnier wurde abgesagt oder Teilnahme wurde beendet.
+- Abgesagt: Turnier wurde abgesagt oder Teilnahme wurde beendet. Typischerweise aus Tabelle löschen sobald abgesagt, da
+ nicht mehr relevant.
 
 | Datum | Turnier | Ort | Status | Ergebnis | Kader (C1/C2) | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- |
 | 06.12.2026 | Weihnachts-Hallenturnier SV Ringingen (C2) | Oxx Sport-Arena Ringingen | Durchgefuehrt | 8. Platz von 10; Gruppenphase: 0:1, 1:2, 3:0, 1:2; Platzierungsspiel um Platz 7: 1:4 verloren | C2 | Detaillierte Nachbereitung intern dokumentiert |
 | 06.12.2026 | WFV SparkassenJunior Cup, 1. Runde Gruppe 13 | Turn- und Festhalle Allmendingen | Durchgefuehrt | 5. Platz von 5, nicht qualifiziert | C1 | Ausgeschieden nach der 1. Runde |
-| 13.12.2026 | WFV SparkassenJunior Cup, 2. Runde Gruppe 17 (nur bei Platz 1 in Gruppe 13) | Neu-Ulm | Entfaellt | Nicht erreicht | - | Nicht qualifiziert nach Runde 1 |
-| 13.12.2026 | WFV SparkassenJunior Cup, 2. Runde Gruppe 18 (nur bei Platz 2 in Gruppe 13) | Neu-Ulm | Entfaellt | Nicht erreicht | - | Nicht qualifiziert nach Runde 1 |
-| 20.12.2026 | Hallenturnier TSV Blaubeuren | offen | Abgesagt | Entfaellt | - | Laut Turnierstand 09.12.2026 abgesagt |
 | 30.12.2026 | 24. Karl-Knab-Gedaechtnisturnier TSV Allmendingen | Allmendingen | Warteliste | offen | offen | Teilnahme noch nicht final bestaetigt |
-| 02.01.2027 | Hallenturnier TSV Laichingen | offen | Abgesagt | Entfaellt | - | Laut Turnierstand 09.12.2026 abgesagt |
-| 03.01.2027 | Hallenturnier Olympia Laupheim | offen | Abgesagt | Entfaellt | - | Laut Turnierstand 09.12.2026 abgesagt |
 | 10.01.2027 | Junior-Hallencup TSV Wain | Wain | Geplant | offen | offen | Angemeldet, Uhrzeit folgt |
 | 15.01.2027 | Hallenturnier TSV Erbach | Sporthalle Erbach | Zugesagt | offen | C1+C2 | Gemischter Jahrgang laut Turnierstand |
 | 07.02.2027 | Hallenturnier VfB Schwarz-Rot Ulm | Sporthalle Ulm Nord | Zugesagt | offen | offen | Teilnahme zugesagt, Zuordnung laut Ausrichterplan noch offen |
