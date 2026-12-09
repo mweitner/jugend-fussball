@@ -44,6 +44,7 @@ Status-Legende:
 | --- | --- | --- | --- | --- | --- | --- |
 | 06.12.2026 | Weihnachts-Hallenturnier SV Ringingen (C2) | Oxx Sport-Arena Ringingen | Durchgefuehrt | 8. Platz von 10; Gruppenphase: 0:1, 1:2, 3:0, 1:2; Platzierungsspiel um Platz 7: 1:4 verloren | C2 | Detaillierte Nachbereitung intern dokumentiert |
 | 06.12.2026 | WFV SparkassenJunior Cup, 1. Runde Gruppe 13 | Turn- und Festhalle Allmendingen | Durchgefuehrt | 5. Platz von 5, nicht qualifiziert | C1 | Ausgeschieden nach der 1. Runde |
+| 28.12.2026 | Weihnachtshallenturnier FV Senden (Halle C) | Senden | Geplant | offen | offen | Kurzfristig angemeldet, Rueckmeldung steht noch aus |
 | 30.12.2026 | 24. Karl-Knab-Gedaechtnisturnier TSV Allmendingen | Allmendingen | Warteliste | offen | offen | Teilnahme noch nicht final bestaetigt |
 | 10.01.2027 | Junior-Hallencup TSV Wain | Wain | Geplant | offen | offen | Angemeldet, Uhrzeit folgt |
 | 15.01.2027 | Hallenturnier TSV Erbach | Sporthalle Erbach | Zugesagt | offen | C1+C2 | Gemischter Jahrgang laut Turnierstand |
