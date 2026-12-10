@@ -14,6 +14,7 @@ Kommunikation mit Eltern und Kindern.
 - Turnierorganisation wird planbar und für alle nachvollziehbar.
 - Spielzeiten werden möglichst fair verteilt.
 - Verantwortung wird in kleinen Formationsgruppen konkret erfahrbar.
+- Die Entwicklung der Kinder wird langfristig und nachhaltig geplant.
 
 ## Grundstruktur
 
@@ -39,21 +40,43 @@ Gesamtsystem auszuschließen.
 - C1 und C2 werden im Wechsel über Turniereinsatztage eingesetzt.
 - Ziel bleibt eine faire Verteilung der Gesamtspielzeit über die Hallenrunde.
 
-## Ausnahme Torwartposition (nur Hallenrunde 2026/2027)
+## Torspielerposition als Sonderrolle (Hallenrunde 2026/2027)
 
-Für diese Hallenrunde gilt eine bewusst zeitlich begrenzte Ausnahme auf der
-Torwartposition:
+Für die Hallenrunde behandeln wir die Torspielerposition als sensible
+Schlüsselposition mit eigener Steuerlogik.
 
-- Der Torwart aus C1.F1 kann bei Bedarf zusätzlich in C2 eingesetzt werden.
-- Ziel ist die Stabilisierung auf der zentralen Hallenposition und die
-  Unterstützung der noch unerfahrenen Torhüter.
-- Der Einsatz erfolgt nur, wenn es organisatorisch und sportlich sinnvoll ist.
+Grundsätze:
 
-Rückkehr zum Standardmodell:
+- Wenn der aktuell führende Torspieler (T1) verfügbar und einsatzfähig ist,
+  spielt er auf der Torspielerposition.
+- Die Torspielerposition wird nicht über spontane Ad-hoc-Notlösungen besetzt.
+- Eingesetzt werden vorrangig Kinder aus der Torspielergruppe, die für diese
+  Rolle trainieren und diese Rolle annehmen wollen.
 
-- Sobald sich die unerfahrenen Torhüter ausreichend entwickelt haben,
-  entfällt die Zusatzrolle des C1.F1-Torwarts in C2.
-- Danach gilt wieder die normale Kadertrennung ohne Torwart-Ausnahme.
+## Torspielergruppe und Entwicklungslogik
+
+Wir führen eine eigene Torspielergruppe mit Entwicklungsstufen:
+
+- T1: aktuell führende Option für den Spielbetrieb
+- T2: direkte Alternative mit perspektivischer Übernahmefähigkeit
+- T3: Entwicklungsstufe mit gezielter Förderung
+
+Ziele der Torspielergruppe:
+
+- Verlässlichkeit auf der zentralen Hallenposition
+- Transparenz in der Einsatzentscheidung
+- Motivierende Entwicklungsperspektive für alle interessierten Kinder auf der
+  Torspielerposition
+- Nachvollziehbarkeit für Kinder und Eltern durch klare, wiederkehrende
+  Kriterien statt kurzfristiger Einzelfallentscheidungen
+
+Die konkrete Zuordnung zu T1/T2/T3 wird intern geführt und regelmäßig
+aktualisiert.
+
+## Betreuung der Torspieler
+
+Die Torspieler werden fachlich begleitet und eingeschätzt durch das
+Trainerteam mit Unterstützung eines Torspieler-Paten aus dem Aktivbereich.
 
 ## Wechselregel im Spiel
 
@@ -107,6 +130,9 @@ Regel zum Wechseleinsatz von C1 und C2:
 - Rollen und Wechselprinzip vor Turnieren klar erklären.
 - Wechselzeiten sichtbar und verlässlich umsetzen.
 - Nach Turnieren kurz reflektieren: Was war fair? Was müssen wir anpassen?
+- Die Torspielerentscheidung transparent erklären: Grundlage sind
+  Trainingsentwicklung, Verlässlichkeit und Bereitschaft der Kinder für die
+  Position.
 
 ## Datenschutz-Hinweis
 
